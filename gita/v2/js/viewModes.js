@@ -120,7 +120,7 @@ function setAnalyticalMode(mode, animateCompoundSplit = false) {
     setScriptToggleEnabled(false);
 
     if (wrapper) {
-      wrapper.classList.remove("show-phrase-groups", "show-meaning-order");
+      wrapper.classList.remove("show-phrase-groups", "show-meaning-order", "splitting-animate");
     }
 
     document.querySelectorAll(".segmented-bar .seg-btn").forEach(btn => {
@@ -167,15 +167,22 @@ function setAnalyticalMode(mode, animateCompoundSplit = false) {
     btn.classList.toggle("active", btn.dataset.mode === mode);
   });
 
+  // Check if we are coming from Original Verse so the 2-beat split animation only runs then
+  const isComingFromOriginal = document.getElementById("shloka")?.style.display !== "none";
+  const shouldAnimateSplit = animateCompoundSplit && mode === "split" && isComingFromOriginal;
+
   // Helper that replaces #shloka in-place with the active analytical layer
   const revealAnalyticalLayer = () => {
     hide("shloka");
     show("sandhi-translit-wrapper");
 
     if (wrapper) {
-      wrapper.classList.remove("stage-reveal");
+      wrapper.classList.remove("stage-reveal", "splitting-animate");
       void wrapper.offsetWidth; // trigger reflow for smooth fade-in
       wrapper.classList.add("stage-reveal");
+      if (shouldAnimateSplit) {
+        wrapper.classList.add("splitting-animate");
+      }
     }
 
     const useTranslit = document.getElementById("toggle-slider")?.checked;
@@ -193,14 +200,14 @@ function setAnalyticalMode(mode, animateCompoundSplit = false) {
     forceUIRefresh();
   };
 
-  // Beat 1: Underline compounds on the raw shloka first, then replace in-place with split words
-  if (animateCompoundSplit && mode === "split") {
+  // Beat 1: Highlight & underline compounds on raw shloka, then unfold into split parts
+  if (shouldAnimateSplit) {
     show("shloka");
     hide("sandhi-translit-wrapper");
     if (typeof runAnimations === "function") {
       runAnimations();
     }
-    stageSplitTimer = setTimeout(revealAnalyticalLayer, 500);
+    stageSplitTimer = setTimeout(revealAnalyticalLayer, 650);
   } else {
     revealAnalyticalLayer();
   }
