@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="sa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanskrit Webpage</title>
+
+  <!-- Main stylesheet for the Sanskrit Explorer -->
+  <link rel="stylesheet" href="css/styles.css?v=20240931">
+</head>
+
+<body>
+
+<!-- ============================================================
+     OUTER GOLDEN FRAME — visual container for the entire layout
+     ============================================================ -->
+<div id="outer-frame">
+
+  <!-- ============================================================
+       MAIN 3-COLUMN LAYOUT (Sidebar | Main Content | Grammar Panel)
+       JS modules rely on these IDs for rendering and toggling.
+       ============================================================ -->
+  <div id="layout-row" style="display:flex; flex-direction:row; align-items:flex-start; gap:20px;">
+
+    <!-- ============================================================
+         LEFT SIDEBAR — chapter/verse navigation
+         Filled by render.js → buildSidebar()
+         ============================================================ -->
+    <div id="sidebar">
+      <div id="index-container"></div>
+    </div>
+
+    <div class="vertical-separator"></div>
+
+    <!-- ============================================================
+         MAIN CONTENT — all Sanskrit layers (shloka, sandhi, translit)
+         ============================================================ -->
+    <div id="main-content">
+
+      <!-- Title of the text -->
+      <h1 style="text-align: center;">श्रीमद् भागवद् गीता</h1>
+
+      <!-- Navigation arrows + verse indicator -->
+      <div class="nav-inline">
+        <button id="prevBtn" onclick="changePage(-1)" class="nav-arrow">←</button>
+        <span id="pageIndicator" class="stotra-title"></span>
+        <button id="nextBtn" onclick="changePage(1)" class="nav-arrow">→</button>
+      </div>
+
+      <!-- ============================================================
+           SHLOKA SECTION (Layer 1 — Original Sanskrit)
+           No grammar coloring, no dictionary meanings.
+           ============================================================ -->
+      <div id="shloka-section">
+        <div id="shloka" class="sanskrit-text stotra-text"></div>
+      </div>
+
+      <div class="section-divider"></div>
+
+      <!-- ============================================================
+           SINGLE COLUMN LAYOUT — contains all analytical layers
+           ============================================================ -->
+      <div id="single-column">
+
+        <!-- ============================================================
+             SANDHI + TRANSLIT + MEANING ORDER WORKSPACE (Layer 2)
+             Controlled by 3-step segmented bar & synced checkboxes
+             ============================================================ -->
+        <div id="sandhi-translit-wrapper" style="display:none;">
+
+          <!-- Layout A: Stacked Header (3-Step Mode Bar + Script Slider) -->
+          <div class="workspace-header">
+            <div class="segmented-bar" role="tablist" aria-label="Verse breakdown mode">
+              <button type="button" class="seg-btn active" data-mode="split" onclick="setAnalyticalMode('split')">
+                Split Words
+              </button>
+              <button type="button" class="seg-btn" data-mode="phrases" onclick="setAnalyticalMode('phrases')">
+                Phrase Groups
+              </button>
+              <button type="button" class="seg-btn" data-mode="meaning" onclick="setAnalyticalMode('meaning')">
+                Meaning Order
+              </button>
+            </div>
+
+            <div class="section-title toggle-wrapper script-toggle-row">
+              <span class="toggle-label-left"><b>Devanāgarī</b></span>
+              <label class="toggle-switch">
+                <input type="checkbox" id="toggle-slider" onchange="toggleSlider()">
+                <span class="slider"></span>
+              </label>
+              <span class="toggle-label-right"><b>Transliteration</b></span>
+            </div>
+          </div>
+
+          <!-- Sandhi (split Sanskrit) -->
+          <div class="sanskrit-block">
+            <div id="sandhi" class="sanskrit-text"></div>
+          </div>
+
+          <!-- Transliteration -->
+          <div class="sanskrit-block">
+            <div id="translit" class="sanskrit-text"></div>
+          </div>
+
+        </div>
+		
+		<!-- ============================================================
+        PHRASE GROUPS (Layer 2 — Analytical Sanskrit)
+        Controlled by toggle-phrase-groups (viewModes.js)
+        ============================================================ -->
+        <div id="phrase-groups-wrapper" style="display:none;">
+          <div class="section-title"><b>Phrase Groups</b></div>
+          <div class="sanskrit-block">
+            <div id="phrase-groups" class="sanskrit-text"></div>
+          </div>
+        </div>
+
+        <!-- ============================================================
+        MEANING ORDER (Layer 2 — Analytical Sanskrit)
+        Controlled by toggle-meaning-order (viewModes.js)
+        ============================================================ -->
+        <div id="meaning-order-wrapper" style="display:none;">
+          <div class="section-title"><b>Meaning Order</b></div>
+          <div class="sanskrit-block">
+            <div id="meaning-order" class="sanskrit-text"></div>
+          </div>
+        </div>
+
+
+
+		
+        <!-- ============================================================
+             VERBATIM TRANSLATION (Layer 3 — English)
+             Controlled by toggle-translation (viewModes.js)
+             ============================================================ -->
+        <div id="translation-wrapper" style="display:none;">
+          <div class="section-title"><b>Verbatim Translation</b></div>
+          <div class="sanskrit-block">
+            <div id="translation" class="sanskrit-text"></div>
+          </div>
+        </div>
+
+        <!-- ============================================================
+             CASES BELOW (Layer 2 — Analytical Sanskrit)
+             Filled by grammar.js + dictionary.js
+             ============================================================ -->
+        <div id="cases-wrapper" style="display:none;">
+          <div class="section-title"><b>Cases in this Shloka</b></div>
+          <div class="sanskrit-block">
+            <div id="cases-below" class="sanskrit-text"></div>
+          </div>
+        </div>
+
+      </div> <!-- end single-column -->
+
+    </div> <!-- end main-content -->
+
+	<div class="vertical-separator"></div>
+
+    <!-- ============================================================
+         RIGHT CASE PANEL — Grammar Toggles
+         Group A: View Modes
+         Group B: Grammar Coloring
+         ============================================================ -->
+    <div id="case-panel">
+
+      <h3>Grammar Options</h3>
+
+      <div id="grammar-options">
+
+        <!-- Group A — View Mode Toggles -->
+        <label><input type="checkbox" id="toggle-sandhi"> Separate joined words</label>
+        <label><input type="checkbox" id="toggle-phrase-groups"> Show phrase groups</label>
+        <label><input type="checkbox" id="toggle-meaning-order"> Read in meaning order</label>
+        <label><input type="checkbox" id="toggle-translation"> Show verbatim translation</label>
+
+        <!-- Group B — Grammar Coloring Toggles -->
+        <label class="grammar-toggle noun">
+          <input type="checkbox" id="toggle-nouns" onchange="toggleGrammar('noun')"> Nouns
+        </label>
+
+        <label class="grammar-toggle verb">
+          <input type="checkbox" id="toggle-verbs" onchange="toggleGrammar('verb')"> Verbs
+        </label>
+
+        <label class="grammar-toggle pronoun">
+          <input type="checkbox" id="toggle-pronouns" onchange="toggleGrammar('pronoun')"> Pronouns
+        </label>
+
+        <label class="grammar-toggle adjective">
+          <input type="checkbox" id="toggle-adjectives" onchange="toggleGrammar('adjective')"> Adjectives
+        </label>
+
+        <label class="grammar-toggle indeclinable">
+          <input type="checkbox" id="toggle-indeclinables" onchange="toggleGrammar('indeclinable')"> Indeclinables
+        </label>
+
+        <label class="grammar-toggle case">
+          <input type="checkbox" id="toggle-cases" onchange="toggleGrammar('case')"> Cases
+        </label>
+
+      </div>
+
+      <!-- Enable/Reset buttons -->
+      <button onclick="enableAllGrammar()">Enable All</button>
+      <button onclick="disableAllGrammar()">Reset</button>
+	  
+	  <!-- ============================================================
+      DICTIONARY CHECK BUTTON (developer utility)
+      ============================================================ -->
+	  <button id="check-missing-btn" onclick="runChecker()">Check Missing Words</button> 
+
+      
+
+    </div> <!-- end case-panel -->
+
+  </div> <!-- end layout-row -->
+
+</div> <!-- end outer-frame -->
+
+
+<!-- ============================================================
+     COLOR LEGEND (hidden by CSS)
+     ============================================================ -->
+<div id="color-legend">
+  Colors legend:
+  <span class="noun">Nouns</span>,
+  <span class="verb">Verbs</span>,
+  <span class="pronoun">Pronouns</span>,
+  <span class="adjective">Adjectives</span>,
+  <span class="indeclinable">Indeclinable</span>
+</div>
+
+  <!-- ============================================================
+       1. SHARED VERSE DATA (Located in gita/data/)
+       ============================================================ -->
+  <script src="../data/ch1_01_10.js"></script>
+  <script src="../data/ch1_11_20.js"></script>
+  <script src="../data/ch1_21_30.js"></script>
+  <script src="../data/ch1_31_40.js"></script>
+  <script src="../data/ch1_41_47.js"></script>
+  <script src="../data/chapter1.js"></script>
+
+  <script src="../data/ch2_01_10.js"></script>
+  <script src="../data/ch2_11_20.js"></script>
+  <script src="../data/ch2_21_30.js"></script>
+  <script src="../data/ch2_31_40.js"></script>
+  <script src="../data/ch2_41_50.js"></script>
+  <script src="../data/ch2_51_60.js"></script>
+  <script src="../data/ch2_61_70.js"></script>
+  <script src="../data/ch2_71_72.js"></script>
+  <script src="../data/chapter2.js"></script>
+
+  <script src="../data/chapter3.js"></script>
+
+  <!-- ============================================================
+       2. SHARED DICTIONARIES & SPINE (Located in gita/data/)
+       ============================================================ -->
+  <script src="../data/dict.js"></script>
+  <script src="../data/dict-sandhi_ch1.js"></script>
+  <script src="../data/dict-sandhi_ch2.js"></script>
+  <script src="../data/spine.js"></script>
+
+  <!-- ============================================================
+       3. VERSION-SPECIFIC UI & LOGIC SCRIPTS (Located in v1/js/)
+       ============================================================ -->
+  <script src="js/animations.js"></script>
+  <script src="js/dict_checker.js"></script>
+  <script src="js/grammar.js"></script>
+  <script src="js/hover.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/viewModes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1178 @@
+/* ============================================================
+   SANSKRIT EXPLORER — FINAL ARCHITECTURE CSS
+   Fully merged + corrected + enhanced
+   ============================================================ */
+
+
+/* ------------------------------------------------------------
+   PAGE LAYOUT — Unified Sanskrit Explorer Theme
+   ------------------------------------------------------------ */
+
+body {
+  font-family: 'Noto Serif Devanagari', serif;
+  background: #f9f4e8;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+/* Main 3-column layout wrapper */
+#layout-row {
+  display: grid;
+  grid-template-columns: 180px 1fr 180px;
+  gap: 0px;
+  height: auto;
+  overflow: visible;
+}
+
+/* Mobile collapse */
+@media (max-width: 900px) {
+  #layout-row {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  #sidebar,
+  #case-panel {
+    width: 100%;
+    height: auto;
+    border: none;
+    padding: 10px 0;
+    overflow: visible;
+    background: #fffdf7;
+    box-shadow: none;
+  }
+
+  #main-content {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+}
+
+#outer-frame {
+  background: #fffdf7;
+  border: 3px solid #d4af37;
+  border-radius: 12px;
+  box-shadow: 0 0 14px rgba(0,0,0,0.18);
+  padding: 12px;
+  margin: 0 auto;
+}
+
+.vertical-separator {
+  width: 2px;
+  background: #d4af37;
+  height: 100%;
+  margin: 0 10px;
+}
+
+
+/* ------------------------------------------------------------
+   LEFT SIDEBAR — parchment panel
+   ------------------------------------------------------------ */
+
+#sidebar {
+  width: 150px;
+  flex-shrink: 0;
+  padding: 20px;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  height: 100vh;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  border-right: 2px solid #d4af37;
+}
+
+#sidebar::-webkit-scrollbar {
+  width: 0px;
+}
+
+.nav-inline {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.nav-arrow {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #d4af37;
+  cursor: pointer;
+  padding: 0 6px;
+}
+
+.stotra-title {
+  font-size: 1.4rem;
+  font-weight: 500;
+  text-align: center;
+  min-width: 160px;
+}
+
+
+/* ------------------------------------------------------------
+   MAIN CONTENT — parchment panel
+   ------------------------------------------------------------ */
+
+#main-content {
+  flex: 1;
+  min-width: 0;
+  max-width: 800px;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 20px;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+/* ============================================================
+   V2 UNIFIED STAGE: TRUE PARCHMENT DISSOLVE & NO-JUMP TYPOGRAPHY
+   ============================================================ */
+
+/* Smooth slide/fade expansion for Stage Controls above the stage */
+#stage-controls {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  margin-bottom: 12px;
+}
+
+#stage-controls.controls-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+
+/* Main Stage Container */
+#verse-stage {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 12px;
+  padding: 20px 18px;
+  min-height: 135px;
+  border-radius: 10px;
+  background-color: #fffdf7;
+  border: 1px solid #d4af37;
+  box-shadow: 0 4px 16px rgba(106, 74, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: box-shadow 0.55s ease, border-color 0.55s ease;
+}
+
+/* Parchment Texture Layer (::before allows true opacity fade!) */
+/* Keep parchment texture visible across all 4 modes */
+#verse-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('../../images/parchment.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 10px;
+  opacity: 1;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Gray out Devanagari / Transliteration toggle when Original Verse is active */
+.script-toggle-row.script-disabled {
+  opacity: 0.4;
+  pointer-events: none;
+  filter: grayscale(100%);
+  transition: opacity 0.25s ease;
+}
+
+
+#verse-stage.parchment-active {
+  border-color: #c9a86a;
+  box-shadow: 0 0 18px rgba(0, 0, 0, 0.25);
+}
+
+#verse-stage.parchment-active::before {
+  opacity: 1;
+}
+
+/* Keep text layers above the dissolving parchment ::before layer */
+#verse-stage > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Lock font size & line-height between Raw Shloka and Split Words so text doesn't shrink */
+#verse-stage #shloka.stotra-text,
+#verse-stage #sandhi.sanskrit-text,
+#verse-stage #translit.sanskrit-text {
+  font-size: 1.38rem;
+  line-height: 1.55;
+  text-align: center;
+}
+
+/* Smooth cross-fade for layers inside the stage */
+.stage-layer {
+  transition: opacity 0.35s ease;
+}
+
+@keyframes stageSplitReveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.stage-reveal {
+  animation: stageSplitReveal 0.4s ease forwards;
+}
+
+
+/* ------------------------------------------------------------
+   RIGHT CASE PANEL — grammar options
+   ------------------------------------------------------------ */
+
+#case-panel {
+  width: 180px;
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 20px;
+  height: 100vh;
+  overflow-y: scroll;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  scrollbar-width: none;
+  border-left: 2px solid #d4af37;
+}
+
+#case-panel::-webkit-scrollbar {
+  width: 0px;
+}
+
+#grammar-options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#grammar-options input[type="checkbox"] {
+  accent-color: black;
+}
+
+
+/* ------------------------------------------------------------
+   GRAMMATICAL COLORING (no sandhi coloring)
+   ------------------------------------------------------------ */
+
+#shloka {
+  color: inherit;
+}
+
+.noun { color: #2f6fb1; font-weight: 550; }
+.verb { color: #b91c1c; font-weight: 550; }
+.adjective { color: #0b7d3b; font-weight: 550; }
+.pronoun { color: #8b008b; font-weight: 550; }
+.indeclinable { color: #cc8400; font-weight: 550; }
+.case { color: #444; font-weight: 550; }
+
+/* Remove deprecated sandhi coloring */
+.sandhi { }
+
+/* Hover underline for grammar items */
+.noun[title], .verb[title], .adjective[title],
+.pronoun[title], .indeclinable[title], .case[title] {
+  text-decoration: none;
+  cursor: help;
+}
+
+.noun[title]:hover,
+.verb[title]:hover,
+.adjective[title]:hover,
+.pronoun[title]:hover,
+.indeclinable[title]:hover,
+.case[title]:hover {
+  text-decoration: underline;
+  text-decoration-color: #d4af37;
+}
+
+/* ------------------------------------------------------------
+   TRANSLIT GRAMMAR COLORS (Latin script safe)
+   ------------------------------------------------------------ */
+
+#translit .noun { 
+  color: #2f6fb1 !important; 
+}
+
+#translit .verb { 
+  color: #b91c1c !important; 
+}
+
+#translit .pronoun { 
+  color: #8b008b !important; 
+}
+
+#translit .adjective { 
+  color: #0b7d3b !important; 
+}
+
+#translit .indeclinable { 
+  color: #cc8400 !important; 
+}
+
+#translit .sandhi { 
+  color: #6366f1 !important; 
+}
+
+#translit .case { 
+  color: #444 !important; 
+}
+
+
+/* ------------------------------------------------------------
+   SHLOKA PARCHMENT BLOCK
+   ------------------------------------------------------------ */
+
+#shloka-section {
+  margin-bottom: 1px;
+  padding: 10px;
+  min-height: 120px;
+  background-image: url('../../images/parchment.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: 1px solid transparent;
+  border-image-source: url('../../images/burnt-edge.png');
+  border-image-slice: 30;
+  border-image-repeat: round;
+  border-radius: 10px;
+  box-shadow: 0 0 18px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-divider {
+  width: 100%;
+  height: 40px;
+  background: url('../../images/gold-divider.png') center no-repeat;
+  background-size: contain;
+  margin: 2px 0;
+}
+
+.stotra-text {
+  font-size: 1.5rem;
+  line-height: 1.4;
+  text-align: center;
+  font-weight: 600;
+}
+
+
+/* ------------------------------------------------------------
+   RESPONSIVE VERSE BLOCK
+   ------------------------------------------------------------ */
+
+#two-column {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  #two-column { grid-template-columns: 1fr; }
+}
+
+@media (min-width: 900px) {
+  #two-column { grid-template-columns: 1fr; }
+}
+
+.column {
+  width: 48%;
+  text-align: center;
+}
+
+#sandhi,
+#translit,
+#translation {
+  text-align: center;
+  font-weight: 400;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 3px;
+  text-decoration: underline;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #6a4a00;
+}
+
+
+/* ------------------------------------------------------------
+   CHAPTER + VERSE NUMBER GRID — sidebar tree-view
+   ------------------------------------------------------------ */
+
+.chapter-block { margin-bottom: 8px; }
+.chapter-body { margin-left: 10px; }
+
+.chapter-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background-color: #fffdf7;
+  padding: 6px 2px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #6a4a00;
+}
+
+.group-header {
+  cursor: pointer;
+  font-weight: 600;
+  margin: 4px 0;
+  color: #6a4a00;
+  font-size: 16px;
+}
+
+#color-legend { display: none; }
+
+#sidebar ul.verses {
+  list-style: none;
+  padding: 6px 0 12px 0;
+  margin: 0;
+}
+
+#sidebar ul.verse-grid {
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+}
+
+#sidebar ul.verse-grid li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #3a3226;
+  background-color: #fcfaf2;
+  border: 1px solid #dfd3ba;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+#sidebar ul.verse-grid li:hover {
+  background-color: #f3e9d2;
+  border-color: #c9a86a;
+  color: #6a4a00;
+}
+
+#sidebar ul.verse-grid li.active-verse {
+  background-color: #f3e9d2;
+  border: 1.5px solid #d4af37;
+  color: #6a4a00;
+  font-weight: 700;
+}
+
+/* Triangle icon */
+.toggle-icon {
+  font-size: 14px;
+  display: inline-block;
+  width: 16px;
+  transition: transform 0.2s ease;
+  color: #b8860b; /* gold */
+}
+
+/* Rotate when expanded */
+.chapter-header.open .toggle-icon,
+li.open .toggle-icon {
+  transform: rotate(90deg);
+}
+
+
+/* ------------------------------------------------------------
+   SANDHI / TRANSLIT / TRANSLATION BLOCKS
+   ------------------------------------------------------------ */
+
+#sandhi.sanskrit-text,
+#translit.sanskrit-text,
+#translation.sanskrit-text {
+  text-align: center !important;
+  font-size: 1.1rem;
+  line-height: 1.4;
+  white-space: normal !important;   /* IMPORTANT: removes unwanted line break */
+  word-break: break-word;
+  padding: 0 !important;
+  margin-top: 10px !important;      /* ⭐ add this */
+  margin-bottom: 10px !important;   /* already correct */
+  font-weight: 400;
+  color: #333;
+}
+
+.sanskrit-block {
+  width: 100%;
+  padding: 0;
+  margin: 12px 0;
+  text-align: center;
+  background: none;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.guide-text {
+  color: #666;
+  font-style: italic;
+}
+
+.compound-underline {
+  text-decoration: underline;
+  text-decoration-color: #8b4513; /* optional */
+}
+
+/* ------------------------------------------------------------
+   ROLE TAGS IN MEANING ORDER
+   ------------------------------------------------------------ */
+.role-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #334155;
+  background-color: #e2e8f0;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  padding: 1px 6px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+/* ------------------------------------------------------------
+   MEANING ORDER ROW LAYOUT (Desktop 2-Column Grid, Mobile Inline)
+   ------------------------------------------------------------ */
+.meaning-row {
+  margin-bottom: 6px;
+}
+
+.meaning-tag-col,
+.meaning-content-col {
+  display: inline;
+}
+
+@media (min-width: 901px) {
+  #meaning-order {
+    max-width: 740px;
+    margin: 0 auto;
+  }
+
+  #meaning-order .meaning-row {
+    display: grid;
+    grid-template-columns: 175px 1fr;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 8px;
+  }
+
+  #meaning-order .meaning-tag-col {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  #meaning-order .meaning-tag-col .role-tag {
+    margin-right: 0;
+    white-space: nowrap;
+  }
+
+  #meaning-order .meaning-content-col {
+    display: block;
+    text-align: left;
+  }
+}
+
+
+
+/* ------------------------------------------------------------
+   INLINE PHRASE GROUP PILLS (Inside Compound-split verse)
+   ------------------------------------------------------------ */
+.phrase-pill {
+  display: inline;
+  transition: background-color 0.2s ease, border-color 0.2s ease, padding 0.2s ease;
+}
+
+#sandhi-translit-wrapper.show-phrase-groups .phrase-pill {
+  display: inline-block;
+  background-color: rgba(243, 233, 210, 0.55);
+  border: 1px solid #d8c8a8;
+  border-radius: 6px;
+  padding: 2px 8px;
+  margin: 3px 3px;
+  line-height: 1.5;
+}
+
+
+/* ------------------------------------------------------------
+   BIDIRECTIONAL COMPOUND HOVER HIGHLIGHT
+   ------------------------------------------------------------ */
+.sandhi-highlight {
+  background-color: rgba(212, 175, 55, 0.32);
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.45);
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+#shloka .shloka-word[data-sandhi-group] {
+  cursor: pointer;
+}
+
+
+/* ------------------------------------------------------------
+   NEW ARCHITECTURE WRAPPERS
+   ------------------------------------------------------------ */
+
+#sandhi-translit-wrapper {
+  margin-top: 20px;
+  border: ;
+}
+
+#single-column {
+  flex: 1 1 auto;
+  min-height: 200px;
+  overflow: visible;
+}
+
+#phrase-groups-wrapper, 
+#meaning-order-wrapper,
+#translation-wrapper {
+  margin-top: 20px;
+}
+
+#phrase-groups-wrapper .sanskrit-block,
+#meaning-order-wrapper .sanskrit-block {
+  margin-top: 10px;
+}
+
+
+/* ------------------------------------------------------------
+   CASES BELOW
+   ------------------------------------------------------------ */
+
+#cases-below.sanskrit-text {
+  padding: 10px 0;
+  margin-bottom: 35px;
+  line-height: 1.4;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#sandhi,
+#translit,
+#translation {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+
+/* ------------------------------------------------------------
+   TOOLTIP (non-overlapping hover meanings)
+   ------------------------------------------------------------ */
+
+.tooltip {
+  position: absolute;
+  background: #fffdf7;
+  border: 1px solid #d4af37;
+  padding: 6px 10px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.tooltip.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.tooltip::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 6px solid #d4af37;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+/* ------------------------------------------------------------
+   UTILITY CLASSES
+   ------------------------------------------------------------ */
+
+.hidden {
+  display: none !important;
+}
+
+/* Underline class for compound animation */
+.compound-underline {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+/* ============================================================
+   SLIDER SWITCH — Sandhi / Transliteration Toggle
+   ============================================================ */
+
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 45px;
+  height: 21px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .4s;
+  border-radius: 24px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #4CAF50;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+/* Universal IAST/Translit color safety locks */
+#phrase-groups .noun, #meaning-order .noun { color: #2f6fb1 !important; }
+#phrase-groups .verb, #meaning-order .verb { color: #b91c1c !important; }
+#phrase-groups .pronoun, #meaning-order .pronoun { color: #8b008b !important; }
+#phrase-groups .adjective, #meaning-order .adjective { color: #0b7d3b !important; }
+#phrase-groups .indeclinable, #meaning-order .indeclinable { color: #cc8400 !important; }
+#phrase-groups .case, #meaning-order .case { color: #444 !important; }
+
+/* Hide developer dictionary checker button */
+#check-missing-btn {
+  display: none;
+}
+
+/* ============================================================
+   MOBILE PORTRAIT RESPONSIVE OVERRIDES (<= 900px)
+   Desktop/laptop view (> 900px) remains completely untouched.
+   ============================================================ */
+@media (max-width: 900px) {
+  body {
+    padding: 8px;
+  }
+
+  #outer-frame {
+    padding: 10px;
+    border-width: 2px;
+  }
+
+  /* Stack Sidebar, Main Content, and Grammar Options vertically */
+  #layout-row {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  /* Hide desktop vertical gold bars on mobile */
+  .vertical-separator {
+    display: none !important;
+  }
+
+  /* Put Main Shloka first, Grammar Options second, Verse Index third */
+  #main-content {
+    order: 1;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    overflow-y: visible !important;
+    padding: 6px 4px !important;
+    box-sizing: border-box;
+  }
+
+  #case-panel {
+    order: 2;
+    width: 100% !important;
+    height: auto !important;
+    overflow-y: visible !important;
+    border-left: none !important;
+    border-top: 2px solid #d4af37;
+    padding: 14px 4px 6px 4px !important;
+    box-sizing: border-box;
+  }
+
+  #sidebar {
+    order: 3;
+    width: 100% !important;
+    height: auto !important;
+    max-height: 260px;
+    overflow-y: auto !important;
+    border-right: none !important;
+    border-top: 2px solid #d4af37;
+    padding: 12px 4px !important;
+    box-sizing: border-box;
+  }
+
+  /* Arrange Grammar Options checkboxes into a clean 2-column grid for thumbs */
+  #grammar-options {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 8px;
+  }
+
+  #grammar-options label {
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+
+  /* Widen the verse grid to 8 columns on mobile phones */
+  #sidebar ul.verse-grid {
+    grid-template-columns: repeat(8, 1fr) !important;
+    gap: 6px;
+  }
+
+  /* Scale shloka text & meaning order cleanly for narrow screens */
+  #main-content h1 {
+    font-size: 1.5rem;
+    margin: 6px 0;
+  }
+
+  .nav-inline {
+    margin: 10px 0;
+  }
+
+  .stotra-text {
+    font-size: 1.25rem;
+    line-height: 1.5;
+  }
+
+  #meaning-order {
+    text-align: left;
+    line-height: 1.7;
+  }
+
+  /* Make tooltips fit inside phone width */
+  .tooltip {
+    max-width: 85vw;
+    font-size: 0.9rem;
+  }
+}
+
+/* ============================================================
+   LAYOUT A: 3-STEP SEGMENTED BAR + NUMBERED PILLS + CASCADE
+   ============================================================ */
+.workspace-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.segmented-bar {
+  display: inline-flex;
+  background-color: #f3e9d2;
+  border: 1px solid #d4af37;
+  border-radius: 8px;
+  padding: 3px;
+  gap: 3px;
+}
+
+.segmented-bar .seg-btn {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #6a4a00;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.segmented-bar .seg-btn:hover {
+  background-color: rgba(255, 253, 247, 0.6);
+}
+
+.segmented-bar .seg-btn.active {
+  background-color: #fffdf7;
+  color: #4a3200;
+  font-weight: 700;
+  box-shadow: 0 1px 4px rgba(106, 74, 0, 0.18);
+}
+
+.script-toggle-row {
+  margin-bottom: 0 !important;
+  text-decoration: none !important;
+  font-size: 0.92rem;
+}
+
+/* Shloka order badge inside Phrase Pills (visible in Phrase Groups & Meaning Order) */
+.phrase-num {
+  display: none;
+}
+
+#sandhi-translit-wrapper.show-phrase-groups .phrase-num,
+#sandhi-translit-wrapper.show-meaning-order .phrase-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px;
+  height: 17px;
+  margin-right: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #7c5800;
+  background-color: rgba(212, 175, 55, 0.28);
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+/* Phrase Pill styling in Meaning Order mode */
+#sandhi-translit-wrapper.show-meaning-order .meaning-pill {
+  display: inline-block;
+  background-color: rgba(243, 233, 210, 0.55);
+  border: 1px solid #d8c8a8;
+  border-radius: 6px;
+  padding: 2px 8px;
+  line-height: 1.5;
+}
+
+/* Staggered cascade animation when switching into Meaning Order */
+@keyframes meaningRowCascade {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cascade-row {
+  opacity: 0;
+  animation: meaningRowCascade 0.28s ease forwards;
+}
+
+/* Desktop 2-Column Spine for Inline Meaning Order */
+@media (min-width: 901px) {
+  .inline-meaning-order {
+    max-width: 760px;
+    margin: 4px auto 0 auto;
+  }
+
+  .inline-meaning-order .meaning-row {
+    display: grid;
+    grid-template-columns: 175px 1fr;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 8px;
+  }
+
+  .inline-meaning-order .meaning-tag-col {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .inline-meaning-order .meaning-tag-col .role-tag {
+    margin-right: 0;
+    white-space: nowrap;
+  }
+
+  .inline-meaning-order .meaning-content-col {
+    display: block;
+    text-align: left;
+  }
+
+  .inline-meaning-order.no-role-tags .meaning-row {
+    grid-template-columns: 1fr;
+  }
+
+  .inline-meaning-order.no-role-tags .meaning-tag-col {
+    display: none;
+  }
+
+  .inline-meaning-order.no-role-tags .meaning-content-col {
+    text-align: center;
+  }
+}
+
+/* Mobile compact segmented bar */
+@media (max-width: 900px) {
+  .segmented-bar .seg-btn {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+
+  .inline-meaning-order {
+    text-align: left;
+  }
+}
+
+/* ============================================================
+   SPLIT WORDS MODE: COMPOUND DOTTED UNDERLINE + '+' JOINERS
+   ============================================================ */
+#sandhi-translit-wrapper:not(.show-phrase-groups):not(.show-meaning-order) .compound-part {
+  border-bottom: 1.5px dotted #b8860b;
+  padding-bottom: 1px;
+}
+
+#sandhi-translit-wrapper:not(.show-phrase-groups):not(.show-meaning-order) .compound-join-next::after {
+  content: " +";
+  color: #9c7a2c;
+  font-weight: 600;
+  font-size: 0.88em;
+  margin-left: 2px;
+  pointer-events: none;
+}
+
+/* ============================================================
+   SIDEBAR DUAL-TAB SWITCHER & THEMATIC SPINE CARDS
+   ============================================================ */
+.sidebar-mode-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #f3e9d2;
+  border: 1px solid #d4af37;
+  border-radius: 6px;
+  padding: 2px;
+  margin-bottom: 10px;
+}
+
+.sidebar-mode-bar .sb-tab {
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 4px;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #6a4a00;
+  cursor: pointer;
+}
+
+.sidebar-mode-bar .sb-tab.active {
+  background-color: #fffdf7;
+  color: #4a3200;
+  font-weight: 700;
+  box-shadow: 0 1px 3px rgba(106, 74, 0, 0.16);
+}
+
+.spine-list {
+  flex-direction: column;
+  gap: 8px;
+  padding: 6px 0 12px 0;
+}
+
+.spine-card {
+  background-color: #fcfaf2;
+  border: 1px solid #dfd3ba;
+  border-radius: 6px;
+  padding: 7px 8px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.spine-card:hover {
+  background-color: #f3e9d2;
+  border-color: #c9a86a;
+}
+
+.spine-card.active-spine {
+  background-color: #f3e9d2;
+  border: 1.5px solid #d4af37;
+}
+
+.spine-range {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #8a6400;
+  margin-bottom: 2px;
+}
+
+.spine-title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #2b2620;
+  line-height: 1.3;
+}
+
+.spine-summary {
+  font-size: 0.76rem;
+  color: #5c5243;
+  line-height: 1.35;
+  margin-top: 3px;
+}
+
+/* ============================================================
+   STAGE 2: EXACT VERTICAL & TYPOGRAPHIC ALIGNMENT INSIDE STAGE
+   ============================================================ */
+#verse-stage #shloka.stotra-text,
+#verse-stage #sandhi.sanskrit-text,
+#verse-stage #translit.sanskrit-text {
+  font-size: 1.38rem !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+  text-align: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#verse-stage #sandhi-translit-wrapper,
+#verse-stage .sanskrit-block {
+  margin: 0 !important;
+  padding: 0 !important;
+}
