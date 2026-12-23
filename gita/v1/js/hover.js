@@ -135,6 +135,7 @@ function linkSandhiCompounds() {
   const phraseGroupWordEls = Array.from(document.querySelectorAll("#phrase-groups .word"));
 
   let groupIndex = 0;
+  let sandhiCursor = 0; // Single forward cursor across the whole verse
 
   shlokaWords.forEach(shlokaEl => {
     const rawCompound = shlokaEl.textContent.trim();
@@ -156,31 +157,37 @@ function linkSandhiCompounds() {
     const groupId = `sg-${groupIndex++}`;
     shlokaEl.setAttribute("data-sandhi-group", groupId);
 
-    // 2. Match each split part in #sandhi (and mirror to #translit by index)
-    let searchStart = 0;
-    parts.forEach(partWord => {
-      const normPart = partWord.replace(/[ःं]/g, "");
-      let foundIdx = -1;
-
-      for (let i = searchStart; i < sandhiLineWords.length; i++) {
-        const w = sandhiLineWords[i];
-        if (w === partWord || w.replace(/[ःं]/g, "") === normPart) {
-          foundIdx = i;
+// 2. Match split parts as a CONSECUTIVE sequence in #sandhi
+    let matchStart = -1;
+    for (let i = sandhiCursor; i <= sandhiLineWords.length - parts.length; i++) {
+      let allMatch = true;
+      for (let j = 0; j < parts.length; j++) {
+        const el = sandhiWordEls[i + j];
+        if (!el || el.hasAttribute("data-sandhi-group")) {
+          allMatch = false;
+          break;
+        }
+        const w = sandhiLineWords[i + j];
+        const normPart = parts[j].replace(/[ःं]/g, "");
+        if (w !== parts[j] && w.replace(/[ःं]/g, "") !== normPart) {
+          allMatch = false;
           break;
         }
       }
-
-      if (foundIdx !== -1) {
-        if (sandhiWordEls[foundIdx]) {
-          sandhiWordEls[foundIdx].setAttribute("data-sandhi-group", groupId);
-        }
-        if (translitLineWords[foundIdx]) {
-          translitLineWords[foundIdx].setAttribute("data-sandhi-group", groupId);
-        }
-        searchStart = foundIdx + 1;
+      if (allMatch) {
+        matchStart = i;
+        break;
       }
-    });
+    }
 
+    if (matchStart !== -1) {
+      parts.forEach((_, j) => {
+        const idx = matchStart + j;
+        if (sandhiWordEls[idx]) sandhiWordEls[idx].setAttribute("data-sandhi-group", groupId);
+        if (translitLineWords[idx]) translitLineWords[idx].setAttribute("data-sandhi-group", groupId);
+      });
+      sandhiCursor = matchStart + parts.length;
+    }
     // 3. Match split parts sequentially in #meaning-order without overwriting earlier groups
     if (meaningWordEls.length > 0) {
       const firstNorm = parts[0].replace(/[ःं]/g, "");
@@ -265,8 +272,6 @@ function linkSandhiCompounds() {
     });
   });
 }
-
-
 /* ============================================================
    Attach hover listeners to split Sanskrit words
    ============================================================ */
