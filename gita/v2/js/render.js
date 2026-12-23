@@ -27,8 +27,8 @@ let sidebarViewMode = "number";
 const chapters = {
   1: chapter1,
   2: chapter2,
-  3: chapter3,
-  4: chapter4,
+//  3: chapter3,
+//  4: chapter4,
 //  5: chapter5,
 //  6: chapter6,
 //  7: chapter7,
@@ -48,8 +48,8 @@ const chapters = {
 const chapterSandhiMap = {
   1: window.SANDHI_CH1,
   2: window.SANDHI_CH2,
-  3: window.SANDHI_CH3,
-  4: window.SANDHI_CH4,
+//  3: window.SANDHI_CH3,
+//  4: window.SANDHI_CH4,
 //  5: window.SANDHI_CH5,
 //  6: window.SANDHI_CH6,
 //  7: window.SANDHI_CH7,
