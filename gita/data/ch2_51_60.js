@@ -19,7 +19,7 @@ const CH2_51_60 = [
       (Re-)birth‑bondage freed from, they go to the state free from affliction. <br>
     `,
     parts: [
-      {id: 1, role: "Persons acting", sandhi: "बुद्धि·युक्ताः हि मनीषिणः", translit: "buddhi·yuktāḥ hi manīṣiṇaḥ", guide: "for the wise, endowed with equanimous understanding"},
+      {id: 1, role: "Person(s) involved", sandhi: "बुद्धि·युक्ताः हि मनीषिणः", translit: "buddhi·yuktāḥ hi manīṣiṇaḥ", guide: "for the wise, endowed with equanimous understanding"},
       {id: 2, role: "Action", sandhi: "कर्म·जम् फलं त्यक्त्वा।", translit: "karma·jam phalaṃ tyaktvā।", guide: "having renounced the fruits born of action"},
       {id: 3, role: "Quality", sandhi: "जन्म·बन्ध·विनिर्मुक्ताः", translit: "janma·bandha·vinirmuktāḥ", guide: "freed from the bondage of repeated birth"},
       {id: 4, role: "Result / Consequence", sandhi: "पदम् गच्छन्ति अनामयम्॥", translit: "padam gacchanti anāmayam॥", guide: "attain the supreme state beyond all sorrow"}
@@ -144,9 +144,9 @@ const CH2_51_60 = [
       {id: 1, role: "Speaker", sandhi: "श्री·भगवान् उवाच।", translit: "śrī·bhagavān uvāca।", guide: "The Blessed Lord said"},
       {id: 2, role: "Condition / If–When", sandhi: "प्र·जहाति यदा कामान् सर्वान्", translit: "prajahāti yadā kāmān sarvān", guide: "when a person completely casts off all desires"},
       {id: 3, role: "Person addressed", sandhi: "पार्थ", translit: "pārtha", guide: "O Pārtha"},
-      {id: 4, role: "Setting", sandhi: "मनः·गतान्।", translit: "manaḥ·gatān।", guide: "arising within the mind"},
+      {id: 4, role: "Context/Setting", sandhi: "मनः·गतान्।", translit: "manaḥ·gatān।", guide: "arising within the mind"},
       {id: 5, role: "Quality", sandhi: "आत्मनि एव आत्मना तुष्टः", translit: "ātmani eva ātmanā tuṣṭaḥ", guide: "and is satisfied in the Self alone by the Self"},
-      {id: 6, role: "Consequence", sandhi: "स्थित·प्रज्ञः तदा उच्यते॥", translit: "sthita·prajñaḥ tadā ucyate॥", guide: "then that person is said to be of steady wisdom"}
+      {id: 6, role: "Result / Consequence", sandhi: "स्थित·प्रज्ञः तदा उच्यते॥", translit: "sthita·prajñaḥ tadā ucyate॥", guide: "then that person is said to be of steady wisdom"}
     ],
     meaningOrder: [1, 3, 2, 4, 5, 6]
   },
@@ -155,15 +155,15 @@ const CH2_51_60 = [
     id: 56,
     title: "श्लोक 56",
     shloka: `
-      दु:खेष्वनुद्विग्नमना: सुखेषु विगतस्पृह: ।<br>
-      वीतरागभयक्रोध: स्थितधीर्मुनिरुच्यते  ॥<br>
+      दुःखेषुअनुद्विग्नमनाः सुखेषु विगतस्पृहः ।<br>
+      वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते  ॥<br>
     `,
     sandhi: `
-      दुःखेषु अनुद्विग्न·मनाः सुखेषु विगत·स्पृहः।<br>
+      दुःखेषु·अनुद्विग्न·मनाः सुखेषु विगत·स्पृहः।<br>
       वीत·राग·भय·क्रोधः स्थित·धीः मुनिः उच्यते॥<br>
     `,
     translit: `
-      duḥkheṣu anudvigna·manāḥ sukheṣu vigata·spṛhaḥ।<br>
+      duḥkheṣu·anudvigna·manāḥ sukheṣu vigata·spṛhaḥ।<br>
       vīta·rāga·bhaya·krodhaḥ sthita·dhīḥ muniḥ ucyate॥<br>
     `,
     translation: `
@@ -171,10 +171,10 @@ const CH2_51_60 = [
       Disappeared (freed of) passion, fear, anger, steady of wisdom, a sage he is said to be. <br>
     `,
     parts: [
-      {id: 1, role: "Quality", sandhi: "दुःखेषु अनुद्विग्न·मनाः", translit: "duḥkheṣu anudvigna·manāḥ", guide: "whose mind remains undisturbed in sorrows"},
+      {id: 1, role: "Quality", sandhi: "दुःखेषु·अनुद्विग्न·मनाः", translit: "duḥkheṣu·anudvigna·manāḥ", guide: "whose mind remains undisturbed in sorrows"},
       {id: 2, role: "Quality", sandhi: "सुखेषु विगत·स्पृहः।", translit: "sukheṣu vigata·spṛhaḥ।", guide: "and who is free from craving in pleasures"},
       {id: 3, role: "Quality", sandhi: "वीत·राग·भय·क्रोधः", translit: "vīta·rāga·bhaya·krodhaḥ", guide: "devoid of attachment, fear, and anger"},
-      {id: 4, role: "Consequence", sandhi: "स्थित·धीः मुनिः उच्यते॥", translit: "sthita·dhīḥ muniḥ ucyate॥", guide: "such a sage is called steady in wisdom"}
+      {id: 4, role: "Result / Consequence", sandhi: "स्थित·धीः मुनिः उच्यते॥", translit: "sthita·dhīḥ muniḥ ucyate॥", guide: "such a sage is called steady in wisdom"}
     ],
     meaningOrder: [1, 2, 3, 4]
   },
@@ -255,8 +255,8 @@ const CH2_51_60 = [
       Taste excluded, taste also his, the highest/supreme having seen, it stops. <br>
     `,
     parts: [
-      {id: 1, role: "Consequence", sandhi: "विषया विनिवर्तन्ते", translit: "viṣayāḥ vinivartante", guide: "sense-objects turn away"},
-      {id: 2, role: "Person involved", sandhi: "निराहारस्य देहिनः।", translit: "nirāhārasya dehinaḥ।", guide: "of an embodied person who abstains from feeding the senses"},
+      {id: 1, role: "Result / Consequence", sandhi: "विषया विनिवर्तन्ते", translit: "viṣayāḥ vinivartante", guide: "sense-objects turn away"},
+      {id: 2, role: "Person(s) involved", sandhi: "निराहारस्य देहिनः।", translit: "nirāhārasya dehinaḥ।", guide: "of an embodied person who abstains from feeding the senses"},
       {id: 3, role: "Quality", sandhi: "रसवर्जं", translit: "rasaḥvarjam", guide: "save for the inner craving (taste) for them"},
       {id: 4, role: "Core principle", sandhi: "रसः अपि अस्य परम् दृष्ट्वा निवर्तते॥", translit: "rasaḥ api asya param dṛṣṭvā nivartate॥", guide: "even that longing ceases once the Supreme is realized"}
     ],
@@ -283,9 +283,9 @@ const CH2_51_60 = [
       The senses (that are) turbulent, seize/remove forcibly the mind. <br>
     `,
     parts: [
-      {id: 1, role: "Context", sandhi: "यततः हि अपि", translit: "yatataḥ hi api", guide: "even while striving earnestly"},
+      {id: 1, role: "Context/Setting", sandhi: "यततः हि अपि", translit: "yatataḥ hi api", guide: "even while striving earnestly"},
       {id: 2, role: "Person addressed", sandhi: "कौन्तेय", translit: "kaunteya", guide: "O son of Kuntī"},
-      {id: 3, role: "Person involved", sandhi: "पुरुषस्य विपश्चितः।", translit: "puruṣasya vipaścitaḥ।", guide: "of a wise and discerning person"},
+      {id: 3, role: "Person(s) involved", sandhi: "पुरुषस्य विपश्चितः।", translit: "puruṣasya vipaścitaḥ।", guide: "of a wise and discerning person"},
       {id: 4, role: "Core principle", sandhi: "इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभम् मनः॥", translit: "indriyāṇi pramāthīni haranti prasabham manaḥ॥", guide: "the turbulent senses forcibly carry away the mind"}
     ],
     meaningOrder: [2, 3, 1, 4]

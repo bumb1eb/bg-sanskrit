@@ -47,7 +47,7 @@ const CH2_71_72 = [
       Established in it even at the end‑time, one reaches Brahma‑nirvāṇa. <br>
     `,
     parts: [
-      {id: 1, role: "Situation", sandhi: "एषा ब्राह्मी स्थितिः", translit: "eṣā·brāhmī·sthitiḥ", guide: "this is the divine state of being established in Brahman"},
+      {id: 1, role: "Context/Setting", sandhi: "एषा ब्राह्मी स्थितिः", translit: "eṣā·brāhmī·sthitiḥ", guide: "this is the divine state of being established in Brahman"},
       {id: 2, role: "Person addressed", sandhi: "पार्थ", translit: "pārtha", guide: "O Pārtha"},
       {id: 3, role: "Result / Consequence", sandhi: "न एनाम् प्राप्य विमुह्यति ।", translit: "na enām prāpya vimuhyati ।", guide: "not having attained this state, one is deluded"},
       {id: 4, role: "Condition / If–When", sandhi: "स्थित्वा·अस्याम् अन्त·काले अपि", translit: "sthitvā·asyām anta·kāle api", guide: "remaining established in it even at the final hour of life"},

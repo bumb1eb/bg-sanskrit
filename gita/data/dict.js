@@ -7,8 +7,8 @@ window.SANDHI = {};
 // -----------------------------
 // GLOBAL NOUNS (PLACEHOLDER)
 // -----------------------------
-const NOUNS = {
-    "धृतराष्ट्र": { type: "noun", meaning: "Dhritarashtra", case: "Nominative (1st)" },
+var NOUNS = {
+  "धृतराष्ट्र": { type: "noun", meaning: "Dhritarashtra", case: "Nominative (1st)" },
   "युयुत्सवः": { type: "noun", meaning: "desiring to fight", case: "Nominative (1st)" },
   "मामकाः": { type: "noun", meaning: "my people", case: "Nominative (1st)" },
   "पाण्डवाः": { type: "noun", meaning: "sons of Pandu", case: "Nominative (1st)" },
@@ -360,7 +360,7 @@ const NOUNS = {
 
   "सञ्जय": { type: "noun", meaning: "Sanjaya", case: "Nominative (1st)" },
   "कृपया": { type: "noun", meaning: "compassion", case: "Instrumental" },
-  "आविष्टम्": { type: "noun", meaning: "entered / possessed", case: "Accusative (2nd)" },
+  "आविष्टम्": { type: "noun", meaning: "overtaken", case: "Accusative (2nd)" },
   "अश्रुपूर्ण": { type: "noun", meaning: "tear-filled", case: "Nominative (1st)" },
   "आकुल": { type: "noun", meaning: "agitated", case: "Nominative (1st)" },
   "ईक्षणम्": { type: "noun", meaning: "eye / vision", case: "Accusative (2nd)" },
@@ -372,7 +372,7 @@ const NOUNS = {
   "कश्मलम्": { type: "noun", meaning: "dirty stuff", case: "Accusative (2nd)" },
   "विषमे": { type: "noun", meaning: "in adversity", case: "Locative" },
   "समुपस्थितम्": { type: "noun", meaning: "arisen", case: "Accusative (2nd)" },
-  "जुष्टम्": { type: "noun", meaning: "engaged / associated", case: "Accusative (2nd)" },
+  "जुष्टम्": { type: "noun", meaning: "practised by", case: "Accusative (2nd)" },
   "अस्वर्ग्यम्": { type: "noun", meaning: "unheavenly", case: "Accusative (2nd)" },
   "अकीर्ति": { type: "noun", meaning: "infamy", case: "Nominative (1st)" },
   "करम्": { type: "noun", meaning: "bringing", case: "Accusative (2nd)" },
@@ -769,7 +769,8 @@ const NOUNS = {
 "काले": { type: "noun", meaning: "at the time", case: "Loc" },
 "ब्रह्म": { type: "noun", meaning: "Brahman", case: "Nom" },
 "निर्वाणम्": { type: "noun", meaning: "liberation; extinction", case: "Acc" },
-"एनाम्": { type: "noun", meaning: "this (fem.)", case: "Acc" }
+"एनाम्": { type: "noun", meaning: "this (fem.)", case: "Acc" },
+"अरि": { type: "noun", meaning: "enemy / foe", case: "Stem / Vocative (8th)" }
 
 
 
@@ -791,7 +792,7 @@ const NOUNS = {
 // -----------------------------
 // GLOBAL VERBS (PLACEHOLDER)
 // -----------------------------
-const VERBS = {
+var VERBS = {
     "उवाच": { type: "verb", meaning: "said" },
   "समवेता": { type: "verb", meaning: "assembled" },
   "समवेताः": { type: "verb", meaning: "assembled" },
@@ -880,7 +881,7 @@ const VERBS = {
 
 "उवाच": { type: "verb", meaning: "spoke", case: null },
   "विषीदन्तम्": { type: "verb", meaning: "grieving", case: null },
-  "उपपद्यते": { type: "verb", meaning: "befits / occurs", case: null },
+  "उपपद्यते": { type: "verb", meaning: "befits", case: null },
   "त्यक्त्वा": { type: "verb", meaning: "having abandoned", case: null },
   "उत्तिष्ठ": { type: "verb", meaning: "arise", case: null },
   "योत्स्य": { type: "verb", meaning: "will fight", case: null },
@@ -1028,7 +1029,7 @@ const VERBS = {
 // -----------------------------
 // GLOBAL PRONOUNS (PLACEHOLDER)
 // -----------------------------
-const PRONOUNS = {
+var PRONOUNS = {
     "किम्": { type: "pronoun", meaning: "what" },
   "तव": { type: "pronoun", meaning: "your" },
   "एताम्": { type: "pronoun", meaning: "this" },
@@ -1123,7 +1124,7 @@ const PRONOUNS = {
 // -----------------------------
 // GLOBAL ADJECTIVES (PLACEHOLDER)
 // -----------------------------
-const ADJECTIVES = {
+var ADJECTIVES = {
     "महतीं": { type: "adjective", meaning: "great" },
   "महतीम्": { type: "adjective", meaning: "great" },
   "धीमता": { type: "adjective", meaning: "intelligent" },
@@ -1162,7 +1163,7 @@ const ADJECTIVES = {
   "परम": { type: "adjective", meaning: "supreme" },
   "महान्": { type: "adjective", meaning: "great" },
   "प्रहरणाः": { type: "adjective", meaning: "weapon‑bearing", case: "Nominative (1st)" },
-  "समुपस्थितम्": { type: "adjective", meaning: "present / standing near", case: "Accusative (2nd)" },
+//  "समुपस्थितम्": { type: "adjective", meaning: "present / standing near", case: "Accusative (2nd)" },
   "अवस्थितान्": { type: "adjective", meaning: "standing / positioned", case: "Accusative (2nd plural)" },
   "प्रिय": { type: "adjective", meaning: "dear / pleasing", case: "Nominative (1st)" },
   "समागताः": { type: "adjective", meaning: "assembled / gathered", case: "Nominative (1st plural)" },
@@ -1290,6 +1291,7 @@ const ADJECTIVES = {
 "अचल": { type: "adjective", meaning: "unmoving; steady", case: "Nom" },
 "प्रतिष्ठम्": { type: "adjective", meaning: "established; firm", case: "Acc" },
 "आपूर्यमाणम्": { type: "adjective", meaning: "being filled; ever‑filled", case: "Acc" },
+"पूजार्हौ": { type: "adjective", meaning: "worthy of worship / reverence (both)", case: "Nominative (1st) Dual" }
 
 
 
@@ -1309,7 +1311,7 @@ const ADJECTIVES = {
 // -----------------------------
 // GLOBAL INDECLINABLES (PLACEHOLDER)
 // -----------------------------
-const INDECLINABLES = {
+var INDECLINABLES = {
   "च": { type: "indeclinable", meaning: "and" },
   "एव": { type: "indeclinable", meaning: "indeed" },
   "तु": { type: "indeclinable", meaning: "but" },

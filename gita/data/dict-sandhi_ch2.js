@@ -1,12 +1,12 @@
 window.SANDHI_CH2 = {
   1: {
-    "कृपयाविष्टमश्रुपूर्णाकुलेक्षणम्": { type: "sandhi", meaning: "कृपया + आविष्टम् + अश्रु + पूर्ण + आकुल + ईक्षणम् = compassion-entered, tear-filled, agitated-eyed", case: "Accusative (2nd)" },
+    "कृपयाविष्टमश्रुपूर्णाकुलेक्षणम्": { type: "sandhi", meaning: "कृपया + आविष्टम् + अश्रुपूर्ण + आकुल + ईक्षणम् = compassion-entered, tear-filled, agitated-eyed", case: "Accusative (2nd)" },
     "विषीदन्तमिदं": { type: "sandhi", meaning: "विषीदन्तम् + इदं = the grieving one + this", case: "Accusative (2nd)" },
     "वाक्यमुवाच": { type: "sandhi", meaning: "वाक्यम् + उवाच = word + spoke", case: null }
   },
 
   2: {
-    "श्रीभगवानुवाच": { type: "sandhi", meaning: "श्रीभगवान + उवाच = the Lord spoke", case: null },
+    "श्रीभगवानुवाच": { type: "sandhi", meaning: "श्रीभगवान् + उवाच = the Lord spoke", case: null },
 	"कुतस्त्वा": { type: "sandhi", meaning: "कुतः + त्वा = from where + you", case: null },
     "कश्मलमिदं": { type: "sandhi", meaning: "कश्मलम् + इदं = dirt + this", case: "Accusative (2nd)" },
     "अनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन": { type: "sandhi", meaning: "अनार्य + जुष्टम् + अस्वर्ग्यम् + अकीर्ति + करम् + अर्जुन = un-Aryan, unheavenly, fame-destroying, O Arjuna", case: null }
@@ -20,15 +20,15 @@ window.SANDHI_CH2 = {
   },
 
   4: {
-    "कथंभीष्ममहंसङ्ख्ये": { type: "sandhi", meaning: "कथं + भीष्मम् + अहं + सङ्ख्ये = how + Bhishma + I + in battle", case: null },
+ //   "कथंभीष्ममहंसङ्ख्ये": { type: "sandhi", meaning: "कथं + भीष्मम् + अहं + सङ्ख्ये = how + Bhishma + I + in battle", case: null },
     "भीष्ममहं": { type: "sandhi", meaning: "भीष्मम् + अहं = Bhishma + I", case: null },
     "प्रतियोत्स्यामि": { type: "sandhi", meaning: "प्रति + योत्स्यामि = against + shall fight", case: null },
-	"पूजार्हावरिसूदन": { type: "sandhi", meaning: "पूजार्हावरि + सूदन = worthy of worship + destroyer of foes (Krishna)", case: null }
+	"पूजार्हावरिसूदन": { type: "sandhi", meaning: "पूजार्हौ + अरि + सूदन = worthy of worship + destroyer of foes (Krishna)", case: null }
   },
 
   5: {
     "गुरूनहत्वा": { type: "sandhi", meaning: "गुरून् + अहत्वा = teachers + not having slain", case: null },
-    "महानुभावान्": { type: "sandhi", meaning: "महान् + अनुभावान् = great + souled ones", case: "Accusative (2nd)" },
+  //  "महानुभावान्": { type: "sandhi", meaning: "महान् + अनुभावान् = great + souled ones", case: "Accusative (2nd)" },
     "भैक्ष्यमपीह": { type: "sandhi", meaning: "भैक्ष्यम् + अपि + इह = alms + even + here", case: null },
     "हत्वार्थकामांस्तु": { type: "sandhi", meaning: "हत्वा + अर्थ + कामान् + तु = having slain + wealth + desirers + indeed", case: null },
     "रुधिरप्रदिग्धान्": { type: "sandhi", meaning: "रुधिर + प्रदिग्धान् = blood + smeared", case: "Accusative (2nd)" },
@@ -36,11 +36,11 @@ window.SANDHI_CH2 = {
   },
 
   6: {
-    "चैतद्विद्म": { type: "sandhi", meaning: " च + एतत् + विद्मः = and + this + we know", case: null },
+    "चैतद्विद्मः": { type: "sandhi", meaning: " च + एतत् + विद्मः = and + this + we know", case: null },
     "कतरन्नो": { type: "sandhi", meaning: "कतरम् + नः = which + for us", case: null },
-    "स्तेऽवस्थिता": { type: "sandhi", meaning: "ते + अवस्थिताः = they + being stationed", case: null },
-    "यानेवहत्वा": { type: "sandhi", meaning: "यान् + एव + हत्वा = those + indeed + having slain", case: null },
-    "तेऽवस्थिता": { type: "sandhi", meaning: "ते + अवस्थिताः = they + standing", case: "Nominative (1st)" },
+    "स्तेऽवस्थिताः": { type: "sandhi", meaning: "ते + अवस्थिताः = they + standing", case: null },
+    "यानेव": { type: "sandhi", meaning: "यान् + एव = those + indeed ", case: null },
+  //  "तेऽवस्थिता": { type: "sandhi", meaning: "ते + अवस्थिताः = they + standing", case: "Nominative (1st)" },
 	"यद्वा" : { type: "sandhi", meaning: "यद् + वा = whether + or", case: null }
   },
 
@@ -79,12 +79,12 @@ window.SANDHI_CH2 = {
     "श्रीभगवानुवाच": { type: "sandhi", meaning: "श्रीभगवान + उवाच = the Lord spoke", case: null },
 	"अशोच्यानन्वशोचस्त्वं": { type: "sandhi", meaning: "अशोच्यान् + अन्वशोचस् + त्वं = the not‑to‑be‑grieved + you grieve + you", case: null },
     "प्रज्ञावादांश्च": { type: "sandhi", meaning: "प्रज्ञा + वादांश् + च = wisdom + words + and", case: null },
-    "गतासूनगतासूंश्च": { type: "sandhi", meaning: "गताः + असून् + अगताः + असूंश् + च = departed + lives + non‑departed + lives + and", case: null },
+    "गतासूनगतासूंश्च": { type: "sandhi", meaning: "गतासून् + अगतासून् + च = departed + lives + non‑departed + lives + and", case: null },
     "नानुशोचन्ति": { type: "sandhi", meaning: "न + अनुशोचन्ति = not + grieve", case: null }
   },
 
   12: {
-    "त्वेवाहं": { type: "sandhi", meaning: "त्वा + एव + अहं = you + indeed + I", case: null },
+    "त्वेवाहं": { type: "sandhi", meaning: "तु + एव + अहं = you + indeed + I", case: null },
     "नासं": { type: "sandhi", meaning: "न + आसम् = not + was", case: null },
     "नेमे": { type: "sandhi", meaning: "न + इमे = not + these", case: null },
     "चैव": { type: "sandhi", meaning: "च + एव = and + indeed", case: null },
@@ -106,14 +106,14 @@ window.SANDHI_CH2 = {
     "व्यथयन्त्येते": { type: "sandhi", meaning: "व्यथयन्ति + एते = afflict + these", case: null },
     "पुरुषर्षभ": { type: "sandhi", meaning: "पुरुष + ऋषभ = man + best", case: null },
     "समदुःखसुखं": { type: "sandhi", meaning: "सम + दुःख + सुखम् = equal + pain + pleasure", case: null },
-    "सोऽमृतत्वाय": { type: "sandhi", meaning: "सः + अमृतत्वाय = he + for immortality", case: null }
+    "सोऽमृतत्वाय": { type: "sandhi", meaning: "सः + अमृतत्व + अर्हति = he + for immortality", case: null }
   },
 
   16: {
     "नासतो": { type: "sandhi", meaning: "न + असतः = not + of the unreal", case: null },
     "नाभावो": { type: "sandhi", meaning: "न + अभावः = not + non‑being", case: null },
     "उभयोरपि": { type: "sandhi", meaning: "उभयोः + अपि = of both + even", case: null },
-    "दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः": { type: "sandhi", meaning: "दृष्टः + अन्तः + त्व + अनयोः + तत्त्व + दर्शिभिः = seen + end + indeed + of these two + truth + seers", case: null }
+    "दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः": { type: "sandhi", meaning: "दृष्टः + अन्तः + तु + अनयोः + तत्त्व + दर्शिभिः = seen + end + indeed + of these two + truth + seers", case: null }
     
   },
 
@@ -178,7 +178,7 @@ window.SANDHI_CH2 = {
 
   27: {
     "मृत्युर्ध्रुवं": { type: "sandhi", meaning: "मृत्युः + ध्रुवं  = death + certain", case: null },
-	"तस्मादपरिहार्येऽर्थे": { type: "sandhi", meaning: "तस्मात् + अपरिहार्ये  = therefore + inevitable", case: null }
+	"तस्मादपरिहार्येऽर्थे": { type: "sandhi", meaning: "तस्मात् + अपरिहार्ये + अर्थे = therefore + inevitable", case: null }
   },
 
   28: {
@@ -195,7 +195,7 @@ window.SANDHI_CH2 = {
     "चान्यः": { type: "sandhi", meaning: "च + अन्यः = and + another", case: null },
     "आश्चर्यवच्चैनमन्यः": { type: "sandhi", meaning: "आश्चर्यवत् + च + एनम् + अन्यः = as wondrous + and + this + another", case: null },
     "श्रुत्वाप्येनं": { type: "sandhi", meaning: "श्रुत्वा + अपि + एनं = having heard + even + this", case: null },
-    "न चैव": { type: "sandhi", meaning: "न + च + एव = not + and + indeed", case: null }
+    "चैव": { type: "sandhi", meaning: "च + एव = not + and + indeed", case: null }
   },
 
   30: {
@@ -259,8 +259,9 @@ window.SANDHI_CH2 = {
 
   39: {
     "तेऽभिहिता": { type: "sandhi", meaning: "ते + अभिहिता = to you + declared", case: null },
-    "त्विमां": { type: "sandhi", meaning: "त्व + इमाम् = you + this", case: null },
-    "कर्मबन्धं": { type: "sandhi", meaning: "कर्म + बन्धम् = action + bondage", case: null }
+    "त्विमां": { type: "sandhi", meaning: "तु + इमाम् = but + this", case: null },
+    "कर्मबन्धं": { type: "sandhi", meaning: "कर्म + बन्धम् = action + bondage", case: null },
+	"बुद्धिर्योगे": { type: "sandhi", meaning: "बुद्धिः + योगे = wisdom + in Yoga", case: null }
   },
 
   40: {
@@ -330,14 +331,14 @@ window.SANDHI_CH2 = {
   },
 
   48: {
-    "योगस्थ": { type: "sandhi", meaning: "योग + स्थः = established + in yoga", case: null },
-    "कर्माणि": { type: "sandhi", meaning: "कर्म + आनि = actions", case: null },
-    "त्यक्त्वा": { type: "sandhi", meaning: "त्यक्त्वा = having abandoned", case: null },
-    "धनञ्जय": { type: "sandhi", meaning: "धनञ्जय = O Dhanañjaya (Arjuna)", case: null },
-    "सिद्ध्यसिद्ध्यो": { type: "sandhi", meaning: "सिद्धि + असिद्ध्योः = success + and failure", case: null },
-    "भूत्वा": { type: "sandhi", meaning: "भूत्वा = having become", case: null },
-    "समत्वं": { type: "sandhi", meaning: "समत्वम् = equanimity", case: null },
-    "उच्यते": { type: "sandhi", meaning: "उच्यते = is called", case: null }
+    "योगस्थः": { type: "sandhi", meaning: "योग + स्थः = established + in yoga", case: null },
+//    "कर्माणि": { type: "sandhi", meaning: "कर्म + आनि = actions", case: null },
+//    "त्यक्त्वा": { type: "sandhi", meaning: "त्यक्त्वा = having abandoned", case: null },
+//    "धनञ्जय": { type: "sandhi", meaning: "धनञ्जय = O Dhanañjaya (Arjuna)", case: null },
+    "सिद्ध्यसिद्ध्योः": { type: "sandhi", meaning: "सिद्धि + असिद्ध्योः = success + and failure", case: null },
+ //   "भूत्वा": { type: "sandhi", meaning: "भूत्वा = having become", case: null },
+ //  "समत्वं": { type: "sandhi", meaning: "समत्वम् = equanimity", case: null },
+ //   "उच्यते": { type: "sandhi", meaning: "उच्यते = is called", case: null }
   },
 
   49: {
@@ -392,9 +393,9 @@ window.SANDHI_CH2 = {
 },
 
 56: {
-  "दुखेष्वनुद्विग्नमना": { type: "sandhi", meaning: "दुःखेषु + अनुद्विग्न + मनाः = in sorrows + undisturbed + mind", case: null },
-  "विगतस्पृह": { type: "sandhi", meaning: "विगत + स्पृहः = free from + longing", case: null },
-  "वीतरागभयक्रोध": { type: "sandhi", meaning: "वीत + राग + भय + क्रोधः = free from + attachment + fear + anger", case: null },
+  "दुःखेषुअनुद्विग्नमनाः": { type: "sandhi", meaning: "दुःखेषु + अनुद्विग्न + मनाः = in sorrows + undisturbed + mind", case: null },
+  "विगतस्पृहः": { type: "sandhi", meaning: "विगत + स्पृहः = free from + longing", case: null },
+  "वीतरागभयक्रोधः": { type: "sandhi", meaning: "वीत + राग + भय + क्रोधः = free from + attachment + fear + anger", case: null },
   "स्थितधीर्मुनिरुच्यते": { type: "sandhi", meaning: "स्थित + धीः + मुनिः + उच्यते = steady + intellect + sage + is called", case: null }
 },
 
@@ -438,7 +439,7 @@ window.SANDHI_CH2 = {
   63: {
     "क्रोधाद्भवति": { type: "sandhi", meaning: "क्रोधात् + भवति = from anger + arises", case: null },
     "सम्मोहात्स्मृतिविभ्रमः": { type: "sandhi", meaning: "सम्मोहात् + स्मृति + विभ्रमः = from delusion + memory + confusion", case: null },
-    "स्मृतिभ्रंशाद्": { type: "sandhi", meaning: "स्मृति + ्रंशाद् = memory + loss/from fall", case: null },
+    "स्मृतिभ्रंशाद्": { type: "sandhi", meaning: "स्मृति + भ्रंशात् = memory + loss/from fall", case: null },
     "बुद्धिनाशात्प्रणश्यति": { type: "sandhi", meaning: "बुद्धि + नाशात् + प्रणश्यति = intellect + destruction + perishes", case: null },
     "बुद्धिनाशो": { type: "sandhi", meaning: "बुद्धि + नाशः = intellect + destruction", case: null }
   },

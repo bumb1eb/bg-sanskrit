@@ -134,7 +134,7 @@ const CH2_21_30 = [
     parts: [
       {id: 1, role: "Core principle", sandhi: "अव्यक्तः·अयम् अचिन्त्यः·अयम्", translit: "avyaktaḥ·ayam acintyaḥ·ayam", guide: "this Self is unmanifest and beyond thought"},
       {id: 2, role: "Core principle", sandhi: "अविकार्यः·अयम् उच्यते।", translit: "avikāryaḥ·ayam ucyate।", guide: "and it is declared to be immutable"},
-      {id: 3, role: "Reason", sandhi: "तस्मात्·एवम् विदित्वा·एनं", translit: "tasmāt·evam viditvā·enaṃ", guide: "therefore, knowing this Self to be such"},
+      {id: 3, role: "Reason / Because", sandhi: "तस्मात्·एवम् विदित्वा·एनं", translit: "tasmāt·evam viditvā·enaṃ", guide: "therefore, knowing this Self to be such"},
       {id: 4, role: "Guidance / Advice", sandhi: "न·अनुशोचितुम्·अर्हसि॥", translit: "na·anuśocitum·arhasi॥", guide: "you ought not to grieve"}
     ],
     meaningOrder: [1, 2, 3, 4]
@@ -162,7 +162,7 @@ const CH2_21_30 = [
     parts: [
       {id: 1, role: "Quality", sandhi: "अथ च·एनं नित्य·जातम्", translit: "atha ca·enaṃ nitya·jātam", guide: "even if you think this Self is constantly born"},
       {id: 2, role: "Quality", sandhi: "नित्यं वा मन्यसे मृतम्।", translit: "nityaṃ vā manyase mṛtam।", guide: "or that it constantly dies"},
-      {id: 3, role: "Reason", sandhi: "तथा·अपि त्वं", translit: "tathā·api tvaṃ", guide: "even so, you"},
+      {id: 3, role: "Reason / Because", sandhi: "तथा·अपि त्वं", translit: "tathā·api tvaṃ", guide: "even so, you"},
       {id: 4, role: "Person addressed", sandhi: "महाबाहो", translit: "mahābāho", guide: "O mighty-armed (Arjuna)"},
       {id: 5, role: "Guidance / Advice", sandhi: "न·एवम् शोचितुम्·अर्हसि॥", translit: "na·evam śocitum·arhasi॥", guide: "ought not to grieve for it thus"}
     ],
@@ -178,11 +178,11 @@ const CH2_21_30 = [
     `,
     sandhi: `
       जातस्य हि ध्रुवः मृत्युः ध्रुवं जन्म मृतस्य च।<br>
-      तस्मात् अपरिहार्ये अर्थे न त्वं शोचितुम् अर्हसि ॥<br>
+      तस्मात्·अपरिहार्ये·अर्थे न त्वं शोचितुम् अर्हसि ॥<br>
     `,
     translit: `
       jātasya hi dhruvaḥ mṛtyuḥ dhruvaṃ janma mṛtasya ca।<br>
-      tasmāt aparihārye arthe na tvaṁ śocitum arhasi॥<br>
+      tasmāt·aparihārye·arthe na tvaṁ śocitum arhasi॥<br>
     `,
     translation: `
       Of the born indeed certain death; and certain bith of the dead;<br>
@@ -191,7 +191,7 @@ const CH2_21_30 = [
     parts: [
       {id: 1, role: "Core principle", sandhi: "जातस्य हि ध्रुवः मृत्युः", translit: "jātasya hi dhruvaḥ mṛtyuḥ", guide: "for death is certain for one who is born"},
       {id: 2, role: "Core principle", sandhi: "ध्रुवं जन्म मृतस्य च।", translit: "dhruvaṃ janma mṛtasya ca।", guide: "and rebirth is certain for one who has died"},
-      {id: 3, role: "Guidance / Advice", sandhi: "तस्मात् अपरिहार्ये अर्थे", translit: "tasmāt aparihārye arthe", guide: "therefore, over an unavoidable matter"},
+      {id: 3, role: "Guidance / Advice", sandhi: "तस्मात्·अपरिहार्ये·अर्थे", translit: "tasmāt·aparihārye·arthe", guide: "therefore, over an unavoidable matter"},
       {id: 4, role: "Guidance / Advice", sandhi: "न त्वं शोचितुम् अर्हसि ॥", translit: "na tvaṁ śocitum arhasi॥", guide: "you ought not to grieve"}
     ],
     meaningOrder: [1, 2, 4, 3]
@@ -235,11 +235,11 @@ const CH2_21_30 = [
     `,
     sandhi: `
       आश्चर्यवत् पश्यति कश्चित्·एनम् आश्चर्यवत् वदति तथा·एव च·अन्यः।<br>
-      आश्चर्यवत् च·एनम् अन्यः शृणोति श्रुत्वा·अपि·एनं वेद न·च·एव कश्चित्॥<br>
+      आश्चर्यवत् च·एनम् अन्यः शृणोति श्रुत्वा·अपि·एनं वेद न च·एव कश्चित्॥<br>
     `,
     translit: `
       āścaryavat paśyati kaścit·enaṃ āścaryavat vadati tathā·eva ca·anyaḥ।<br>
-      āścaryavat ca·enaṃ anyaḥ śṛṇoti śrutvā·api·enaṃ veda na·ca·eva kaścit॥<br>
+      āścaryavat ca·enaṃ anyaḥ śṛṇoti śrutvā·api·enaṃ veda na ca·eva kaścit॥<br>
     `,
     translation: `
       Wonderously sees someone this, and wonderously speaks thus indeed others;<br>
@@ -249,7 +249,7 @@ const CH2_21_30 = [
       {id: 1, role: "Action", sandhi: "आश्चर्यवत् पश्यति कश्चित्·एनम्", translit: "āścaryavat paśyati kaścit·enaṃ", guide: "some behold this Self as a wonder"},
       {id: 2, role: "Action", sandhi: "आश्चर्यवत् वदति तथा·एव च·अन्यः।", translit: "āścaryavat vadati tathā·eva ca·anyaḥ।", guide: "and another speaks of it likewise as a wonder"},
       {id: 3, role: "Action", sandhi: "आश्चर्यवत् च·एनम् अन्यः शृणोति", translit: "āścaryavat ca·enaṃ anyaḥ śṛṇoti", guide: "another hears of it as a wonder"},
-      {id: 4, role: "Result / Consequence", sandhi: "श्रुत्वा·अपि·एनं वेद न·च·एव कश्चित्॥", translit: "śrutvā·api·enaṃ veda na·ca·eva kaścit॥", guide: "and yet, even after hearing, scarcely anyone truly knows it"}
+      {id: 4, role: "Result / Consequence", sandhi: "श्रुत्वा·अपि·एनं वेद न·च·एव कश्चित्॥", translit: "śrutvā·api·enaṃ veda na ca·eva kaścit॥", guide: "and yet, even after hearing, scarcely anyone truly knows it"}
     ],
     meaningOrder: [1, 2, 3, 4]
   },
@@ -275,9 +275,9 @@ const CH2_21_30 = [
     `,
     parts: [
       {id: 1, role: "Core principle", sandhi: "देही नित्यं अवध्यः·अयम्", translit: "dehī nityaṃ avadhyo·ayaṃ", guide: "this embodied Self is eternally indestructible"},
-      {id: 2, role: "Place or setting", sandhi: "देहे सर्वस्य", translit: "dehe sarvasya", guide: "within the body of every being"},
+      {id: 2, role: "Context/Setting", sandhi: "देहे सर्वस्य", translit: "dehe sarvasya", guide: "within the body of every being"},
       {id: 3, role: "Person addressed", sandhi: "भारत।", translit: "bhārata।", guide: "O Bhārata"},
-      {id: 4, role: "Reason", sandhi: "तस्मात्·सर्वाणि भूतानि", translit: "tasmāt·sarvāṇi bhūtāni", guide: "therefore, for any living beings"},
+      {id: 4, role: "Reason / Because", sandhi: "तस्मात्·सर्वाणि भूतानि", translit: "tasmāt·sarvāṇi bhūtāni", guide: "therefore, for any living beings"},
       {id: 5, role: "Guidance / Advice", sandhi: "न त्वं शोचितुम्·अर्हसि॥", translit: "na tvaṃ śocitum·arhasi॥", guide: "you ought not to grieve"}
     ],
     meaningOrder: [3, 1, 2, 4, 5]

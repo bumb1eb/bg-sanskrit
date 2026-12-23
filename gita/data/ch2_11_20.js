@@ -8,7 +8,7 @@ const CH2_11_20 = [
       गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः॥<br>
     `,
     sandhi: `
-      श्रीभगवान·उवाच।<br>
+      श्रीभगवान·उवाच ।<br>
       अशोच्यान्·अन्वशोचस्·त्वं प्रज्ञा·वादांश्·च भाषसे।<br>
       गतासून्·अगतासून्·च न·अनुशोचन्ति पण्डिताः॥<br>
     `,
@@ -26,7 +26,7 @@ const CH2_11_20 = [
       {id: 1, role: "Speaker", sandhi: "श्रीभगवान·उवाच।", translit: "śrībhagavān·uvāca।", guide: "The Blessed Lord said"},
       {id: 2, role: "Refutation / Correction", sandhi: "अशोच्यान्·अन्वशोचस्·त्वं", translit: "aśocyān·anvaśocas·tvaṃ", guide: "you grieve for those who should not be grieved for"},
       {id: 3, role: "Contrast / Distinction", sandhi: "प्रज्ञा·वादांश्·च भाषसे।", translit: "prajñā·vādāṃś·ca bhāṣase।", guide: "yet you speak words of wisdom"},
-      {id: 4, role: "What is affected?", sandhi: "गतासून्·अगतासून्·च", translit: "gatāsūn·agatāsūṃś·ca", guide: "for the dead or for the living"},
+      {id: 4, role: "Object", sandhi: "गतासून्·अगतासून्·च", translit: "gatāsūn·agatāsūṃś·ca", guide: "for the dead or for the living"},
       {id: 5, role: "Core principle", sandhi: "न·अनुशोचन्ति पण्डिताः॥", translit: "na·anuśocanti paṇḍitāḥ॥", guide: "the truly wise never grieve"}
     ],
     meaningOrder: [1, 2, 3, 5, 4]
@@ -48,15 +48,15 @@ const CH2_11_20 = [
       na ca·eva na·bhaviṣyāmaḥ sarve vayaṃ·ataḥ param॥<br>
     `,
     translation: `
-      Never indeed was I at any perid of time not existing, nor you, nor these lords of men;<br>
+      Never indeed was I at any period of time not existing, nor you, nor these lords of men;<br>
       Nor indeed shall we not be in the future, all of us, hereafter. <br>
     `,
     parts: [
       {id: 1, role: "Core principle", sandhi: "न तु·एव·अहं जातु न·आसम्", translit: "na tu·eva·aham jātu na·āsam", guide: "never indeed was there a time when I did not exist"},
       {id: 2, role: "Core principle", sandhi: "न त्वं न·इमे जनाधिपाः।", translit: "na tvam na·ime janādhipāḥ।", guide: "nor you, nor these rulers of men"},
       {id: 3, role: "Core principle", sandhi: "न च·एव न भविष्यामः", translit: "na ca·eva na·bhaviṣyāmaḥ", guide: "nor indeed shall we ever cease to exist"},
-      {id: 4, role: "Pesons involved", sandhi: "सर्वे वयम्", translit: "sarve vayaṃ", guide: "all of us"},
-      {id: 5, role: "Context", sandhi: "अतः परम्॥", translit: "ataḥ param॥", guide: "hereafter / in the future"}
+      {id: 4, role: "Person(s) involved", sandhi: "सर्वे वयम्", translit: "sarve vayaṃ", guide: "all of us"},
+      {id: 5, role: "Context/Setting", sandhi: "अतः परम्॥", translit: "ataḥ param॥", guide: "hereafter / in the future"}
     ],
     meaningOrder: [1, 2, 4, 3, 5]
   },
@@ -97,11 +97,11 @@ const CH2_11_20 = [
       आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥<br>
     `,
     sandhi: `
-      मात्रा·स्पर्शाः·कौन्तेय·शीत·उष्ण·सुख·दुःखदाः।<br>
+      मात्रा·स्पर्शाः·तु कौन्तेय·शीत·उष्ण·सुख·दुःख·दाः।<br>
       आगम·अपायिनः·अनित्याः·तांस्·तितिक्षस्व·भारत॥<br>
     `,
     translit: `
-      mātrā·sparśāḥ·kaunteya·śīta·uṣṇa·sukha·duḥkha·dāḥ।<br>
+      mātrā·sparśāḥ·tu kaunteya·śīta·uṣṇa·sukha·duḥkha·dāḥ।<br>
       āgama·apāyinaḥ·anityāḥ·tāṃs·titikṣasva·bhārata॥<br>
     `,
     translation: `
@@ -109,14 +109,14 @@ const CH2_11_20 = [
       Coming‑and‑going, impermanent — endure them, O Bhārata. <br>
     `,
     parts: [
-      {id: 1, role: "Context", sandhi: "मात्रा·स्पर्शाः", translit: "mātrā·sparśāḥ", guide: "contacts between the senses and their objects"},
+      {id: 1, role: "Context/Setting", sandhi: "मात्रा·स्पर्शाः·तु", translit: "mātrā·sparśāḥ·tu", guide: "contacts between the senses and their objects"},
       {id: 2, role: "Person addressed", sandhi: "कौन्तेय", translit: "kaunteya", guide: "O son of Kuntī"},
-      {id: 3, role: "Context", sandhi: "शीत·उष्ण·सुख·दुःखदाः।", translit: "śīta·uṣṇa·sukha·duḥkha·dāḥ।", guide: "give rise to cold and heat, pleasure and pain"},
-      {id: 4, role: "Context", sandhi: "आगम·अपायिनः·अनित्याः", translit: "āgama·apāyinaḥ·anityāḥ", guide: "they come and go and are impermanent"},
+      {id: 3, role: "Context/Setting", sandhi: "शीत·उष्ण·सुख·दुःख·दाः।", translit: "śīta·uṣṇa·sukha·duḥkha·dāḥ।", guide: "give rise to cold and heat, pleasure and pain"},
+      {id: 4, role: "Context/Setting", sandhi: "आगम·अपायिनः·अनित्याः", translit: "āgama·apāyinaḥ·anityāḥ", guide: "they come and go and are impermanent"},
       {id: 5, role: "Guidance / Advice", sandhi: "तांस्·तितिक्षस्व", translit: "tāṃs·titikṣasva", guide: "endure them patiently"},
-      {id: 6, role: "Person addressed", sandhi: "भारत॥", translit: "bhārata॥", guide: "O Bhārata"}
+      {id: 6, role: "Person addressed", sandhi: "भारत॥", translit: "bhārata॥", guide: "O Bhārata (descendant of Bharat)"}
     ],
-    meaningOrder: [2, 1, 3, 4, 5, 6]
+    meaningOrder: [2, 6, 1, 3, 4, 5]
   },
 
   {
@@ -127,23 +127,23 @@ const CH2_11_20 = [
       समदुःखसुखं धीरं सोऽमृतत्वाय कल्पते ॥<br>
     `,
     sandhi: `
-      यं·हि·न·व्यथयन्ति·एते·पुरुषम्·पुरुष·ऋषभ।<br>
-      सम·दुःख·सुखम्·धीरम्·सः·अमृतत्व·अर्हति॥<br>
+      यं हि न·व्यथयन्ति·एते·पुरुषम् पुरुष·ऋषभ।<br>
+      सम·दुःख·सुखम् धीरम् सः·अमृतत्व·अर्हति कल्पते॥<br>
     `,
     translit: `
       yaṃ·hi·na·vyathayanti·ete·puruṣam·puruṣa·ṛṣabha।<br>
-      sama·duḥkha·sukham·dhīram·saḥ·amṛtatva·arhati॥<br>
+      sama·duḥkha·sukham dhīram saḥ·amṛtatva·arhati kalpate॥<br>
     `,
     translation: `
       Whom indeed do not afflict these, O best of men;<br>
       (One who is) Equal in pain (and) pleasure, the steadfast one — he is immortality eligible. <br>
     `,
     parts: [
-      {id: 1, role: "Condition", sandhi: "यं·हि·न·व्यथयन्ति·एते", translit: "yaṃ·hi·na·vyathayanti·ete", guide: "whom indeed these (sense contacts) do not disturb"},
-      {id: 2, role: "Person involved", sandhi: "पुरुषम्", translit: "puruṣam", guide: "that person"},
+      {id: 1, role: "Condition / If–When", sandhi: "यं·हि·न·व्यथयन्ति·एते", translit: "yaṃ·hi·na·vyathayanti·ete", guide: "whom indeed these (sense contacts) do not disturb"},
+      {id: 2, role: "Person(s) involved", sandhi: "पुरुषम्", translit: "puruṣam", guide: "that person"},
       {id: 3, role: "Person addressed", sandhi: "पुरुष·ऋषभ।", translit: "puruṣa·ṛṣabha।", guide: "O best among men"},
       {id: 4, role: "Quality", sandhi: "सम·दुःख·सुखम्·धीरम्", translit: "sama·duḥkha·sukham·dhīram", guide: "who remains steady and equal in pain and pleasure"},
-      {id: 5, role: "Result / Consequence", sandhi: "सः·अमृतत्व·अर्हति॥", translit: "saḥ·amṛtatva·arhati॥", guide: "he becomes fit for immortality"}
+      {id: 5, role: "Result / Consequence", sandhi: "सः·अमृतत्व·अर्हति कल्पते॥", translit: "saḥ·amṛtatva·arhati kalpate॥", guide: "he becomes fit for immortality"}
     ],
     meaningOrder: [3, 2, 4, 1, 5]
   },
@@ -156,24 +156,25 @@ const CH2_11_20 = [
       उभयोरपि दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः ॥<br>
     `,
     sandhi: `
-      न·असतः·विद्यते·भावः·न·अभावः विद्यते सतः।<br>
-      उभयोः·अपि·दृष्टः·अन्तः·त्·अनयोः·तत्त्व·दर्शिभिः॥<br>
+      न·असतः विद्यते भावः न·अभावः विद्यते सतः।<br>
+      उभयोः·अपि दृष्टः·अन्तः·त्·अनयोः·तत्त्व·दर्शिभिः॥<br>
     `,
     translit: `
-      na·asataḥ·vidyate·bhāvaḥ·na·abhāvaḥ vidyate sataḥ।<br>
-      ubhayoḥ·api·dṛṣṭaḥ·antaḥ·tu·anayoḥ·tattva·darśibhiḥ॥<br>
+      na·asataḥ vidyate bhāvaḥ na·abhāvaḥ vidyate sataḥ।<br>
+      ubhayoḥ·api dṛṣṭaḥ·antaḥ·tu·anayoḥ·tattva·darśibhiḥ॥<br>
     `,
     translation: `
       No unreal exists (in) being; No not-being exits of the real;<br>
       Of both (real and unreal) also (having) observed, (in) the end indeed, of these two, (the) essence (by) the seers. <br>
     `,
     parts: [
-      {id: 1, role: "Core principle", sandhi: "न·असतः·विद्यते·भावः", translit: "na·asataḥ·vidyate·bhāvaḥ", guide: "the unreal has no true existence"},
+      {id: 1, role: "Core principle", sandhi: "न·असतः विद्यते भावः", translit: "na·asataḥ vidyate bhāvaḥ", guide: "the unreal has no true existence"},
       {id: 2, role: "Core principle", sandhi: "न·अभावः विद्यते सतः।", translit: "na·abhāvaḥ vidyate sataḥ।", guide: "and the real never ceases to exist"},
-      {id: 3, role: "Persons involved", sandhi: "तत्त्व·दर्शिभिः", translit: "tattva·darśibhiḥ", guide: "by the seers of truth"},
-      {id: 4, role: "Action", sandhi: "उभयोः·अपि·दृष्टः·अन्तः·तु·अनयोः॥", translit: "ubhayoḥ·api·dṛṣṭaḥ·antaḥ·tu·anayoḥ॥", guide: "the ultimate truth of both of these has been seen"}
+      {id: 3, role: "Action", sandhi: "उभयोः·अपि·दृष्टः·अन्तः·तु·अनयोः", translit: "ubhayoḥ·api·dṛṣṭaḥ·antaḥ·tu·anayoḥ", guide: "the ultimate truth of both of these has been seen"},
+	  {id: 4, role: "Person(s) involved", sandhi: "तत्त्व·दर्शिभिः॥", translit: "tattva·darśibhiḥ", guide: "by the seers of truth॥"}
+      
     ],
-    meaningOrder: [1, 2, 4, 3]
+    meaningOrder: [1, 2, 3, 4]
   },
 
   {
@@ -198,7 +199,7 @@ const CH2_11_20 = [
     parts: [
       {id: 1, role: "Guidance / Advice", sandhi: "अविनाशि·तु·तत·विद्धि", translit: "avināśi·tu·tat·viddhi", guide: "know that reality to be indestructible"},
       {id: 2, role: "Object", sandhi: "येन·सर्वम्·इदं·ततम्।", translit: "yena·sarvam·idam·tatam।", guide: "by which all this universe is pervaded"},
-      {id: 3, role: "Context", sandhi: "विनाशम्·अव्ययस्य·अस्य", translit: "vināśam·avyayasya·asya", guide: "destruction of this imperishable Self"},
+      {id: 3, role: "Context/Setting", sandhi: "विनाशम्·अव्ययस्य·अस्य", translit: "vināśam·avyayasya·asya", guide: "destruction of this imperishable Self"},
       {id: 4, role: "Core principle", sandhi: "न·कश्चित्·कर्तुम्·अर्हति॥", translit: "na·kaścit·kartum·arhati॥", guide: "no one is able to bring about"}
     ],
     meaningOrder: [1, 2, 4, 3]

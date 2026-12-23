@@ -22,7 +22,7 @@ const CH2_41_50 = [
       {id: 1, role: "Core principle", sandhi: "व्यवसाय·आत्मिका बुद्धिः एका इह", translit: "vyavasāya·ātmikā buddhiḥ ekā iha", guide: "in this path, the resolute understanding is single-pointed"},
       {id: 2, role: "Person addressed", sandhi: "कुरु नन्दन।", translit: "kuru nandana।", guide: "O joy of the Kurus"},
       {id: 3, role: "Contrast / Distinction", sandhi: "बहु·शाखाः हि·अनन्ताः·च बुद्धयः", translit: "bahu·śākhāḥ hi·anantāḥ·ca buddhayaḥ", guide: "whereas many-branched and endless are the thoughts"},
-      {id: 4, role: "Persons involved", sandhi: "अव्यवसायिनाम्॥", translit: "avyavasāyinām॥", guide: "of those who lack firm resolve"}
+      {id: 4, role: "Person(s) involved", sandhi: "अव्यवसायिनाम्॥", translit: "avyavasāyinām॥", guide: "of those who lack firm resolve"}
     ],
     meaningOrder: [1, 2, 3, 4]
   },
@@ -48,7 +48,7 @@ const CH2_41_50 = [
     `,
     parts: [
       {id: 1, role: "Quality", sandhi: "याम्·इमाम्·पुष्पिताम्·वाचम्", translit: "yām·imām·puṣpitām·vācam", guide: "this flowery speech"},
-      {id: 2, role: "Persons acting", sandhi: "प्रवदन्ति अविपश्चितः।", translit: "pravadanti avipaścitaḥ।", guide: "which the unwise proclaim"},
+      {id: 2, role: "Person(s) involved", sandhi: "प्रवदन्ति अविपश्चितः।", translit: "pravadanti avipaścitaḥ।", guide: "which the unwise proclaim"},
       {id: 3, role: "Quality", sandhi: "वेद·वाद·रताः", translit: "veda·vāda·ratāḥ", guide: "who are attached to the literal letter of the Vedas"},
       {id: 4, role: "Person addressed", sandhi: "पार्थ", translit: "pārtha", guide: "O Pārtha"},
       {id: 5, role: "Quality", sandhi: "न अन्यत् अस्ति इति वादिनः॥", translit: "na anyat asti iti vādiṇaḥ॥", guide: "declaring that nothing exists beyond"}
@@ -79,7 +79,7 @@ const CH2_41_50 = [
       {id: 1, role: "Quality", sandhi: "काम·आत्मानः स्वर्ग·पराः", translit: "kāma·ātmānaḥ svarga·parāḥ", guide: "full of worldly desires and intent on attaining heaven"},
       {id: 2, role: "Result / Consequence", sandhi: "जन्म·कर्म·फल·प्रदाम्।", translit: "janma·karma·phala·pradām।", guide: "(such speech) yields rebirth as the fruit of action"},
       {id: 3, role: "Quality", sandhi: "क्रिया·विशेष·बहुलाम्", translit: "kriyā·viśeṣa·bahulām", guide: "and prescribes elaborate, varied rituals"},
-      {id: 4, role: "Purpose", sandhi: "भोग·ऐश्वर्य·गतिम् प्रति॥", translit: "bhoga·aiśvarya·gatim prati॥", guide: "aimed toward pleasure and power"}
+      {id: 4, role: "Result / Consequence", sandhi: "भोग·ऐश्वर्य·गतिम् प्रति॥", translit: "bhoga·aiśvarya·gatim prati॥", guide: "aimed toward pleasure and power"}
     ],
     meaningOrder: [1, 2, 3, 4]
   },
@@ -104,8 +104,8 @@ const CH2_41_50 = [
       Resolute-natured insight in meditation not it is established. <br>
     `,
     parts: [
-      {id: 1, role: "Persons acting", sandhi: "भोग·ऐश्वर्य·प्रसक्तानाम्", translit: "bhoga·aiśvarya·prasaktānām", guide: "for those who are deeply attached to pleasure and power"},
-      {id: 2, role: "Persons acting", sandhi: "तया·अपहृत·चेतसाम्।", translit: "tayā·apahṛta·cetasām।", guide: "whose minds are carried away by such flowery words"},
+      {id: 1, role: "Person(s) involved", sandhi: "भोग·ऐश्वर्य·प्रसक्तानाम्", translit: "bhoga·aiśvarya·prasaktānām", guide: "for those who are deeply attached to pleasure and power"},
+      {id: 2, role: "Person(s) involved", sandhi: "तया·अपहृत·चेतसाम्।", translit: "tayā·apahṛta·cetasām।", guide: "whose minds are carried away by such flowery words"},
       {id: 3, role: "Quality", sandhi: "व्यवसाय·आत्मिका बुद्धिः", translit: "vyavasāya·ātmikā buddhiḥ", guide: "resolute, single-pointed understanding"},
       {id: 4, role: "Result / Consequence", sandhi: "समाधौ न विधीयते॥", translit: "samādhau na vidhīyate॥", guide: "is never firmly established in contemplation/meditation"}
     ],
@@ -201,8 +201,8 @@ const CH2_41_50 = [
     id: 48,
     title: "श्लोक 48",
     shloka: `
-      योगस्थ: कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।<br>
-      सिद्ध्यसिद्ध्यो: समो भूत्वा समत्वं योग उच्यते ॥<br>
+      योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।<br>
+      सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥<br>
     `,
     sandhi: `
       योग·स्थः कुरु कर्माणि सङ्गम् त्यक्त्वा धनञ्जय।<br>
@@ -249,7 +249,7 @@ const CH2_41_50 = [
       {id: 1, role: "Core principle", sandhi: "दूरेण हि अवरम् कर्म बुद्धि·योगात्", translit: "dūreṇa hi avaram karma buddhi·yogāt", guide: "action driven by desire is far inferior to the yoga of wisdom"},
       {id: 2, role: "Person addressed", sandhi: "धनञ्जय।", translit: "dhanañjaya।", guide: "O Dhanañjaya"},
       {id: 3, role: "Guidance / Advice", sandhi: "बुद्धौ शरणम् अन्विच्छ", translit: "buddhau śaraṇam anviccha", guide: "seek refuge in intellect/ wisdom"},
-      {id: 4, role: "Contrast", sandhi: "कृपणाः फल·हेतवः॥", translit: "kṛpaṇāḥ phala·hetavaḥ॥", guide: "for pitiful are those who act solely for rewards"}
+      {id: 4, role: "Contrast / Distinction", sandhi: "कृपणाः फल·हेतवः॥", translit: "kṛpaṇāḥ phala·hetavaḥ॥", guide: "for pitiful are those who act solely for rewards"}
     ],
     meaningOrder: [2, 1, 3, 4]
   },

@@ -59,26 +59,26 @@ const CH2_61_70 = [
     id: 63,
     title: "श्लोक 63",
     shloka: `
-      क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः।<br>
+      क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।<br>
       स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥<br>
     `,
     sandhi: `
-      क्रोधात् भवति सम्मोहः सम्मोहात् स्मृति·विभ्रमः।<br>
-      स्मृति·भ्रंशात् बुद्धि·नाशः बुद्धि·नाशात् प्रणश्यति॥<br>
+      क्रोधात्·भवति सम्मोहः सम्मोहात्·स्मृति·विभ्रमः ।<br>
+      स्मृति·भ्रंशात् बुद्धि·नाशः बुद्धि·नाशात्·प्रणश्यति ॥<br>
     `,
     translit: `
-      krodhāt bhavati sammohaḥ sammohāt smṛti·vibhramaḥ।<br>
-      smṛti·bhraṃśāt buddhi·nāśaḥ buddhi·nāśāt praṇaśyati॥<br>
+      krodhāt·bhavati sammohaḥ sammohāt·smṛti·vibhramaḥ ।<br>
+      smṛti·bhraṃśāt buddhi·nāśaḥ buddhi·nāśāt·praṇaśyati ॥<br>
     `,
     translation: `
       From anger comes delusion; from delusion, confusion of memory;<br>
       From loss of memory, destruction of understanding; from destruction of understanding, one perishes. <br>
     `,
     parts: [
-      {id: 1, role: "Result / Consequence", sandhi: "क्रोधात् भवति सम्मोहः", translit: "krodhāt bhavati sammohaḥ", guide: "from anger arises delusion"},
-      {id: 2, role: "Result / Consequence", sandhi: "सम्मोहात् स्मृति·विभ्रमः।", translit: "sammohāt smṛti·vibhramaḥ।", guide: "from delusion comes confusion of memory"},
+      {id: 1, role: "Result / Consequence", sandhi: "क्रोधात्·भवति सम्मोहः", translit: "krodhāt·bhavati sammohaḥ", guide: "from anger arises delusion"},
+      {id: 2, role: "Result / Consequence", sandhi: "सम्मोहात्·स्मृति·विभ्रमः।", translit: "sammohāt·smṛti·vibhramaḥ।", guide: "from delusion comes confusion of memory"},
       {id: 3, role: "Result / Consequence", sandhi: "स्मृति·भ्रंशात् बुद्धि·नाशः", translit: "smṛti·bhraṃśāt buddhi·nāśaḥ", guide: "from loss of memory comes destruction of discrimination"},
-      {id: 4, role: "Result / Consequence", sandhi: "बुद्धि·नाशात् प्रणश्यति॥", translit: "buddhi·nāśāt praṇaśyati॥", guide: "and from destruction of discrimination, one perishes"}
+      {id: 4, role: "Result / Consequence", sandhi: "बुद्धि·नाशात्·प्रणश्यति॥", translit: "buddhi·nāśāt·praṇaśyati॥", guide: "and from destruction of discrimination, one perishes"}
     ],
     meaningOrder: [1, 2, 3, 4]
   },
@@ -118,22 +118,22 @@ const CH2_61_70 = [
       प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते ॥<br>
     `,
     sandhi: `
-      प्रसादे सर्व·दुःखानाम् हानिः अस्य उपजायते।<br>
-      प्रसन्न·चेतसः हि आशु बुद्धिः पर्य·वतिष्ठते॥<br>
+      प्रसादे सर्व·दुःखानाम् हानिः अस्य उपजायते ।<br>
+      प्रसन्न·चेतसः हि आशु बुद्धिः परि·अवतिष्ठते ॥<br>
     `,
     translit: `
-      prasāde sarva·duḥkhānām hāniḥ asya upajāyate।<br>
-      prasanna·cetasaḥ hi āśu buddhiḥ parya·vatiṣṭhate॥<br>
+      prasāde sarva·duḥkhānām hāniḥ asya upajāyate ।<br>
+      prasanna·cetasaḥ hi āśu buddhiḥ pari·avatiṣṭhate ॥<br>
     `,
     translation: `
       In peace/satisfaction/serenity, (of) all sorrows destruction, his takes place;<br>
-      Of the serene‑minded indeed, quickly wisdom/intellience becomes steady. <br>
+      Of the serene‑minded indeed, quickly wisdom/intelligence becomes steady. <br>
     `,
     parts: [
-      {id: 1, role: "Situation", sandhi: "प्रसादे", translit: "prasāde", guide: "in that state of inner serenity"},
+      {id: 1, role: "Context/Setting", sandhi: "प्रसादे", translit: "prasāde", guide: "in that state of inner serenity"},
       {id: 2, role: "Result / Consequence", sandhi: "सर्व·दुःखानाम् हानिः अस्य उपजायते।", translit: "sarva·duḥkhānām hāniḥ asya upajāyate।", guide: "the destruction of all sorrows takes place for him"},
-      {id: 3, role: "Situation", sandhi: "प्रसन्न·चेतसः हि आशु", translit: "prasanna·cetasaḥ hi āśu", guide: "for of one whose mind is tranquil, swiftly"},
-      {id: 4, role: "Result / Consequence", sandhi: "बुद्धिः पर्य·वतिष्ठते॥", translit: "buddhiḥ parya·vatiṣṭhate॥", guide: "the intellect becomes firmly established"}
+      {id: 3, role: "Context/Setting", sandhi: "प्रसन्न·चेतसः हि आशु", translit: "prasanna·cetasaḥ hi āśu", guide: "for of one whose mind is tranquil, swiftly"},
+      {id: 4, role: "Result / Consequence", sandhi: "बुद्धिः परि·अवतिष्ठते ॥", translit: "buddhiḥ pari·avatiṣṭhate ॥", guide: "the intellect becomes firmly established"}
     ],
     meaningOrder: [1, 2, 3, 4]
   },
@@ -158,9 +158,9 @@ const CH2_61_70 = [
       And not of the non-concentrating peace/tranquility, of the unpeaceful where from happiness/joy. <br>
     `,
     parts: [
-      {id: 1, role: "Core principle / Truth", sandhi: "न अस्ति बुद्धिः अयुक्तस्य", translit: "na asti buddhiḥ ayuktasya", guide: "there is no resolute wisdom for one who is not united in yoga"},
-      {id: 2, role: "Core principle / Truth", sandhi: "न च अयुक्तस्य भावना।", translit: "na ca ayuktasya bhāvanā।", guide: "nor is there steady contemplation for the unharmonized"},
-      {id: 3, role: "Core principle / Truth", sandhi: "न च अभावयतः शान्तिः", translit: "na ca abhāvayataḥ śāntiḥ", guide: "for one without contemplation, there is no peace"},
+      {id: 1, role: "Core principle", sandhi: "न अस्ति बुद्धिः अयुक्तस्य", translit: "na asti buddhiḥ ayuktasya", guide: "there is no resolute wisdom for one who is not united in yoga"},
+      {id: 2, role: "Core principle", sandhi: "न च अयुक्तस्य भावना।", translit: "na ca ayuktasya bhāvanā।", guide: "nor is there steady contemplation for the unharmonized"},
+      {id: 3, role: "Core principle", sandhi: "न च अभावयतः शान्तिः", translit: "na ca abhāvayataḥ śāntiḥ", guide: "for one without contemplation, there is no peace"},
       {id: 4, role: "Question", sandhi: "अशान्तस्य कुतः सुखम्॥", translit: "aśāntasya kutaḥ sukham॥", guide: "and for one who lacks peace, how can there be happiness"}
     ],
     meaningOrder: [1, 2, 3, 4]
@@ -213,7 +213,7 @@ const CH2_61_70 = [
       The senses from the sense-objects, his wisdom/intelligence is firmly established. <br>
     `,
     parts: [
-      {id: 1, role: "Because", sandhi: "तस्मात्", translit: "tasmāt", guide: "Therefore"},
+      {id: 1, role: "Reason / Because", sandhi: "तस्मात्", translit: "tasmāt", guide: "Therefore"},
       {id: 2, role: "Person addressed", sandhi: "महाबाहो", translit: "mahābāho", guide: "O mighty-armed (Arjuna)"},
       {id: 3, role: "Condition / If–When", sandhi: "यस्य निगृहीतानि सर्वशः।", translit: "yasya nigṛhītāni sarvaśaḥ।", guide: "one whose senses are completely restrained"},
       {id: 4, role: "Object", sandhi: "इन्द्रियाणि इन्द्रिय·अर्थेभ्यः", translit: "indriyāṇi indriya·arthebhyaḥ", guide: "the senses from their sense-objects"},
@@ -243,9 +243,9 @@ const CH2_61_70 = [
     `,
     parts: [
       {id: 1, role: "Contrast / Distinction", sandhi: "या निशा सर्व·भूतानाम्", translit: "yā niśā sarva·bhūtānām", guide: "what is night (unseen) for all ordinary beings"},
-      {id: 2, role: "Core principle / Truth", sandhi: "तस्याम् जागर्ति संयमी।", translit: "tasyām jāgarti saṃyamī।", guide: "in that state the self-controlled sage is wide awake"},
+      {id: 2, role: "Core principle", sandhi: "तस्याम् जागर्ति संयमी।", translit: "tasyām jāgarti saṃyamī।", guide: "in that state the self-controlled sage is wide awake"},
       {id: 3, role: "Contrast / Distinction", sandhi: "यस्याम् जाग्रति भूतानि", translit: "yasyām jāgrati bhūtāni", guide: "and that worldly realm in which all beings are awake"},
-      {id: 4, role: "Core principle / Truth", sandhi: "सा निशा पश्यतः मुनेः॥", translit: "sā niśā paśyataḥ muneḥ॥", guide: "is night to the sage who sees the true Self"}
+      {id: 4, role: "Core principle", sandhi: "सा निशा पश्यतः मुनेः॥", translit: "sā niśā paśyataḥ muneḥ॥", guide: "is night to the sage who sees the true Self"}
     ],
     meaningOrder: [1, 2, 3, 4]
   },

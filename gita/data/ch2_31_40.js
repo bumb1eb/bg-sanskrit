@@ -19,10 +19,10 @@ const CH2_31_40 = [
       From a righteous war indeed, better other (alternative) of a kṣatriya (is) not found. <br>
     `,
     parts: [
-      {id: 1, role: "Context", sandhi: "स्व·धर्मम् अपि च अवेक्ष्य", translit: "sva·dharmam api ca avekṣya", guide: "even considering your own sacred duty"},
+      {id: 1, role: "Context/Setting", sandhi: "स्व·धर्मम् अपि च अवेक्ष्य", translit: "sva·dharmam api ca avekṣya", guide: "even considering your own sacred duty"},
       {id: 2, role: "Guidance / Advice", sandhi: "न विकम्पितुम् अर्हसि।", translit: "na vikampitum arhasi।", guide: "you ought not to waver"},
       {id: 3, role: "Core principle", sandhi: "धर्म्यात् हि युद्धात् श्रेयः अन्यत्", translit: "dharmyāt hi yuddhāt śreyaḥ anyat", guide: "for there is nothing higher than a righteous war"},
-      {id: 4, role: "Persons involved", sandhi: "क्षत्रियस्य न विद्यते॥", translit: "kṣatriyasya na vidyate॥", guide: "for a warrior (kṣatriya)"}
+      {id: 4, role: "Person(s) involved", sandhi: "क्षत्रियस्य न विद्यते॥", translit: "kṣatriyasya na vidyate॥", guide: "for a warrior (kṣatriya)"}
     ],
     meaningOrder: [1, 2, 3, 4]
   },
@@ -47,11 +47,11 @@ const CH2_31_40 = [
       Fortunate (are the) kṣatriyas, Partha (Arjun), (who) obtain in war like this. <br>
     `,
     parts: [
-      {id: 1, role: "Situation", sandhi: "यदृच्छया च उपपन्नम्", translit: "yadṛcchayā ca upapannam", guide: "arriving unsought by itself"},
-      {id: 2, role: "Situation", sandhi: "स्वर्ग·द्वारम् अपावृतम्।", translit: "svarga·dvāram apāvṛtam।", guide: "as an open gateway to heaven"},
-      {id: 3, role: "Persons involved", sandhi: "सुखिनः क्षत्रियाः", translit: "sukhinaḥ kṣatriyāḥ", guide: "fortunate indeed are those warriors"},
+      {id: 1, role: "Context/Setting", sandhi: "यदृच्छया च उपपन्नम्", translit: "yadṛcchayā ca upapannam", guide: "arriving unsought by itself"},
+      {id: 2, role: "Context/Setting", sandhi: "स्वर्ग·द्वारम् अपावृतम्।", translit: "svarga·dvāram apāvṛtam।", guide: "as an open gateway to heaven"},
+      {id: 3, role: "Person(s) involved", sandhi: "सुखिनः क्षत्रियाः", translit: "sukhinaḥ kṣatriyāḥ", guide: "fortunate indeed are those warriors"},
       {id: 4, role: "Person addressed", sandhi: "पार्थ", translit: "pārtha", guide: "O Pārtha"},
-      {id: 5, role: "Persons involved", sandhi: "लभन्ते युद्धम् ईदृशम्॥", translit: "labhante yuddham īdṛśam॥", guide: "who get to fight such a battle"}
+      {id: 5, role: "Person(s) involved", sandhi: "लभन्ते युद्धम् ईदृशम्॥", translit: "labhante yuddham īdṛśam॥", guide: "who get to fight such a battle"}
     ],
     meaningOrder: [4, 3, 5, 1, 2]
   },
@@ -76,8 +76,8 @@ const CH2_31_40 = [
       Then, own's righteous duty and reputation losing, sin incur (you will). <br>
     `,
     parts: [
-      {id: 1, role: "If–When", sandhi: "अथ चेत् त्वम् इमम् धर्म्यम् संग्रामम् न करिष्यसि।", translit: "atha cet tvam imam dharmyam saṃgrāmam na kariṣyasi।", guide: "on the other hand, if you refuse to fight this righteous battle"},
-      {id: 2, role: "Consequence", sandhi: "ततः स्व·धर्मम् कीर्तिम् च हित्वा", translit: "tataḥ sva·dharmam kīrtim ca hitvā", guide: "then, forfeiting both your sacred duty and your honor"},
+      {id: 1, role: "Condition / If–When", sandhi: "अथ चेत् त्वम् इमम् धर्म्यम् संग्रामम् न करिष्यसि।", translit: "atha cet tvam imam dharmyam saṃgrāmam na kariṣyasi।", guide: "on the other hand, if you refuse to fight this righteous battle"},
+      {id: 2, role: "Action", sandhi: "ततः स्व·धर्मम् कीर्तिम् च हित्वा", translit: "tataḥ sva·dharmam kīrtim ca hitvā", guide: "then, forfeiting both your sacred duty and your honor"},
       {id: 3, role: "Result / Consequence", sandhi: "पापम् अवाप्स्यसि॥", translit: "pāpam avāpsyasi॥", guide: "you will incur sin"}
     ],
     meaningOrder: [1, 2, 3]
@@ -132,7 +132,7 @@ const CH2_31_40 = [
     `,
     parts: [
       {id: 1, role: "Reason / Because", sandhi: "भयात् रणात् उपरतम्", translit: "bhayāt raṇāt uparatam", guide: "that you withdrew from the battlefield out of fear"},
-      {id: 2, role: "Persons involved", sandhi: "मंस्यन्ते त्वाम् महारथाः।", translit: "maṃsyante tvām mahārathāḥ।", guide: "the great chariot-warriors will assume of you"},
+      {id: 2, role: "Person(s) involved", sandhi: "मंस्यन्ते त्वाम् महारथाः।", translit: "maṃsyante tvām mahārathāḥ।", guide: "the great chariot-warriors will assume of you"},
       {id: 3, role: "Contrast / Distinction", sandhi: "येषाम् च त्वम् बहु·मतः भूत्वा", translit: "yeṣām ca tvam bahu·mataḥ bhūtvā", guide: "and those in whose eyes you were once highly respected"},
       {id: 4, role: "Result / Consequence", sandhi: "यास्यसि लाघवम्॥", translit: "yāsyasi lāghavam॥", guide: "you will fall into their low esteem"}
     ],
@@ -232,11 +232,11 @@ const CH2_31_40 = [
       बुद्ध्या युक्तो यया पार्थ कर्मबन्धं प्रहास्यसि ॥<br>
     `,
     sandhi: `
-      एषा ते अभिहिता साङ्ख्ये बुद्धिः योगे त्व इमाम् शृणु।<br>
+      एषा ते·अभिहिता साङ्ख्ये बुद्धिः·योगे तु·इमाम् शृणु।<br>
       बुद्ध्या युक्तः यया पार्थ कर्म·बन्धम् प्रहास्यसि॥<br>
     `,
     translit: `
-      eṣā te abhihitā sāṅkhye buddhiḥ yoge tva imām śṛṇu।<br>
+      eṣā te·abhihitā sāṅkhye buddhiḥ·yoge tu·imām śṛṇu।<br>
       buddhyā yuktaḥ yayā pārtha karma·bandham prahāsyasi॥<br>
     `,
     translation: `
@@ -244,8 +244,8 @@ const CH2_31_40 = [
       In wisdom endowed with, by which Partha (Arjun), action-bondage you will be released from. <br>
     `,
     parts: [
-      {id: 1, role: "Situation or context", sandhi: "एषा ते अभिहिता साङ्ख्ये बुद्धिः", translit: "eṣā te abhihitā sāṅkhye buddhiḥ", guide: "this wisdom of analytical knowledge (Sāṅkhya) has been declared to you"},
-      {id: 2, role: "Guidance / Advice", sandhi: "योगे तु इमाम् शृणु।", translit: "yoge tu imām śṛṇu।", guide: "now listen to this wisdom as applied in selfless action (Yoga)"},
+      {id: 1, role: "Context/Setting", sandhi: "एषा ते·अभिहिता साङ्ख्ये बुद्धिः", translit: "eṣā te abhihitā sāṅkhye buddhiḥ", guide: "this wisdom of analytical knowledge (Sāṅkhya) has been declared to you"},
+      {id: 2, role: "Guidance / Advice", sandhi: "योगे तु·इमाम् शृणु।", translit: "yoge tu·imām śṛṇu।", guide: "now listen to this wisdom as applied in selfless action (Yoga)"},
       {id: 3, role: "Condition / If–When", sandhi: "बुद्ध्या युक्तः यया", translit: "buddhyā yuktaḥ yayā", guide: "endowed with which understanding"},
       {id: 4, role: "Person addressed", sandhi: "पार्थ", translit: "pārtha", guide: "O Pārtha"},
       {id: 5, role: "Result / Consequence", sandhi: "कर्म·बन्धम् प्रहास्यसि॥", translit: "karma·bandham prahāsyasi॥", guide: "you will cast off the bondage of action"}
