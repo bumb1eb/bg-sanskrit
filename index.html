@@ -44,8 +44,8 @@
     .texts-table a:hover {
       text-decoration: underline;
     }
-	
-	    @media (max-width: 768px) {
+
+    @media (max-width: 768px) {
       #landing-container {
         padding: 16px !important;
         margin: 10px !important;
@@ -68,8 +68,8 @@
     <h1>Sanskrit Text Explorer</h1>
 
     <p>
-      Welcome to the Sanskrit Text Explorer — a tool designed for readers who are 
-      <strong>not familiar with Sanskrit or Devanagari</strong>, but want to explore classical texts 
+      Welcome to the Sanskrit Text Explorer — a tool designed for readers who are
+      <strong>not familiar with Sanskrit or Devanagari</strong>, but want to explore classical texts
       with clarity, structure, and guided grammatical breakdowns.
     </p>
 
@@ -78,7 +78,7 @@
       <li>Shows Devanagari text with transliteration</li>
       <li>Breaks down compounds (sandhi) word-by-word</li>
       <li>Highlights nouns, verbs, pronouns, adjectives, indeclinables</li>
-      <li>Shows case information for each word</li>
+      <!-- <li>Shows case information for each word</li> -->
       <li>Lets you explore verse-by-verse with grammar toggles</li>
     </ul>
 
@@ -88,27 +88,26 @@
     <p>
       Open any verse and use the <strong>Grammar Options</strong> panel (on the right on desktop, or below the verse on mobile) to peel back the verse layer by layer:
     </p>
-    <ul class="how-to-list">
-      <li>
-        <strong>Separate joined words (Split Words):</strong> Toggle this on to open the interactive breakdown panel right below the shloka. Compound words are underlined in the verse—below, their split parts appear with a dotted underline and <strong>+</strong> joiners. Hover over any underlined compound or split word to spotlight all parts belonging together.
-      </li>
-      <li>
-        <strong>Switch between Devanāgarī and IAST Transliteration:</strong> Cannot read Devanāgarī yet? Flip the <em>Devanāgarī / Transliteration</em> slider at the top of the breakdown panel to read in Romanized IAST script across every view.
-      </li>
-      <li>
-        <strong>Step through Phrase Groups &amp; Meaning Order:</strong> Use the 3-step mode bar at the top of the panel (<strong>Split Words</strong> &rarr; <strong>Phrase Groups</strong> &rarr; <strong>Meaning Order</strong>) or the matching checkboxes in <em>Grammar Options</em>:
-        <ul>
-          <li><em>Phrase Groups</em> wraps related words into numbered parchment pills (<strong>1</strong>, <strong>2</strong>, <strong>3</strong>&hellip;) in original verse order.</li>
-          <li><em>Meaning Order</em> rearranges those numbered pills into natural English prose order with role tags and phrase meanings.</li>
-        </ul>
-      </li>
-      <li>
-        <strong>Word-by-Word Meanings &amp; Grammar:</strong> Hover over (or tap) any split word to see its English meaning. Use the color toggles in <em>Grammar Options</em> (<strong>Nouns</strong>, <strong>Verbs</strong>, <strong>Pronouns</strong>, <strong>Adjectives</strong>, <strong>Indeclinables</strong>, and <strong>Cases</strong>) to color-code parts of speech across every view.
-      </li>
-      <li>
-        <strong>Show Verbatim Translation:</strong> Toggle this on to view a direct, line-by-line English translation below your grammatical breakdown.
-      </li>
-    </ul>
+	<ul class="how-to-list">
+		  <li>
+			<strong>Step through the 4-Tab Breakdown Bar:</strong> Use the 4-step mode bar at the top of the panel (<strong>Original Verse</strong> &rarr; <strong>Split Words</strong> &rarr; <strong>Phrase Groups</strong> &rarr; <strong>Meaning Order</strong>) or the matching options in <em>Grammar Options</em>:
+			<ul>
+			  <li><em>Original Verse</em> displays the unsplit verse as it appears in the text.</li>
+			  <li><em>Split Words</em> shows the sandhi breakdown with dotted underlines and <strong>+</strong> joiners.</li>
+			  <li><em>Phrase Groups</em> wraps related words into numbered parchment pills (<strong>1</strong>, <strong>2</strong>, <strong>3</strong>&hellip;) in original verse order.</li>
+			  <li><em>Meaning Order</em> rearranges those numbered pills into natural English prose order with role tags and phrase meanings.</li>
+			</ul>
+		  </li>
+		  <li>
+			<strong>Switch between Devanāgarī and IAST Transliteration:</strong> Cannot read Devanāgarī yet? Flip the <em>Devanāgarī / Transliteration</em> slider at the top of the breakdown panel to read in Romanized IAST script across every view.
+		  </li>
+		  <li>
+			<strong>Word-by-Word Meanings &amp; Grammar:</strong> Hover over (or tap) any split word to see its English meaning. Use the color toggles in <em>Grammar Options</em> (<strong>Nouns</strong>, <strong>Verbs</strong>, <strong>Pronouns</strong>, <strong>Adjectives</strong>, and <strong>Indeclinables</strong> to color-code parts of speech across every view.
+		  </li>
+		  <li>
+			<strong>Show Verbatim Translation:</strong> Toggle this on to view a direct, line-by-line English translation below your grammatical breakdown.
+		  </li>
+	</ul>
 
     <hr style="border: 0; border-top: 1px solid #e2d3b3; margin: 28px 0 22px;">
 
@@ -125,6 +124,7 @@
         <tr>
           <td class="text-title">Śrī Bhagavad Gītā</td>
           <td>
+            <!-- Version 1 (Disabled)
             <div style="margin-bottom: 8px;">
               <strong>Version 1 (Current):</strong>&nbsp;
               <a href="gita/v1/index.html"
@@ -136,9 +136,10 @@
                 Resume from Last Verse
               </a>
             </div>
+            -->
 
             <div>
-              <strong>Version 2 (New UI Preview):</strong>&nbsp;
+              <strong>Go To:</strong>&nbsp;
               <a href="gita/v2/index.html"
                  onclick="localStorage.removeItem('currentVerseIndex'); localStorage.removeItem('currentChapter');">
                 Start from the Beginning
@@ -149,6 +150,7 @@
               </a>
             </div>
 
+            <!-- Version 1 Topic / Context Explorer (Disabled)
             <details style="margin-top: 12px;">
               <summary style="cursor: pointer; color: #6a4a00; font-weight: 600; font-size: 0.92rem;">
                 Explore by Context / Topic (Opens in Version 1)
@@ -168,6 +170,7 @@
                 <a href="gita/v1/index.html?ch=2&v=54">2.54–2.72 Steady Wisdom</a>
               </div>
             </details>
+            -->
           </td>
         </tr>
 
