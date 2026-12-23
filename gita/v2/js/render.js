@@ -27,13 +27,43 @@ let sidebarViewMode = "number";
 const chapters = {
   1: chapter1,
   2: chapter2,
-  3: chapter3
+//  3: chapter3,
+//  4: chapter4,
+//  5: chapter5,
+//  6: chapter6,
+//  7: chapter7,
+//  8: chapter8,
+//  9: chapter9,
+//  10: chapter10,
+//  11: chapter11,
+//  12: chapter12,
+//  13: chapter13,
+//  14: chapter14,
+//  15: chapter15,
+//  16: chapter16,
+//  17: chapter17,
+//  18: chapter18,
 };
 
 const chapterSandhiMap = {
   1: window.SANDHI_CH1,
   2: window.SANDHI_CH2,
-  3: window.SANDHI_CH3
+//  3: window.SANDHI_CH3,
+//  4: window.SANDHI_CH4,
+//  5: window.SANDHI_CH5,
+//  6: window.SANDHI_CH6,
+//  7: window.SANDHI_CH7,
+//  8: window.SANDHI_CH8,
+//  9: window.SANDHI_CH9,
+//  10: window.SANDHI_CH10,
+//  11: window.SANDHI_CH11,
+//  12: window.SANDHI_CH12,
+//  13: window.SANDHI_CH13,
+//  14: window.SANDHI_CH14,
+//  15: window.SANDHI_CH15,
+//  16: window.SANDHI_CH16,
+//  17: window.SANDHI_CH17,
+//  18: window.SANDHI_CH18,
 };
 
 let currentMode = "sandhi";   // or "translit"
