@@ -50,9 +50,9 @@ const CH1_31_40 = [
     `,
     parts: [
       {id: 1, role: "Action", sandhi: "न काङ्क्षे", translit: "na kāṅkṣe", guide: "I do not desire"},
-      {id: 2, role: "Result of action", sandhi: "विजयम्", translit: "vijayam", guide: "victory"},
+      {id: 2, role: "Result / Consequence", sandhi: "विजयम्", translit: "vijayam", guide: "victory"},
       {id: 3, role: "Person addressed", sandhi: "कृष्ण", translit: "kṛṣṇa", guide: "O Kṛṣṇa"},
-      {id: 4, role: "Result of action", sandhi: "न·च राज्यं सुखानि·च ।", translit: "na·ca rājyaṁ sukhāni·ca।", guide: "nor kingdom, nor pleasures"},
+      {id: 4, role: "Result / Consequence", sandhi: "न·च राज्यं सुखानि·च ।", translit: "na·ca rājyaṁ sukhāni·ca।", guide: "nor kingdom, nor pleasures"},
       {id: 5, role: "Question", sandhi: "किम्·नः राज्येन", translit: "kim·naḥ rājyena", guide: "of what use is a kingdom to us"},
       {id: 6, role: "Person addressed", sandhi: "गोविन्द", translit: "govinda", guide: "O Govinda"},
       {id: 7, role: "Question", sandhi: "किम् भोगैः·जीवितेन·वा ॥", translit: "kim bhogaiḥ·jīvitena·vā॥", guide: "or what use are enjoyments or even life itself"}
@@ -82,8 +82,8 @@ const CH1_31_40 = [
     parts: [
       {id: 1, role: "Purpose", sandhi: "येषाम्·अर्थे", translit: "yeṣām·arthe", guide: "For whose sake"},
       {id: 2, role: "Action", sandhi: "काङ्क्षितम्·नः", translit: "kāṅkṣitam·naḥ", guide: "is desired by us"},
-      {id: 3, role: "Result of action", sandhi: "राज्यं भोगाः सुखानि·च ।", translit: "rājyaṁ bhogāḥ sukhāni·ca।", guide: "kingdom, enjoyments, and pleasures"},
-      {id: 4, role: "Persons involved", sandhi: "ते·इमे·अवस्थिताः", translit: "te·ime·avasthitāḥ", guide: "those very ones stand arrayed"},
+      {id: 3, role: "Result / Consequence", sandhi: "राज्यं भोगाः सुखानि·च ।", translit: "rājyaṁ bhogāḥ sukhāni·ca।", guide: "kingdom, enjoyments, and pleasures"},
+      {id: 4, role: "Person(s) involved", sandhi: "ते·इमे·अवस्थिताः", translit: "te·ime·avasthitāḥ", guide: "those very ones stand arrayed"},
       {id: 5, role: "Setting", sandhi: "युद्धे", translit: "yuddhe", guide: "in battle"},
       {id: 6, role: "Description", sandhi: "प्राणान्·त्यक्त्वा धनानि·च ॥", translit: "prāṇān·tyaktvā dhanāni·ca॥", guide: "having given up their lives and wealth"}
     ],
@@ -110,10 +110,10 @@ const CH1_31_40 = [
       Maternal uncles, fathers‑in‑law, grandsons, brothers‑in‑law, and relatives likewise. <br>
     `,
     parts: [
-      {id: 1, role: "Persons involved", sandhi: "आचार्याः पितरः पुत्राः", translit: "ācāryāḥ pitarah putrāḥ", guide: "teachers, fathers, sons"},
-      {id: 2, role: "Persons involved", sandhi: "तथा·एव·च पितामहाः ।", translit: "tathā·eva·ca pitāmahāḥ।", guide: "and likewise grandfathers"},
-      {id: 3, role: "Persons involved", sandhi: "मातुलाः श्वशुराः पौत्राः", translit: "mātulāḥ śvaśurāḥ pautrāḥ", guide: "maternal uncles, fathers-in-law, grandsons"},
-      {id: 4, role: "Persons involved", sandhi: "श्यालाः सम्बन्धिनः·तथा ॥", translit: "śyālāḥ sambandhinaḥ·tathā॥", guide: "brothers-in-law, and other relatives as well"}
+      {id: 1, role: "Person(s) involved", sandhi: "आचार्याः पितरः पुत्राः", translit: "ācāryāḥ pitarah putrāḥ", guide: "teachers, fathers, sons"},
+      {id: 2, role: "Person(s) involved", sandhi: "तथा·एव·च पितामहाः ।", translit: "tathā·eva·ca pitāmahāḥ।", guide: "and likewise grandfathers"},
+      {id: 3, role: "Person(s) involved", sandhi: "मातुलाः श्वशुराः पौत्राः", translit: "mātulāḥ śvaśurāḥ pautrāḥ", guide: "maternal uncles, fathers-in-law, grandsons"},
+      {id: 4, role: "Person(s) involved", sandhi: "श्यालाः सम्बन्धिनः·तथा ॥", translit: "śyālāḥ sambandhinaḥ·tathā॥", guide: "brothers-in-law, and other relatives as well"}
     ],
     meaningOrder: [1, 2, 3, 4]
   },
@@ -138,11 +138,11 @@ const CH1_31_40 = [
       Also for the sovereignty of the three worlds — what indeed for the sake of the earth? <br>
     `,
     parts: [
-      {id: 1, role: "Persons involved", sandhi: "एतान्", translit: "etān", guide: "these (kinsmen)"},
+      {id: 1, role: "Person(s) involved", sandhi: "एतान्", translit: "etān", guide: "these (kinsmen)"},
       {id: 2, role: "Action", sandhi: "न हन्तुम्·इच्छामि", translit: "na hantum·icchāmi", guide: "I do not wish to slay"},
-      {id: 3, role: "Situation or context", sandhi: "घ्नतः·अपि", translit: "ghnataḥ·api", guide: "even though they may slay me"},
+      {id: 3, role: "Context/Setting", sandhi: "घ्नतः·अपि", translit: "ghnataḥ·api", guide: "even though they may slay me"},
       {id: 4, role: "Person addressed", sandhi: "मधु·सूदन ।", translit: "madhu·sūdana।", guide: "O Madhusūdana (slayer of Madhu)"},
-      {id: 5, role: "Situation or context", sandhi: "अपि त्रि·लोक्य·राज्यस्य हेतोः", translit: "api tri·lokya·rājyasya hetoḥ", guide: "even for the sovereignty of the three worlds"},
+      {id: 5, role: "Context/Setting", sandhi: "अपि त्रि·लोक्य·राज्यस्य हेतोः", translit: "api tri·lokya·rājyasya hetoḥ", guide: "even for the sovereignty of the three worlds"},
       {id: 6, role: "Question", sandhi: "किम्·नु मही·कृते ॥", translit: "kim·nu mahī·kṛte॥", guide: "what to speak of for the sake of this earth alone"}
     ],
     meaningOrder: [4, 2, 1, 3, 5, 6]
@@ -171,7 +171,7 @@ const CH1_31_40 = [
       {id: 1, role: "Action", sandhi: "निहत्य धार्तराष्ट्रान्", translit: "nihatya dhārtarāṣṭrān", guide: "having slain the sons of Dhṛtarāṣṭra"},
       {id: 2, role: "Question", sandhi: "नः का प्रीतिः स्यात्", translit: "naḥ kā prītiḥ syāt", guide: "what joy could be ours"},
       {id: 3, role: "Person addressed", sandhi: "जनार्दन ।", translit: "janārdana।", guide: "O Janārdana (Kṛṣṇa)"},
-      {id: 4, role: "Result of action", sandhi: "पापम्·एव आश्रयेत्·अस्मान्", translit: "pāpam·eva āśrayet·asmān", guide: "sin alone would cling to us"},
+      {id: 4, role: "Result / Consequence", sandhi: "पापम्·एव आश्रयेत्·अस्मान्", translit: "pāpam·eva āśrayet·asmān", guide: "sin alone would cling to us"},
       {id: 5, role: "Context", sandhi: "हत्वा·एतान्·आततायिनः ॥", translit: "hatvā·etān·ātatāyinaḥ॥", guide: "if we slay these aggressors"}
     ],
     meaningOrder: [3, 2, 1, 4, 5]
@@ -227,7 +227,7 @@ const CH1_31_40 = [
       The fault in family destruction and the sin in betraying friends. <br>
     `,
     parts: [
-      {id: 1, role: "Situation or context", sandhi: "यद्यपि·एते", translit: "yadyapi·ete", guide: "Even though these (men)"},
+      {id: 1, role: "Context/Setting", sandhi: "यद्यपि·एते", translit: "yadyapi·ete", guide: "Even though these (men)"},
       {id: 2, role: "Description or quality", sandhi: "लोभ·उपहत·चेतसः", translit: "lobha·upahata·cetasah", guide: "whose minds are overpowered by greed"},
       {id: 3, role: "Action", sandhi: "न पश्यन्ति", translit: "na paśyanti", guide: "do not see"},
       {id: 4, role: "Object", sandhi: "कुल·क्षय·कृतम् दोषम्", translit: "kula·kṣaya·kṛtam doṣam", guide: "the evil caused by destroying the family"},
@@ -259,7 +259,7 @@ const CH1_31_40 = [
       {id: 1, role: "Question", sandhi: "कथम्·न ज्ञेयम्·अस्माभिः", translit: "katham·na jñeyam·asmābhiḥ", guide: "why should we not know enough"},
       {id: 2, role: "Action", sandhi: "पापात्·अस्मान्·निवर्तितुम् ।", translit: "pāpāt·asmān·nivartitum।", guide: "to turn away from this sin"},
       {id: 3, role: "Object", sandhi: "कुल·क्षय·कृतम् दोषम्", translit: "kula·kṣaya·kṛtam doṣam", guide: "the evil of family destruction"},
-      {id: 4, role: "Persons involved", sandhi: "प्र·पश्यद्भिः", translit: "pra·paśyadbhiḥ", guide: "we who clearly see"},
+      {id: 4, role: "Person(s) involved", sandhi: "प्र·पश्यद्भिः", translit: "pra·paśyadbhiḥ", guide: "we who clearly see"},
       {id: 5, role: "Person addressed", sandhi: "जनार्दन ॥", translit: "janārdana॥", guide: "O Janārdana (Kṛṣṇa)"}
     ],
     meaningOrder: [5, 1, 2, 4, 3]
@@ -288,7 +288,7 @@ const CH1_31_40 = [
       {id: 1, role: "Cause", sandhi: "कुल·क्षये", translit: "kula·kṣaye", guide: "upon the destruction of a family"},
       {id: 2, role: "Action", sandhi: "प्रणश्यन्ति", translit: "pranaśyanti", guide: "perish"},
       {id: 3, role: "Object", sandhi: "कुल·धर्माः सनातनाः ।", translit: "kula·dharmāḥ sanātanāḥ।", guide: "the eternal family traditions"},
-      {id: 4, role: "Situation or context", sandhi: "धर्मे नष्टे", translit: "dharme naṣṭe", guide: "when dharma is destroyed"},
+      {id: 4, role: "Context/Setting", sandhi: "धर्मे नष्टे", translit: "dharme naṣṭe", guide: "when dharma is destroyed"},
       {id: 5, role: "Object", sandhi: "कुलं कृत्स्नम्", translit: "kulaṁ kṛtsnam", guide: "the entire family"},
       {id: 6, role: "Result", sandhi: "अधर्मः·अभिभवति·उत ॥", translit: "adharmaḥ·abhibhavati·uta॥", guide: "adharma (unrighteousness) overcomes"}
     ],

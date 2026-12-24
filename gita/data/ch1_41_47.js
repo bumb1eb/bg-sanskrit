@@ -23,7 +23,7 @@ const CH1_41_47 = [
       {id: 2, role: "Person addressed", sandhi: "कृष्ण", translit: "kṛṣṇa", guide: "O Kṛṣṇa"},
       {id: 3, role: "Action", sandhi: "प्रदुष्यन्ति", translit: "praduṣyanti", guide: "become corrupted"},
       {id: 4, role: "Object", sandhi: "कुल·स्त्रियः।", translit: "kula·striyaḥ।", guide: "the women of the family"},
-      {id: 5, role: "Situation or context", sandhi: "स्त्रीषु दुष्टासु", translit: "strīṣu duṣṭāsu", guide: "when women become corrupted"},
+      {id: 5, role: "Context/Setting", sandhi: "स्त्रीषु दुष्टासु", translit: "strīṣu duṣṭāsu", guide: "when women become corrupted"},
       {id: 6, role: "Person addressed", sandhi: "वार्ष्णेय", translit: "vārṣṇeya", guide: "O Vārṣṇeya (descendant of Vṛṣṇi)"},
       {id: 7, role: "Result", sandhi: "जायते", translit: "jāyate", guide: "arises"},
       {id: 8, role: "Result", sandhi: "वर्ण·सङ्करः॥", translit: "varṇa·saṅkaraḥ॥", guide: "the intermixture of social orders"}
@@ -112,9 +112,9 @@ const CH1_41_47 = [
       {id: 1, role: "Description or quality", sandhi: "उत्सन्न·कुल·धर्माणाम्", translit: "utsanna·kula·dharmāṇām", guide: "whose family traditions have been destroyed"},
       {id: 2, role: "Object", sandhi: "मनुष्याणाम्", translit: "manuṣyāṇām", guide: "for those human beings"},
       {id: 3, role: "Person addressed", sandhi: "जनार्दन ।", translit: "janārdana।", guide: "O Janārdana (Kṛṣṇa)"},
-      {id: 4, role: "Place or setting", sandhi: "नरके·अनियतं", translit: "narake·aniyataṃ", guide: "indefinitely in hell"},
+      {id: 4, role: "Context/Setting", sandhi: "नरके·अनियतं", translit: "narake·aniyataṃ", guide: "indefinitely in hell"},
       {id: 5, role: "Action", sandhi: "वासः भवति", translit: "vāsaḥ bhavati", guide: "dwelling takes place"},
-      {id: 6, role: "Situation or context", sandhi: "इति·अनु·शुश्रुम ॥", translit: "iti·anu·śuśruma॥", guide: "thus we have heard from sacred tradition"}
+      {id: 6, role: "Context/Setting", sandhi: "इति·अनु·शुश्रुम ॥", translit: "iti·anu·śuśruma॥", guide: "thus we have heard from sacred tradition"}
     ],
     meaningOrder: [3, 6, 2, 1, 5, 4]
   },
@@ -139,7 +139,7 @@ const CH1_41_47 = [
       That, through greed for kingdom pleasure, to slay our own people we are ready. <br>
     `,
     parts: [
-      {id: 1, role: "Situation or context", sandhi: "अहो·बत", translit: "aho·bata", guide: "Alas, how tragic!"},
+      {id: 1, role: "Context/Setting", sandhi: "अहो·बत", translit: "aho·bata", guide: "Alas, how tragic!"},
       {id: 2, role: "Object", sandhi: "महत्·पापं कर्तुम्", translit: "mahat·pāpaṃ kartum", guide: "to commit a great sin"},
       {id: 3, role: "Action", sandhi: "व्यवसिता वयम् ।", translit: "vyavasitā vayam।", guide: "we have resolved"},
       {id: 4, role: "Reason", sandhi: "यत्·राज्य·सुख·लोभेन", translit: "yat·rājya·sukha·lobhena", guide: "that out of greed for royal pleasures"},
@@ -168,11 +168,11 @@ const CH1_41_47 = [
       the sons of Dhṛtarāṣṭra in battle should slay me, that to me would be better. <br>
     `,
     parts: [
-      {id: 1, role: "Situation or context", sandhi: "यदि", translit: "yadi", guide: "If"},
+      {id: 1, role: "Context/Setting", sandhi: "यदि", translit: "yadi", guide: "If"},
       {id: 2, role: "Object", sandhi: "माम्·अप्रतीकारम्·अशस्त्रं", translit: "mām·apratīkāram·aśastraṃ", guide: "me, unresisting and unarmed"},
       {id: 3, role: "Description or quality", sandhi: "शस्त्र·पाणयः ।", translit: "śastra·pāṇayaḥ।", guide: "weapons in hand"},
       {id: 4, role: "Persons involed", sandhi: "धार्तराष्ट्राः", translit: "dhārtarāṣṭrāḥ", guide: "the sons of Dhṛtarāṣṭra"},
-      {id: 5, role: "Place or setting", sandhi: "रणे", translit: "raṇe", guide: "in battle"},
+      {id: 5, role: "Context/Setting", sandhi: "रणे", translit: "raṇe", guide: "in battle"},
       {id: 6, role: "Action", sandhi: "हन्युः", translit: "hanyuḥ", guide: "should slay"},
       {id: 7, role: "Result", sandhi: "तत्·मे क्षेम·तरं भवेत् ॥", translit: "tat·me kṣema·taraṃ bhavet॥", guide: "that would be far better for me"}
     ],
@@ -207,7 +207,7 @@ const CH1_41_47 = [
       {id: 1, role: "Speaker", sandhi: "सञ्जय उवाच ।", translit: "sañjaya uvāca।", guide: "Sañjaya said"},
       {id: 2, role: "Action", sandhi: "एवम्·उक्त्वा", translit: "evam·uktvā", guide: "having spoken thus"},
 	  {id: 3, role: "Person involved", sandhi: "अर्जुनः", translit: "arjunaḥ", guide: "Arjuna"},
-	  {id: 4, role: "Place or setting", sandhi: "सङ्ख्ये रथ·उपस्थे", translit: "saṅkhye ratha·upasthe", guide: "on the battlefield, upon the seat of the chariot"},
+	  {id: 4, role: "Context/Setting", sandhi: "सङ्ख्ये रथ·उपस्थे", translit: "saṅkhye ratha·upasthe", guide: "on the battlefield, upon the seat of the chariot"},
 	  {id: 5, role: "Action", sandhi: "उपाविशत् ।", translit: "upāviśat।", guide: "sat down"},
 	  {id: 6, role: "Action", sandhi: "विसृज्य सशरं चापं", translit: "visṛjya saśaraṃ cāpaṃ", guide: "casting aside his bow and arrows"},
 	  {id: 7, role: "Description or quality", sandhi: "शोक·संविग्न·मानसः ॥", translit: "śoka·saṃvigna·mānasaḥ॥", guide: "with a mind overwhelmed by grief"}

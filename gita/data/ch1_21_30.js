@@ -20,7 +20,7 @@ const CH1_21_30 = [
     `,
     parts: [
       {id: 1, role: "Speaker", sandhi: "अर्जुनः उवाच।", translit: "arjunaḥ uvāca।", guide: "Arjuna said"},
-      {id: 2, role: "Place or setting", sandhi: "सेनयोः·उभयोः·मध्ये", translit: "senayoḥ·ubhayōḥ·madhye", guide: "In the midst of both armies"},
+      {id: 2, role: "Context/Setting", sandhi: "सेनयोः·उभयोः·मध्ये", translit: "senayoḥ·ubhayōḥ·madhye", guide: "In the midst of both armies"},
       {id: 3, role: "Request or command", sandhi: "रथम् स्थापय मे", translit: "ratham sthāpaya me", guide: "Place the chariot for me"},
       {id: 4, role: "Person addressed", sandhi: "अच्युत", translit: "acyuta", guide: "O Acyuta (Krishna)"}
     ],
@@ -47,7 +47,7 @@ const CH1_21_30 = [
       With whom I must fight, in this undertaking of war. <br>
     `,
     parts: [
-      {id: 1, role: "Time or purpose", sandhi: "यावत् · एतान् निरीक्षे · अहम्", translit: "yāvat · etān nirīkṣe · aham", guide: "Until I observe these"},
+      {id: 1, role: "Context/Setting", sandhi: "यावत् · एतान् निरीक्षे · अहम्", translit: "yāvat · etān nirīkṣe · aham", guide: "Until I observe these"},
       {id: 2, role: "Object", sandhi: "योद्धु · कामान् अवस्थितान्।", translit: "yoddhu · kāmān avasthitān।", guide: "those wishing to fight, standing here"},
       {id: 3, role: "Question", sandhi: "कैः · मया सह योद्धव्यम्", translit: "kaiḥ · mayā saha yoddhavyam", guide: "with whom must I fight"},
       {id: 4, role: "Context", sandhi: "अस्मिन् रण · समुद्यमे ॥", translit: "asmin raṇa · samudyame ॥", guide: "in this undertaking of war"}
@@ -110,10 +110,10 @@ const CH1_21_30 = [
     `,
     parts: [
       {id: 1, role: "Speaker", sandhi: "सञ्जयः उवाच ।", translit: "sañjayaḥ uvāca ।", guide: "Sanjaya said"},
-      {id: 2, role: "Situation or context", sandhi: "एवम्·उक्तः हृषीकेशः", translit: "evam·uktaḥ hṛṣīkeśaḥ", guide: "Thus having been addressed, Hṛṣīkeśa"},
+      {id: 2, role: "Context/Setting", sandhi: "एवम्·उक्तः हृषीकेशः", translit: "evam·uktaḥ hṛṣīkeśaḥ", guide: "Thus having been addressed, Hṛṣīkeśa"},
       {id: 3, role: "Person involved", sandhi: "गुडाकेशेन", translit: "guḍākeśena", guide: "by Guḍākeśa (Arjuna)"},
       {id: 4, role: "Person addressed", sandhi: "भारत ।", translit: "bhārata ।", guide: "O Bhārata"},
-      {id: 5, role: "Place or setting", sandhi: "सेनयोः·उभयोः·मध्ये", translit: "senayoḥ·ubhayōḥ·madhye", guide: "in the midst of both armies"},
+      {id: 5, role: "Context/Setting", sandhi: "सेनयोः·उभयोः·मध्ये", translit: "senayoḥ·ubhayōḥ·madhye", guide: "in the midst of both armies"},
       {id: 6, role: "Action", sandhi: "स्थापयित्वा रथ·उत्तमम्", translit: "sthāpayitvā ratha·uttamam", guide: "having placed the excellent chariot"}
     ],
     meaningOrder: [1, 4, 2, 3, 5, 6]
@@ -139,7 +139,7 @@ const CH1_21_30 = [
       (Krishna) said, “O Pārtha, behold these Kurus assembled.” <br>
     `,
     parts: [
-      {id: 1, role: "Place or setting", sandhi: "भीष्म·द्रोण·प्रमुखतः सर्वेषाम्·च महीक्षिताम् ।", translit: "bhīṣma·droṇa·pramukhataḥ sarveṣām·ca mahī·kṣitām।", guide: "before Bhīṣma, Droṇa, and all kings"},
+      {id: 1, role: "Context/Setting", sandhi: "भीष्म·द्रोण·प्रमुखतः सर्वेषाम्·च महीक्षिताम् ।", translit: "bhīṣma·droṇa·pramukhataḥ sarveṣām·ca mahī·kṣitām।", guide: "before Bhīṣma, Droṇa, and all kings"},
       {id: 2, role: "Speaker", sandhi: "उवाच", translit: "uvāca", guide: "(Krishna) said"},
       {id: 3, role: "Request or command", sandhi: "पार्थः पश्य·एतान्", translit: "pārthaḥ paśya·etān", guide: "Pārtha, behold these"},
       {id: 4, role: "Object", sandhi: "समवेतान्·कुरून्·इति", translit: "samavetān·kurūn·iti", guide: "the assembled Kurus, thus"}
@@ -196,7 +196,7 @@ const CH1_21_30 = [
     `,
     parts: [
       {id: 1, role: "Object", sandhi: "श्वशुरान्·सुहृदः·च·एव", translit: "śvaśurān·suhṛdaḥ·ca·eva", guide: "fathers‑in‑law and well‑wishers too"},
-      {id: 2, role: "Place or setting", sandhi: "सेनयोः·उभयोः·अपि ।", translit: "senayoḥ·ubhayōḥ·api।", guide: "in both armies"},
+      {id: 2, role: "Context/Setting", sandhi: "सेनयोः·उभयोः·अपि ।", translit: "senayoḥ·ubhayōḥ·api।", guide: "in both armies"},
       {id: 3, role: "Action", sandhi: "तान्·समीक्ष्य", translit: "tān·samīkṣya", guide: "having seen them"},
       {id: 4, role: "Person involved", sandhi: "कौन्तेयः सः", translit: "kaunteyaḥ saḥ", guide: "He, the son of Kuntī"},
       {id: 5, role: "Object", sandhi: "सर्वान्·बन्धून्·अवस्थितान्", translit: "sarvān·bandhūn·avasthitān ", guide: "all the kinsmen standing"}
@@ -228,7 +228,7 @@ const CH1_21_30 = [
       Seeing this, my own people, O Kṛṣṇa — desirous of battle, standing here. <br>
     `,
     parts: [
-      {id: 1, role: "Situation or context", sandhi: "कृपया परया·आविष्टः विषीदन्", translit: "kṛpayā parayā·āviṣṭaḥ viśīdan", guide: "overcome by great compassion, grieving"},
+      {id: 1, role: "Context/Setting", sandhi: "कृपया परया·आविष्टः विषीदन्", translit: "kṛpayā parayā·āviṣṭaḥ viśīdan", guide: "overcome by great compassion, grieving"},
       {id: 2, role: "Action", sandhi: "इदम्·अब्रवीत् ।", translit: "idam·abravīt।", guide: "he spoke this"},
       {id: 3, role: "Speaker", sandhi: "अर्जुनः उवाच ।", translit: "arjunaḥ uvāca।", guide: "Arjuna said"},
       {id: 4, role: "Object", sandhi: "दृष्ट्वा·इमम् स्व·जनम्", translit: "dṛṣṭvā·imam sva·janam", guide: "seeing my own people"},
