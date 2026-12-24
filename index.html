@@ -9,6 +9,34 @@
   <link rel="stylesheet" href="css/landing.css">
 
   <style>
+    /* Tighten top spacing above the main heading */
+    body {
+      margin-top: 0 !important;
+      padding-top: 12px !important;
+    }
+
+    #landing-container {
+      margin-top: 12px !important;
+      padding-top: 22px !important;
+    }
+
+    #landing-container h1 {
+      margin-top: 0 !important;
+    }
+
+    .challenge-list > li {
+      margin-bottom: 10px;
+    }
+
+    .challenge-examples {
+      margin-top: 6px;
+      margin-bottom: 4px;
+    }
+
+    .challenge-examples li {
+      margin-bottom: 6px;
+    }
+
     .texts-table {
       width: 100%;
       border-collapse: collapse;
@@ -46,9 +74,13 @@
     }
 
     @media (max-width: 768px) {
+      body {
+        padding-top: 6px !important;
+      }
+
       #landing-container {
         padding: 16px !important;
-        margin: 10px !important;
+        margin: 8px 10px !important;
         width: auto !important;
       }
 
@@ -68,46 +100,82 @@
     <h1>Sanskrit Text Explorer</h1>
 
     <p>
-      Welcome to the Sanskrit Text Explorer — a tool designed for readers who are
-      <strong>not familiar with Sanskrit or Devanagari</strong>, but want to explore classical texts
-      with clarity, structure, and guided grammatical breakdowns.
+      Reading classical Sanskrit comes with two major challenges &mdash;
+      <strong>even if you can already read Devanāgarī</strong>:
     </p>
 
-    <h2>What this tool does</h2>
-    <ul>
-      <li>Shows Devanagari text with transliteration</li>
-      <li>Breaks down compounds (sandhi) word-by-word</li>
-      <li>Highlights nouns, verbs, pronouns, adjectives, indeclinables</li>
-      <!-- <li>Shows case information for each word</li> -->
-      <li>Lets you explore verse-by-verse with grammar toggles</li>
-    </ul>
+    <ol class="challenge-list">
+      <li>
+        <strong>Merged &amp; Altered Words (<em>Sandhi</em> &amp; Compounds):</strong>
+        When words join together in Sanskrit, their letters and endings change &mdash; making it hard to tell where one word ends and the next begins.
+        <ul class="challenge-examples">
+          <li>
+            <em>Long merged chains:</em> A single printed block like
+            <strong>पश्यैतान्समवेतान्कुरूनिति</strong> (<em>paśyaitānsamavetānkurūniti</em>, <strong>[BG 1.25]</strong>)
+            fuses five separate words together (<strong>पश्य</strong> <em>paśya</em> + <strong>एतान्</strong> <em>etān</em> + <strong>समवेतान्</strong> <em>samavetān</em> + <strong>कुरून्</strong> <em>kurūn</em> + <strong>इति</strong> <em>iti</em> &mdash; <em>&ldquo;behold these assembled Kurus, thus&rdquo;</em>).
+          </li>
+          <li>
+            <em>Hidden &ldquo;a&rdquo; shifts that flip the meaning:</em> When a short <strong>अ (<em>a</em>)</strong> merges into a neighboring vowel or drops into an <em>avagraha</em> (<strong>ऽ</strong>), missing the split reverses the sense. In
+            <strong>आगमापायिनोऽनित्यास्तांस्तितिक्षस्व</strong> (<em>āgamāpāyino &rsquo;nityāstāṁstitikṣasva</em>, <strong>[BG 2.14]</strong>),
+            <strong>आगमापायिनः</strong> splits into <strong>आगम</strong> (<em>āgama</em>, &ldquo;coming&rdquo;) + <strong>अपायिनः</strong> (<em>apāyinaḥ</em>, &ldquo;going&rdquo;), while <strong>ऽनित्याः</strong> restores the hidden <strong>अ (<em>a</em>)</strong> to form <strong>अनित्याः</strong> (<em>anityāḥ</em>, <em>&ldquo;impermanent&rdquo;</em>). Without spotting that <strong>अ (<em>a</em>)</strong>, you would read <strong>नित्याः</strong> (<em>nityāḥ</em>, <em>&ldquo;eternal&rdquo;</em>), inverting the entire meaning.
+          </li>
+        </ul>
+      </li>
+      <li>
+        <strong>Unfamiliar Vocabulary &amp; Sentence Structure:</strong>
+        Not knowing individual word meanings &mdash; or how Sanskrit&rsquo;s flexible word order connects into a complete thought.
+      </li>
+    </ol>
 
+    <p>
+      The <strong>Sanskrit Text Explorer</strong> is designed to solve both challenges step by step so you can read classical texts with clarity and confidence.
+    </p>
+
+    <h2>How This Tool Solves Both Challenges</h2>
+    <ul>
+      <li>
+        <strong>Untangles Merged Words (<em>Challenge 1</em>):</strong> Breaks down compounds (<em>sandhi</em>) into individual words with visual joiners, and lets you toggle between Devanāgarī and Romanized IAST transliteration at any time.
+      </li>
+      <li>
+        <strong>Unlocks Word &amp; Sentence Meanings (<em>Challenge 2</em>):</strong> Reveals instant word-by-word English meanings on hover or tap, color-codes parts of speech (nouns, verbs, pronouns, adjectives, indeclinables), and rearranges phrases into natural English order.
+      </li>
+      <li>
+        <strong>Flexible Study Layouts:</strong> Lets you explore verse-by-verse using either <strong>Version 1</strong> or <strong>Version 2</strong> depending on how you prefer to study.
+      </li>
+    </ul>
     <hr style="border: 0; border-top: 1px solid #e2d3b3; margin: 28px 0 22px;">
 
     <h2>How to Use This Explorer (Read Me First)</h2>
     <p>
-      Open any verse and use the <strong>Grammar Options</strong> panel (on the right on desktop, or below the verse on mobile) to peel back the verse layer by layer:
+      Open any verse, choose your preferred view (<strong>Version 1</strong> or <strong>Version 2</strong>), and use the <strong>Grammar Options</strong> panel (on the right on desktop, or below the verse on mobile) to peel back the verse layer by layer:
     </p>
-	<ul class="how-to-list">
-		  <li>
-			<strong>Step through the 4-Tab Breakdown Bar:</strong> Use the 4-step mode bar at the top of the panel (<strong>Original Verse</strong> &rarr; <strong>Split Words</strong> &rarr; <strong>Phrase Groups</strong> &rarr; <strong>Meaning Order</strong>) or the matching options in <em>Grammar Options</em>:
-			<ul>
-			  <li><em>Original Verse</em> displays the unsplit verse as it appears in the text.</li>
-			  <li><em>Split Words</em> shows the sandhi breakdown with dotted underlines and <strong>+</strong> joiners.</li>
-			  <li><em>Phrase Groups</em> wraps related words into numbered parchment pills (<strong>1</strong>, <strong>2</strong>, <strong>3</strong>&hellip;) in original verse order.</li>
-			  <li><em>Meaning Order</em> rearranges those numbered pills into natural English prose order with role tags and phrase meanings.</li>
-			</ul>
-		  </li>
-		  <li>
-			<strong>Switch between Devanāgarī and IAST Transliteration:</strong> Cannot read Devanāgarī yet? Flip the <em>Devanāgarī / Transliteration</em> slider at the top of the breakdown panel to read in Romanized IAST script across every view.
-		  </li>
-		  <li>
-			<strong>Word-by-Word Meanings &amp; Grammar:</strong> Hover over (or tap) any split word to see its English meaning. Use the color toggles in <em>Grammar Options</em> (<strong>Nouns</strong>, <strong>Verbs</strong>, <strong>Pronouns</strong>, <strong>Adjectives</strong>, and <strong>Indeclinables</strong> to color-code parts of speech across every view.
-		  </li>
-		  <li>
-			<strong>Show Verbatim Translation:</strong> Toggle this on to view a direct, line-by-line English translation below your grammatical breakdown.
-		  </li>
-	</ul>
+    <ul class="how-to-list">
+      <li>
+        <strong>Choose Your Explorer Version:</strong>
+        <ul>
+          <li><em>Version 1 (Classic Panel View)</em> keeps the original verse pinned at the top alongside the <strong>Grammar Options</strong> controls for direct, toggle-by-toggle inspection.</li>
+          <li><em>Version 2 (Guided Stage View)</em> presents a focused top stage with a 4-tab inline breakdown bar, interactive Meaning Order playback, and separate re-ordered verbatim sections.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Step through the Breakdown Bar:</strong> Use the step-by-step mode bar &mdash; a <strong>3-tab bar</strong> in <em>Version 1</em> (with <em>Original Verse</em> pinned at the top) or a <strong>4-tab bar</strong> in <em>Version 2</em> (<strong>Original Verse</strong> &rarr; <strong>Split Words</strong> &rarr; <strong>Phrase Groups</strong> &rarr; <strong>Meaning Order</strong>) &mdash; or the matching toggles in <em>Grammar Options</em>:
+        <ul>
+          <li><em>Original Verse</em> displays the unsplit verse exactly as it appears in the text (always visible at the top in <em>Version 1</em>, or selectable as the first tab in <em>Version 2</em>).</li>
+          <li><em>Split Words</em> solves <strong>Challenge 1</strong> by separating merged <em>sandhi</em> words with dotted underlines and <strong>+</strong> joiners.</li>
+          <li><em>Phrase Groups</em> groups related words into numbered parchment pills (<strong>1</strong>, <strong>2</strong>, <strong>3</strong>&hellip;) in original verse order.</li>
+          <li><em>Meaning Order</em> solves <strong>Challenge 2</strong> by rearranging those numbered pills into natural English prose order with role tags and phrase meanings.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Switch between Devanāgarī and IAST Transliteration:</strong> Still building fluency in Devanāgarī? Flip the <em>Devanāgarī / Transliteration</em> slider to read in Romanized IAST script across every view.
+      </li>
+      <li>
+        <strong>Word-by-Word Meanings &amp; Grammar:</strong> Hover over (or tap) any split word to see its English meaning. Use the color toggles in <em>Grammar Options</em> (<strong>Nouns</strong>, <strong>Verbs</strong>, <strong>Pronouns</strong>, <strong>Adjectives</strong>, and <strong>Indeclinables</strong>) to see each word&rsquo;s grammatical role at a glance.
+      </li>
+      <li>
+        <strong>Show Verbatim Translation:</strong> Toggle this on to compare your word-by-word breakdown against a direct, line-by-line English translation.
+      </li>
+    </ul>
 
     <hr style="border: 0; border-top: 1px solid #e2d3b3; margin: 28px 0 22px;">
 
@@ -124,9 +192,8 @@
         <tr>
           <td class="text-title">Śrī Bhagavad Gītā</td>
           <td>
-            <!-- Version 1 (Disabled)
             <div style="margin-bottom: 8px;">
-              <strong>Version 1 (Current):</strong>&nbsp;
+              <strong>Version 1 (Classic Panel):</strong>&nbsp;
               <a href="gita/v1/index.html"
                  onclick="localStorage.removeItem('currentVerseIndex'); localStorage.removeItem('currentChapter');">
                 Start from the Beginning
@@ -136,10 +203,9 @@
                 Resume from Last Verse
               </a>
             </div>
-            -->
 
             <div>
-              <strong>Go To:</strong>&nbsp;
+              <strong>Version 2 (Guided Stage):</strong>&nbsp;
               <a href="gita/v2/index.html"
                  onclick="localStorage.removeItem('currentVerseIndex'); localStorage.removeItem('currentChapter');">
                 Start from the Beginning
@@ -150,27 +216,25 @@
               </a>
             </div>
 
-            <!-- Version 1 Topic / Context Explorer (Disabled)
             <details style="margin-top: 12px;">
               <summary style="cursor: pointer; color: #6a4a00; font-weight: 600; font-size: 0.92rem;">
                 Explore by Context / Topic (Opens in Version 1)
               </summary>
               <div style="margin-top: 8px; font-size: 0.9rem; line-height: 1.65;">
                 <strong>Chapter 1:</strong>
-                <a href="gita/v1/index.html?ch=1&v=1">1.1–1.3 Opening &amp; Setting</a> &bull;
-                <a href="gita/v1/index.html?ch=1&v=4">1.4–1.20 Warriors &amp; Conches</a> &bull;
-                <a href="gita/v1/index.html?ch=1&v=21">1.21–1.25 Chariot Inspection</a> &bull;
-                <a href="gita/v1/index.html?ch=1&v=26">1.26–1.47 Arjuna's Dilemma</a>
+                <a href="gita/v1/index.html?ch=1&v=1">1.1&ndash;1.3 Opening &amp; Setting</a> &bull;
+                <a href="gita/v1/index.html?ch=1&v=4">1.4&ndash;1.20 Warriors &amp; Conches</a> &bull;
+                <a href="gita/v1/index.html?ch=1&v=21">1.21&ndash;1.25 Chariot Inspection</a> &bull;
+                <a href="gita/v1/index.html?ch=1&v=26">1.26&ndash;1.47 Arjuna&rsquo;s Dilemma</a>
                 <br>
                 <strong>Chapter 2:</strong>
-                <a href="gita/v1/index.html?ch=2&v=1">2.1–2.10 Arjuna's Surrender</a> &bull;
-                <a href="gita/v1/index.html?ch=2&v=11">2.11–2.30 Immortality of the Self</a> &bull;
-                <a href="gita/v1/index.html?ch=2&v=31">2.31–2.38 Warrior's Duty</a> &bull;
-                <a href="gita/v1/index.html?ch=2&v=39">2.39–2.53 Karma Yoga</a> &bull;
-                <a href="gita/v1/index.html?ch=2&v=54">2.54–2.72 Steady Wisdom</a>
+                <a href="gita/v1/index.html?ch=2&v=1">2.1&ndash;2.10 Arjuna&rsquo;s Surrender</a> &bull;
+                <a href="gita/v1/index.html?ch=2&v=11">2.11&ndash;2.30 Immortality of the Self</a> &bull;
+                <a href="gita/v1/index.html?ch=2&v=31">2.31&ndash;2.38 Warrior&rsquo;s Duty</a> &bull;
+                <a href="gita/v1/index.html?ch=2&v=39">2.39&ndash;2.53 Karma Yoga</a> &bull;
+                <a href="gita/v1/index.html?ch=2&v=54">2.54&ndash;2.72 Steady Wisdom</a>
               </div>
             </details>
-            -->
           </td>
         </tr>
 
