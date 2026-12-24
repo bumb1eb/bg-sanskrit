@@ -94,7 +94,7 @@ body {
   justify-content: center;
   align-items: center;
   gap: 8px;
-  margin: 20px 0;
+  margin: 10px 0;
 }
 
 .nav-arrow {
@@ -127,11 +127,16 @@ body {
   border: none;
   border-radius: 0;
   box-shadow: none;
-  padding: 20px;
+  padding: 10px 20px 20px 20px;
   height: 100vh;
   overflow-y: auto;
+  margin: 4px 0 6px 0;
 }
 
+/* #main-content h1 {
+	margin: 4px 0 6px 0;
+}	
+ */
 /* ============================================================
    V2 UNIFIED STAGE: TRUE PARCHMENT DISSOLVE & NO-JUMP TYPOGRAPHY
    ============================================================ */
@@ -155,7 +160,7 @@ body {
 #verse-stage {
   position: relative;
   overflow: hidden;
-  margin-bottom: 12px;
+  margin-bottom: 6px;
   padding: 20px 18px;
   min-height: 135px;
   border-radius: 10px;
@@ -837,7 +842,7 @@ input:checked + .slider:before {
     max-width: 100% !important;
     height: auto !important;
     overflow-y: visible !important;
-    padding: 6px 4px !important;
+    padding: 2px 4px 6px 4px !important;
     box-sizing: border-box;
   }
 
@@ -885,11 +890,11 @@ input:checked + .slider:before {
   /* Scale shloka text & meaning order cleanly for narrow screens */
   #main-content h1 {
     font-size: 1.5rem;
-    margin: 6px 0;
+    margin: 2px 0 4px 0;
   }
 
   .nav-inline {
-    margin: 10px 0;
+    margin: 6px 0;
   }
 
   .stotra-text {
