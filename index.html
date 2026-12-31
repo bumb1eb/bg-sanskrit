@@ -18,10 +18,181 @@
     #landing-container {
       margin-top: 12px !important;
       padding-top: 22px !important;
+      max-width: 1120px !important;
     }
 
     #landing-container h1 {
       margin-top: 0 !important;
+    }
+
+    .page-shell {
+      display: grid;
+      grid-template-columns: 210px minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .intro-index {
+      position: sticky;
+      top: 16px;
+      background-color: #fcfaf2;
+      border: 1px solid #d8c8a8;
+      padding: 14px 16px;
+    }
+
+    .intro-index-title {
+      margin: 0 0 8px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #6a4a00;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .intro-index a {
+      display: block;
+      color: #6a4a00;
+      text-decoration: none;
+      padding: 5px 0;
+      font-size: 0.92rem;
+      line-height: 1.35;
+      border-bottom: 1px solid #efe4cc;
+    }
+
+    .intro-index a:last-child {
+      border-bottom: 0;
+    }
+
+    .intro-index a:hover,
+    .intro-index a.active {
+      color: #2b2620;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .intro-main {
+      min-width: 0;
+    }
+
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 12px 0 18px;
+      border-bottom: 1px solid #d8c8a8;
+      padding-bottom: 10px;
+    }
+
+    .tab-btn {
+      background-color: #f3e9d2;
+      border: 1px solid #d8c8a8;
+      color: #6a4a00;
+      padding: 7px 12px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: #6a4a00;
+      color: #fcfaf2;
+      border-color: #6a4a00;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.is-active {
+      display: block;
+    }
+
+    .source-note {
+      font-size: 0.9rem;
+      color: #5c5246;
+      margin-top: -6px;
+      margin-bottom: 14px;
+    }
+
+    .history-grid,
+    .script-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .history-card,
+    .script-card {
+      background-color: #fcfaf2;
+      border: 1px solid #e2d3b3;
+      padding: 14px 16px;
+    }
+
+    .history-card h3,
+    .script-card h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      color: #6a4a00;
+    }
+
+    .history-card p,
+    .script-card p {
+      margin: 0 0 8px;
+      font-size: 0.95rem;
+      line-height: 1.55;
+    }
+
+    .history-card p:last-child,
+    .script-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .chart-table,
+    .grammar-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      margin-bottom: 14px;
+      background-color: #fcfaf2;
+      font-size: 0.92rem;
+    }
+
+    .chart-table th,
+    .chart-table td,
+    .grammar-table th,
+    .grammar-table td {
+      border: 1px solid #d8c8a8;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .chart-table th,
+    .grammar-table th {
+      background-color: #f3e9d2;
+      color: #6a4a00;
+      font-weight: 600;
+    }
+
+    .sample-box {
+      background-color: #fcfaf2;
+      border: 1px solid #d8c8a8;
+      padding: 12px 16px;
+      margin-top: 12px;
+    }
+
+    .sample-deva {
+      font-size: 1.15rem;
+      line-height: 1.75;
+      color: #2b2620;
+      margin-bottom: 6px;
+    }
+
+    .sample-iast {
+      font-style: italic;
+      color: #4a3f32;
+      margin-bottom: 6px;
     }
 
     .challenge-list > li {
@@ -73,6 +244,37 @@
       text-decoration: underline;
     }
 
+    @media (max-width: 900px) {
+      .page-shell {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .intro-index {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 14px;
+        padding: 10px 12px;
+      }
+
+      .intro-index-title {
+        margin: 0;
+        width: 100%;
+      }
+
+      .intro-index a {
+        border-bottom: 0;
+        padding: 2px 0;
+      }
+
+      .history-grid,
+      .script-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 768px) {
       body {
         padding-top: 6px !important;
@@ -99,160 +301,442 @@
 
     <h1>Sanskrit Text Explorer</h1>
 
-    <p>
-      Reading classical Sanskrit comes with two major challenges &mdash;
-      <strong>even if you can already read Devanāgarī</strong>:
-    </p>
+    <div class="page-shell">
+      <nav class="intro-index" aria-label="Intro section index">
+        <p class="intro-index-title">Index</p>
+        <a href="#history-overview" class="active" data-open-tab="tab-history" data-anchor="history-overview">Sanskrit History</a>
+        <a href="#history-vedic" data-open-tab="tab-history" data-anchor="history-vedic">Vedic &amp; Oral Tradition</a>
+        <a href="#history-classical" data-open-tab="tab-history" data-anchor="history-classical">Classical &amp; Pāṇini</a>
+        <a href="#history-legacy" data-open-tab="tab-history" data-anchor="history-legacy">Inscriptions &amp; Legacy</a>
+        <a href="#script-overview" data-open-tab="tab-script" data-anchor="script-overview">Script &amp; Sound</a>
+        <a href="#script-chart" data-open-tab="tab-script" data-anchor="script-chart">Devanāgarī Grid</a>
+        <a href="#grammar-overview" data-open-tab="tab-grammar" data-anchor="grammar-overview">Language &amp; Grammar</a>
+        <a href="#tab-texts" data-open-tab="tab-texts">Texts Explored</a>
+        <a href="#available-texts" data-open-tab="tab-texts" data-anchor="available-texts">Available Texts</a>
+        <a href="#tab-how-to-use" data-open-tab="tab-how-to-use">How to Use</a>
+      </nav>
 
-    <ol class="challenge-list">
-      <li>
-        <strong>Merged &amp; Altered Words (<em>Sandhi</em> &amp; Compounds):</strong>
-        When words join together in Sanskrit, their letters and endings change &mdash; making it hard to tell where one word ends and the next begins.
-        <ul class="challenge-examples">
-          <li>
-            <em>Long merged chains:</em> A single printed block like
-            <strong>पश्यैतान्समवेतान्कुरूनिति</strong> (<em>paśyaitānsamavetānkurūniti</em>, <strong>[BG 1.25]</strong>)
-            fuses five separate words together (<strong>पश्य</strong> <em>paśya</em> + <strong>एतान्</strong> <em>etān</em> + <strong>समवेतान्</strong> <em>samavetān</em> + <strong>कुरून्</strong> <em>kurūn</em> + <strong>इति</strong> <em>iti</em> &mdash; <em>&ldquo;behold these assembled Kurus, thus&rdquo;</em>).
-          </li>
-          <li>
-            <em>Hidden &ldquo;a&rdquo; shifts that flip the meaning:</em> When a short <strong>अ (<em>a</em>)</strong> merges into a neighboring vowel or drops into an <em>avagraha</em> (<strong>ऽ</strong>), missing the split reverses the sense. In
-            <strong>आगमापायिनोऽनित्यास्तांस्तितिक्षस्व</strong> (<em>āgamāpāyino &rsquo;nityāstāṁstitikṣasva</em>, <strong>[BG 2.14]</strong>),
-            <strong>आगमापायिनः</strong> splits into <strong>आगम</strong> (<em>āgama</em>, &ldquo;coming&rdquo;) + <strong>अपायिनः</strong> (<em>apāyinaḥ</em>, &ldquo;going&rdquo;), while <strong>ऽनित्याः</strong> restores the hidden <strong>अ (<em>a</em>)</strong> to form <strong>अनित्याः</strong> (<em>anityāḥ</em>, <em>&ldquo;impermanent&rdquo;</em>). Without spotting that <strong>अ (<em>a</em>)</strong>, you would read <strong>नित्याः</strong> (<em>nityāḥ</em>, <em>&ldquo;eternal&rdquo;</em>), inverting the entire meaning.
-          </li>
-        </ul>
-      </li>
-      <li>
-        <strong>Unfamiliar Vocabulary &amp; Sentence Structure:</strong>
-        Not knowing individual word meanings &mdash; or how Sanskrit&rsquo;s flexible word order connects into a complete thought.
-      </li>
-    </ol>
+      <div class="intro-main">
+        <div class="tab-bar" role="tablist" aria-label="Intro sections">
+          <button id="tab-history" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-history" type="button">
+            Sanskrit History
+          </button>
+          <button id="tab-script" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-script" type="button">
+            Script &amp; Sound
+          </button>
+          <button id="tab-grammar" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-grammar" type="button">
+            Language &amp; Grammar
+          </button>
+          <button id="tab-texts" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-texts" type="button">
+            Texts Explored
+          </button>
+          <button id="tab-how-to-use" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-how-to-use" type="button">
+            How to Use
+          </button>
+        </div>
 
-    <p>
-      The <strong>Sanskrit Text Explorer</strong> is designed to solve both challenges step by step so you can read classical texts with clarity and confidence.
-    </p>
+        <!-- TAB 1: OVERVIEW & HISTORY -->
+        <section id="panel-history" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-history">
+          <h2 id="history-overview">Sanskrit History</h2>
+          <p class="source-note">
+            Based on &ldquo;Sanskrit Subodhini&rdquo; by Prof. Madhav M. Deshpande (<em>A Sanskrit Primer</em>).
+          </p>
 
-    <h2>How This Tool Solves Both Challenges</h2>
-    <ul>
-      <li>
-        <strong>Untangles Merged Words (<em>Challenge 1</em>):</strong> Breaks down compounds (<em>sandhi</em>) into individual words with visual joiners, and lets you toggle between Devanāgarī and Romanized IAST transliteration at any time.
-      </li>
-      <li>
-        <strong>Unlocks Word &amp; Sentence Meanings (<em>Challenge 2</em>):</strong> Reveals instant word-by-word English meanings on hover or tap, color-codes parts of speech (nouns, verbs, pronouns, adjectives, indeclinables), and rearranges phrases into natural English order.
-      </li>
-      <li>
-        <strong>Flexible Study Layouts:</strong> Lets you explore verse-by-verse using either <strong>Version 1</strong> or <strong>Version 2</strong> depending on how you prefer to study.
-      </li>
-    </ul>
-    <hr style="border: 0; border-top: 1px solid #e2d3b3; margin: 28px 0 22px;">
+          <div class="history-grid">
+            <article class="history-card" id="history-vedic">
+              <h3>Vedic Origins &amp; Oral Preservation</h3>
+              <p>
+                Sanskrit is the oldest attested member of the Indo-Aryan language-family, itself a sub-branch of Indo-Iranian, which is in turn a branch of the Indo-European family of languages. The oldest known Indo-Aryan texts, the <em>Vedas</em>, were composed in an archaic form of Sanskrit called Vedic; the oldest among them, the <em>Ṛgveda</em>, dates to the middle of the second millennium B.C. and was composed largely in the Northwestern region of the Indian sub-continent, with later Vedic texts continuing east and south until the middle of the first millennium B.C.
+              </p>
+              <p>
+                In all probability, writing was not known in this period, and ritual literature was preserved by an extraordinarily accurate oral tradition that survives today in many parts of India. Dialectal differences and imperceptible alterations appeared across recensions of the <em>Ṛgveda</em>, <em>Atharvaveda</em>, <em>Yajurveda</em>, and <em>Sāmaveda</em> (<em>mantras</em>), followed by prose <em>Brāhmaṇas</em> and <em>Upaniṣads</em>, alongside early traces of vernaculars (later called Prakrits).
+              </p>
+            </article>
 
-    <h2>How to Use This Explorer (Read Me First)</h2>
-    <p>
-      Open any verse, choose your preferred view (<strong>Version 1</strong> or <strong>Version 2</strong>), and use the <strong>Grammar Options</strong> panel (on the right on desktop, or below the verse on mobile) to peel back the verse layer by layer:
-    </p>
-    <ul class="how-to-list">
-      <li>
-        <strong>Choose Your Explorer Version:</strong>
-        <ul>
-          <li><em>Version 1 (Classic Panel View)</em> keeps the original verse pinned at the top alongside the <strong>Grammar Options</strong> controls for direct, toggle-by-toggle inspection.</li>
-          <li><em>Version 2 (Guided Stage View)</em> presents a focused top stage with a 4-tab inline breakdown bar, interactive Meaning Order playback, and separate re-ordered verbatim sections.</li>
-        </ul>
-      </li>
-      <li>
-        <strong>Step through the Breakdown Bar:</strong> Use the step-by-step mode bar &mdash; a <strong>3-tab bar</strong> in <em>Version 1</em> (with <em>Original Verse</em> pinned at the top) or a <strong>4-tab bar</strong> in <em>Version 2</em> (<strong>Original Verse</strong> &rarr; <strong>Split Words</strong> &rarr; <strong>Phrase Groups</strong> &rarr; <strong>Meaning Order</strong>) &mdash; or the matching toggles in <em>Grammar Options</em>:
-        <ul>
-          <li><em>Original Verse</em> displays the unsplit verse exactly as it appears in the text (always visible at the top in <em>Version 1</em>, or selectable as the first tab in <em>Version 2</em>).</li>
-          <li><em>Split Words</em> solves <strong>Challenge 1</strong> by separating merged <em>sandhi</em> words with dotted underlines and <strong>+</strong> joiners.</li>
-          <li><em>Phrase Groups</em> groups related words into numbered parchment pills (<strong>1</strong>, <strong>2</strong>, <strong>3</strong>&hellip;) in original verse order.</li>
-          <li><em>Meaning Order</em> solves <strong>Challenge 2</strong> by rearranging those numbered pills into natural English prose order with role tags and phrase meanings.</li>
-        </ul>
-      </li>
-      <li>
-        <strong>Switch between Devanāgarī and IAST Transliteration:</strong> Still building fluency in Devanāgarī? Flip the <em>Devanāgarī / Transliteration</em> slider to read in Romanized IAST script across every view.
-      </li>
-      <li>
-        <strong>Word-by-Word Meanings &amp; Grammar:</strong> Hover over (or tap) any split word to see its English meaning. Use the color toggles in <em>Grammar Options</em> (<strong>Nouns</strong>, <strong>Verbs</strong>, <strong>Pronouns</strong>, <strong>Adjectives</strong>, and <strong>Indeclinables</strong>) to see each word&rsquo;s grammatical role at a glance.
-      </li>
-      <li>
-        <strong>Show Verbatim Translation:</strong> Toggle this on to compare your word-by-word breakdown against a direct, line-by-line English translation.
-      </li>
-    </ul>
+            <article class="history-card">
+              <h3>Contact, Convergence &amp; Stability</h3>
+              <p>
+                Throughout its history, Sanskrit was influenced by the languages with which it came in contact and, in turn, influenced them &mdash; showing signs of convergence with non-Aryan languages in phonology, syntax, and lexicon, and later substantial influence from Indo-Aryan Prakrits and Dravidian languages of South India.
+              </p>
+              <p>
+                The vernacularization of Sanskrit and the Sanskritization of vernaculars occurred simultaneously. Dedicated indigenous scholarship helped maintain stability in morphological structure, even as closer examination reveals substantial changes in phonology, syntax, and lexicon.
+              </p>
+            </article>
 
-    <hr style="border: 0; border-top: 1px solid #e2d3b3; margin: 28px 0 22px;">
+            <article class="history-card" id="history-classical">
+              <h3>Classical Sanskrit &amp; Pāṇini</h3>
+              <p>
+                The middle of the first millennium B.C. marks a general transition to Classical Sanskrit, gradually shifting from a first language toward a second language for religion and learning as Vedic hymns required phonetic analysis, etymological studies, and exegetical effort.
+              </p>
+              <p>
+                The oldest surviving grammar, Pāṇini&rsquo;s <em>Aṣṭādhyāyī</em> (&ldquo;Grammar in Eight Chapters,&rdquo; about 500 B.C. in the Northwestern sub-continent), reflects oral Vedic study, fluent colloquial Sanskrit, and emerging Prakrits; in later centuries Sanskrit became a high-prestige classical second language.
+              </p>
+            </article>
 
-    <h2>Available Texts</h2>
+            <article class="history-card" id="history-legacy">
+              <h3>Inscriptions, Patronage &amp; Living Legacy</h3>
+              <p>
+                King Aśoka&rsquo;s 3rd-century B.C. inscriptions are in Prakrits, while the earliest major Sanskrit inscription comes from the Śaka ruler Rudradāman (2nd century A.D.). Patronage from western rulers, the Guptas, and &ldquo;new&rdquo; Kṣatriyas made Sanskrit the dominant epigraphic language through the first millennium A.D. across poetry, philosophy, and technical literature (medicine, mathematics, archery, erotics).
+              </p>
+              <p>
+                Dialects differing from Pāṇini appear in the <em>Mahābhārata</em>, <em>Rāmāyaṇa</em>, Buddhist and Jain texts, and hybrid or vernacular varieties. Today Classical Sanskrit remains a living second language recognized by India&rsquo;s constitution, while Sir William Jones and 18th-century scholars helped launch modern Indo-European historical and comparative linguistics.
+              </p>
+            </article>
+          </div>
+        </section>
 
-    <table class="texts-table">
-      <thead>
-        <tr>
-          <th>Text</th>
-          <th>Actions</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td class="text-title">Śrī Bhagavad Gītā</td>
-          <td>
-            <div style="margin-bottom: 8px;">
-              <strong>Version 1 (Classic Panel):</strong>&nbsp;
-              <a href="gita/v1/index.html"
-                 onclick="localStorage.removeItem('currentVerseIndex'); localStorage.removeItem('currentChapter');">
-                Start from the Beginning
-              </a>
-              &nbsp;|&nbsp;
-              <a href="gita/v1/index.html">
-                Resume from Last Verse
-              </a>
+        <!-- TAB 2: SCRIPT & SOUND -->
+        <section id="panel-script" class="tab-panel" role="tabpanel" aria-labelledby="tab-script">
+          <h2 id="script-overview">Script &amp; Sound (Devanāgarī &amp; IAST)</h2>
+          <p class="source-note">
+            Indigenous phonetic analysis predates writing; Devanāgarī is an alphasyllabary (abugida) organized by articulatory point, voicing, and aspiration.
+          </p>
+
+          <div class="script-grid">
+            <article class="script-card">
+              <h3>Syllable &amp; Vowel Mechanics</h3>
+              <p>
+                Consonant signs carry an inherent short <strong>अ (<em>a</em>)</strong>. Other following vowels attach as diacritic signs (<em>mātrās</em>), while independent vowel letters appear mainly at the start of words or syllables.
+              </p>
+              <p>
+                <strong>Vowels:</strong> अ <em>a</em>, आ <em>ā</em>, इ <em>i</em>, ई <em>ī</em>, उ <em>u</em>, ऊ <em>ū</em>, ऋ <em>ṛ</em>, ॠ <em>ṝ</em>, ऌ <em>ḷ</em>, ए <em>e</em>, ऐ <em>ai</em>, ओ <em>o</em>, औ <em>au</em>.
+              </p>
+            </article>
+
+            <article class="script-card">
+              <h3>Anusvāra, Visarga &amp; IAST</h3>
+              <p>
+                <strong>Anusvāra (ं <em>ṃ</em>)</strong> marks nasalization before consonants or at word ends; <strong>Visarga (ः <em>ḥ</em>)</strong> marks a post-vocalic breath release that often participates in <em>sandhi</em>.
+              </p>
+              <p>
+                <strong>IAST</strong> maps each Sanskrit sound 1-to-1 into Latin script using diacritics (macrons for long vowels, dots under retroflex consonants), letting you verify pronunciation without losing accuracy.
+              </p>
+            </article>
+          </div>
+
+          <h3 id="script-chart" style="margin-top: 16px; color: #6a4a00;">Articulatory Consonant Grid</h3>
+          <table class="chart-table">
+            <thead>
+              <tr>
+                <th>Articulation</th>
+                <th>Unvoiced Unasp.</th>
+                <th>Unvoiced Asp.</th>
+                <th>Voiced Unasp.</th>
+                <th>Voiced Asp.</th>
+                <th>Nasal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Velar</td>
+                <td>क <em>k</em></td>
+                <td>ख <em>kh</em></td>
+                <td>ग <em>g</em></td>
+                <td>घ <em>gh</em></td>
+                <td>ङ <em>ṅ</em></td>
+              </tr>
+              <tr>
+                <td>Palatal</td>
+                <td>च <em>c</em></td>
+                <td>छ <em>ch</em></td>
+                <td>ज <em>j</em></td>
+                <td>झ <em>jh</em></td>
+                <td>ञ <em>ñ</em></td>
+              </tr>
+              <tr>
+                <td>Retroflex</td>
+                <td>ट <em>ṭ</em></td>
+                <td>ठ <em>ṭh</em></td>
+                <td>ड <em>ḍ</em></td>
+                <td>ढ <em>ḍh</em></td>
+                <td>ण <em>ṇ</em></td>
+              </tr>
+              <tr>
+                <td>Dental</td>
+                <td>त <em>t</em></td>
+                <td>थ <em>th</em></td>
+                <td>द <em>d</em></td>
+                <td>ध <em>dh</em></td>
+                <td>न <em>n</em></td>
+              </tr>
+              <tr>
+                <td>Labial</td>
+                <td>प <em>p</em></td>
+                <td>फ <em>ph</em></td>
+                <td>ब <em>b</em></td>
+                <td>भ <em>bh</em></td>
+                <td>म <em>m</em></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p style="font-size: 0.92rem;">
+            <strong>Semivowels &amp; Sibilants:</strong> य <em>y</em>, र <em>r</em>, ल <em>l</em>, व <em>v</em> &bull; श <em>ś</em>, ष <em>ṣ</em>, स <em>s</em>, ह <em>h</em>.
+          </p>
+
+          <div class="sample-box">
+            <div class="sample-deva">
+              आसीद् राजा नलो नाम वीरसेनसुतो बली ।<br>
+              उपपन्नो गुणैरिष्टै रूपवानश्वकोविदः ॥
             </div>
-
-            <div>
-              <strong>Version 2 (Guided Stage):</strong>&nbsp;
-              <a href="gita/v2/index.html"
-                 onclick="localStorage.removeItem('currentVerseIndex'); localStorage.removeItem('currentChapter');">
-                Start from the Beginning
-              </a>
-              &nbsp;|&nbsp;
-              <a href="gita/v2/index.html">
-                Resume from Last Verse
-              </a>
+            <div class="sample-iast">
+              āsīd rājā nalo nāma vīrasenasuto balī /<br>
+			  upapanno guṇairiṣṭai rūpavānaśvakovidah //
             </div>
+            <div class="sample-English">
+              There was a powerfule king named Nala, the son of Vrasena / <br>
+			  He was endowed with all desirable virtues, was handsome and eas an expert in dealine with horses //<br>
+            </div>
+            <div style="font-size: 0.8rem;">
+              *Sample pairing Devanāgarī, Roman transcription, and English sense (<em>Nala</em> passage).
+            </div>
+          </div>
+        </section>
 
-            <details style="margin-top: 12px;">
-              <summary style="cursor: pointer; color: #6a4a00; font-weight: 600; font-size: 0.92rem;">
-                Explore by Context / Topic (Opens in Version 1)
-              </summary>
-              <div style="margin-top: 8px; font-size: 0.9rem; line-height: 1.65;">
-                <strong>Chapter 1:</strong>
-                <a href="gita/v1/index.html?ch=1&v=1">1.1&ndash;1.3 Opening &amp; Setting</a> &bull;
-                <a href="gita/v1/index.html?ch=1&v=4">1.4&ndash;1.20 Warriors &amp; Conches</a> &bull;
-                <a href="gita/v1/index.html?ch=1&v=21">1.21&ndash;1.25 Chariot Inspection</a> &bull;
-                <a href="gita/v1/index.html?ch=1&v=26">1.26&ndash;1.47 Arjuna&rsquo;s Dilemma</a>
-                <br>
-                <strong>Chapter 2:</strong>
-                <a href="gita/v1/index.html?ch=2&v=1">2.1&ndash;2.10 Arjuna&rsquo;s Surrender</a> &bull;
-                <a href="gita/v1/index.html?ch=2&v=11">2.11&ndash;2.30 Immortality of the Self</a> &bull;
-                <a href="gita/v1/index.html?ch=2&v=31">2.31&ndash;2.38 Warrior&rsquo;s Duty</a> &bull;
-                <a href="gita/v1/index.html?ch=2&v=39">2.39&ndash;2.53 Karma Yoga</a> &bull;
-                <a href="gita/v1/index.html?ch=2&v=54">2.54&ndash;2.72 Steady Wisdom</a>
-              </div>
-            </details>
-          </td>
-        </tr>
+        <!-- TAB 3: LANGUAGE & GRAMMAR -->
+        <section id="panel-grammar" class="tab-panel" role="tabpanel" aria-labelledby="tab-grammar">
+          <h2 id="grammar-overview">Language &amp; Grammar (Compact Reference)</h2>
+          <p class="source-note">
+            Core structural concepts you will see highlighted inside the verse explorer.
+          </p>
 
-        <!-- Future texts -->
-        <!--
-        <tr>
-          <td class="text-title">Upanishads</td>
-          <td><a href="upanishads/index_upanishads.html">Explore Text</a></td>
-        </tr>
-        <tr>
-          <td class="text-title">Yoga Sutras</td>
-          <td><a href="yogasutra/index_yogasūtra.html">Explore Text</a></td>
-        </tr>
-        -->
-      </tbody>
-    </table>
+          <table class="grammar-table">
+            <thead>
+              <tr>
+                <th>Concept</th>
+                <th>What It Does</th>
+                <th>Reading Tip</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Stems &amp; Declensions</strong></td>
+                <td>Nouns, pronouns, and adjectives combine a stem (e.g., <em>a-</em>, <em>ā-</em>, consonant stems) with endings for <strong>8 cases</strong> (nominative through locative/vocative) and <strong>3 numbers</strong> (singular, dual, plural).</td>
+                <td>Match case + gender + number across adjectives and nouns before looking at word order.</td>
+              </tr>
+              <tr>
+                <td><strong>Verbs</strong></td>
+                <td>Built from roots (<em>dhātus</em>) with tense/mood systems, person, number, and voice (active/middle/passive).</td>
+                <td>Anchor the clause on the finite verb first, or identify participles acting as adjectives.</td>
+              </tr>
+              <tr>
+                <td><strong>Sandhi</strong></td>
+                <td>Automatic sound blending at word or morpheme boundaries (vowel mergers, consonant assimilation, <em>visarga</em> shifts).</td>
+                <td>Use <strong>Split Words</strong> in the explorer to inspect underlying boundary forms.</td>
+              </tr>
+              <tr>
+                <td><strong>Avagraha (ऽ)</strong></td>
+                <td>Marks elided initial short <strong>अ (<em>a</em>)</strong> after <em>e</em> or <em>o</em> in <em>sandhi</em>.</td>
+                <td>Restore <em>a-</em> mentally when checking dictionaries (e.g., <em>&rsquo;nityāḥ</em> &rarr; <em>anityāḥ</em>).</td>
+              </tr>
+              <tr>
+                <td><strong>Compounds (<em>Samāsa</em>)</strong></td>
+                <td>Concatenates stems into a single unit where only the final member carries case endings.</td>
+                <td>Unpack from right to left for head meaning, then trace modifiers inward.</td>
+              </tr>
+              <tr>
+                <td><strong>Flexible Word Order</strong></td>
+                <td>Because case endings carry syntactic roles, meter and emphasis drive word placement more than fixed English SVO order.</td>
+                <td>Use <strong>Phrase Groups</strong> and <strong>Meaning Order</strong> to reassemble prose clauses.</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- TAB 4: TEXTS EXPLORED -->
+        <section id="panel-texts" class="tab-panel" role="tabpanel" aria-labelledby="tab-texts">
+          <p>
+            Reading classical Sanskrit comes with two major challenges &mdash;
+            <strong>even if you can already read Devanāgarī</strong>:
+          </p>
+
+          <ol class="challenge-list">
+            <li>
+              <strong>Merged &amp; Altered Words (<em>Sandhi</em> &amp; Compounds):</strong>
+              When words join together in Sanskrit, their letters and endings change &mdash; making it hard to tell where one word ends and the next begins.
+              <ul class="challenge-examples">
+                <li>
+                  <em>Long merged chains:</em> A single printed block like
+                  <strong>पश्यैतान्समवेतान्कुरूनिति</strong> (<em>paśyaitānsamavetānkurūniti</em>, <strong>[BG 1.25]</strong>)
+                  fuses five separate words together (<strong>पश्य</strong> <em>paśya</em> + <strong>एतान्</strong> <em>etān</em> + <strong>समवेतान्</strong> <em>samavetān</em> + <strong>कुरून्</strong> <em>kurūn</em> + <strong>इति</strong> <em>iti</em> &mdash; <em>&ldquo;behold these assembled Kurus, thus&rdquo;</em>).
+                </li>
+                <li>
+                  <em>Hidden &ldquo;a&rdquo; shifts that flip the meaning:</em> When a short <strong>अ (<em>a</em>)</strong> merges into a neighboring vowel or drops into an <em>avagraha</em> (<strong>ऽ</strong>), missing the split reverses the sense. In
+                  <strong>आगमापायिनोऽनित्यास्तांस्तितिक्षस्व</strong> (<em>āgamāpāyino &rsquo;nityāstāṁstitikṣasva</em>, <strong>[BG 2.14]</strong>),
+                  <strong>आगमापायिनः</strong> splits into <strong>आगम</strong> (<em>āgama</em>, &ldquo;coming&rdquo;) + <strong>अपायिनः</strong> (<em>apāyinaḥ</em>, &ldquo;going&rdquo;), while <strong>ऽनित्याः</strong> restores the hidden <strong>अ (<em>a</em>)</strong> to form <strong>अनित्याः</strong> (<em>anityāḥ</em>, <em>&ldquo;impermanent&rdquo;</em>). Without spotting that <strong>अ (<em>a</em>)</strong>, you would read <strong>नित्याः</strong> (<em>nityāḥ</em>, <em>&ldquo;eternal&rdquo;</em>), inverting the entire meaning.
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>Unfamiliar Vocabulary &amp; Sentence Structure:</strong>
+              Not knowing individual word meanings &mdash; or how Sanskrit&rsquo;s flexible word order connects into a complete thought.
+            </li>
+          </ol>
+
+          <p>
+            The <strong>Sanskrit Text Explorer</strong> is designed to solve both challenges step by step so you can read classical texts with clarity and confidence.
+          </p>
+
+          <h2>How This Tool Solves Both Challenges</h2>
+          <ul>
+            <li>
+              <strong>Untangles Merged Words (<em>Challenge 1</em>):</strong> Breaks down compounds (<em>sandhi</em>) into individual words with visual joiners, and lets you toggle between Devanāgarī and Romanized IAST transliteration at any time.
+            </li>
+            <li>
+              <strong>Unlocks Word &amp; Sentence Meanings (<em>Challenge 2</em>):</strong> Reveals instant word-by-word English meanings on hover or tap, color-codes parts of speech (nouns, verbs, pronouns, adjectives, indeclinables), and rearranges phrases into natural English order.
+            </li>
+            <li>
+              <strong>Flexible Study Layouts:</strong> Lets you explore verse-by-verse using either <strong>Version 1</strong> or <strong>Version 2</strong> depending on how you prefer to study.
+            </li>
+          </ul>
+
+          <hr style="border: 0; border-top: 1px solid #e2d3b3; margin: 24px 0 20px;">
+
+          <h2 id="available-texts">Available Texts</h2>
+
+          <table class="texts-table">
+            <thead>
+              <tr>
+                <th>Text</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="text-title">Śrī Bhagavad Gītā</td>
+                <td>
+                  <div style="margin-bottom: 8px;">
+                    <strong>Version 1 (Classic Panel):</strong>&nbsp;
+                    <a href="gita/v1/index.html"
+                       onclick="localStorage.removeItem('currentVerseIndex'); localStorage.removeItem('currentChapter');">
+                      Start from the Beginning
+                    </a>
+                    &nbsp;|&nbsp;
+                    <a href="gita/v1/index.html">
+                      Resume from Last Verse
+                    </a>
+                  </div>
+
+                  <div>
+                    <strong>Version 2 (Guided Stage):</strong>&nbsp;
+                    <a href="gita/v2/index.html"
+                       onclick="localStorage.removeItem('currentVerseIndex'); localStorage.removeItem('currentChapter');">
+                      Start from the Beginning
+                    </a>
+                    &nbsp;|&nbsp;
+                    <a href="gita/v2/index.html">
+                      Resume from Last Verse
+                    </a>
+                  </div>
+
+                  <details style="margin-top: 12px;">
+                    <summary style="cursor: pointer; color: #6a4a00; font-weight: 600; font-size: 0.92rem;">
+                      Explore by Context / Topic (Opens in Version 1)
+                    </summary>
+                    <div style="margin-top: 8px; font-size: 0.9rem; line-height: 1.65;">
+                      <strong>Chapter 1:</strong>
+                      <a href="gita/v1/index.html?ch=1&v=1">1.1&ndash;1.3 Opening &amp; Setting</a> &bull;
+                      <a href="gita/v1/index.html?ch=1&v=4">1.4&ndash;1.20 Warriors &amp; Conches</a> &bull;
+                      <a href="gita/v1/index.html?ch=1&v=21">1.21&ndash;1.25 Chariot Inspection</a> &bull;
+                      <a href="gita/v1/index.html?ch=1&v=26">1.26&ndash;1.47 Arjuna&rsquo;s Dilemma</a>
+                      <br>
+                      <strong>Chapter 2:</strong>
+                      <a href="gita/v1/index.html?ch=2&v=1">2.1&ndash;2.10 Arjuna&rsquo;s Surrender</a> &bull;
+                      <a href="gita/v1/index.html?ch=2&v=11">2.11&ndash;2.30 Immortality of the Self</a> &bull;
+                      <a href="gita/v1/index.html?ch=2&v=31">2.31&ndash;2.38 Warrior&rsquo;s Duty</a> &bull;
+                      <a href="gita/v1/index.html?ch=2&v=39">2.39&ndash;2.53 Karma Yoga</a> &bull;
+                      <a href="gita/v1/index.html?ch=2&v=54">2.54&ndash;2.72 Steady Wisdom</a>
+                    </div>
+                  </details>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- TAB 5: HOW TO USE -->
+        <section id="panel-how-to-use" class="tab-panel" role="tabpanel" aria-labelledby="tab-how-to-use">
+          <h2>How to Use This Explorer (Read Me First)</h2>
+          <p>
+            Open any verse, choose your preferred view (<strong>Version 1</strong> or <strong>Version 2</strong>), and use the <strong>Grammar Options</strong> panel (on the right on desktop, or below the verse on mobile) to peel back the verse layer by layer:
+          </p>
+          <ul class="how-to-list">
+            <li>
+              <strong>Choose Your Explorer Version:</strong>
+              <ul>
+                <li><em>Version 1 (Classic Panel View)</em> keeps the original verse pinned at the top alongside the <strong>Grammar Options</strong> controls for direct, toggle-by-toggle inspection.</li>
+                <li><em>Version 2 (Guided Stage View)</em> presents a focused top stage with a 4-tab inline breakdown bar, interactive Meaning Order playback, and separate re-ordered verbatim sections.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Step through the Breakdown Bar:</strong> Use the step-by-step mode bar &mdash; a <strong>3-tab bar</strong> in <em>Version 1</em> (with <em>Original Verse</em> pinned at the top) or a <strong>4-tab bar</strong> in <em>Version 2</em> (<strong>Original Verse</strong> &rarr; <strong>Split Words</strong> &rarr; <strong>Phrase Groups</strong> &rarr; <strong>Meaning Order</strong>) &mdash; or the matching toggles in <em>Grammar Options</em>:
+              <ul>
+                <li><em>Original Verse</em> displays the unsplit verse exactly as it appears in the text (always visible at the top in <em>Version 1</em>, or selectable as the first tab in <em>Version 2</em>).</li>
+                <li><em>Split Words</em> solves <strong>Challenge 1</strong> by separating merged <em>sandhi</em> words with dotted underlines and <strong>+</strong> joiners.</li>
+                <li><em>Phrase Groups</em> groups related words into numbered parchment pills (<strong>1</strong>, <strong>2</strong>, <strong>3</strong>&hellip;) in original verse order.</li>
+                <li><em>Meaning Order</em> solves <strong>Challenge 2</strong> by rearranging those numbered pills into natural English prose order with role tags and phrase meanings.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Switch between Devanāgarī and IAST Transliteration:</strong> Still building fluency in Devanāgarī? Flip the <em>Devanāgarī / Transliteration</em> slider to read in Romanized IAST script across every view.
+            </li>
+            <li>
+              <strong>Word-by-Word Meanings &amp; Grammar:</strong> Hover over (or tap) any split word to see its English meaning. Use the color toggles in <em>Grammar Options</em> (<strong>Nouns</strong>, <strong>Verbs</strong>, <strong>Pronouns</strong>, <strong>Adjectives</strong>, and <strong>Indeclinables</strong>) to see each word&rsquo;s grammatical role at a glance.
+            </li>
+            <li>
+              <strong>Show Verbatim Translation:</strong> Toggle this on to compare your word-by-word breakdown against a direct, line-by-line English translation.
+            </li>
+          </ul>
+        </section>
+      </div>
+    </div>
 
   </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('[role="tab"]');
+      const panels = document.querySelectorAll('[role="tabpanel"]');
+      const navLinks = document.querySelectorAll('[data-open-tab]');
+
+      function activateTab(tabId, anchorId, updateHash) {
+        tabs.forEach(t => t.setAttribute('aria-selected', String(t.id === tabId)));
+        panels.forEach(p => p.classList.toggle('is-active', p.getAttribute('aria-labelledby') === tabId));
+        navLinks.forEach(a => a.classList.toggle('active', a.dataset.openTab === tabId));
+
+        if (updateHash) {
+          const hashTarget = anchorId || tabId;
+          history.replaceState(null, '', '#' + hashTarget);
+        }
+
+        if (anchorId) {
+          const el = document.getElementById(anchorId);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+
+      tabs.forEach(t => {
+        t.addEventListener('click', () => activateTab(t.id, null, true));
+      });
+
+      navLinks.forEach(a => {
+        a.addEventListener('click', (e) => {
+          e.preventDefault();
+          activateTab(a.dataset.openTab, a.dataset.anchor || null, true);
+        });
+      });
+
+      const initialHash = window.location.hash.replace('#', '');
+      if (initialHash) {
+        const matchingLink = Array.from(navLinks).find(
+          a => a.dataset.anchor === initialHash || a.dataset.openTab === initialHash
+        );
+        if (matchingLink) {
+          activateTab(matchingLink.dataset.openTab, matchingLink.dataset.anchor || null, false);
+        }
+      }
+    })();
+  </script>
 
 </body>
 </html>
