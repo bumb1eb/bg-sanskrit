@@ -23,7 +23,7 @@ const CH1_41_47 = [
       {id: 2, role: "Person addressed", sandhi: "कृष्ण", translit: "kṛṣṇa", guide: "O Kṛṣṇa"},
       {id: 3, role: "Action", sandhi: "प्रदुष्यन्ति", translit: "praduṣyanti", guide: "become corrupted"},
       {id: 4, role: "Object", sandhi: "कुल·स्त्रियः।", translit: "kula·striyaḥ।", guide: "the women of the family"},
-      {id: 5, role: "Context/Setting", sandhi: "स्त्रीषु दुष्टासु", translit: "strīṣu duṣṭāsu", guide: "when women become corrupted"},
+      {id: 5, role: "Context/Setting", sandhi: "स्त्रीषु दुष्टासु", translit: "strīṣu duṣṭāsu", guide: "in corrupted womanhood"},
       {id: 6, role: "Person addressed", sandhi: "वार्ष्णेय", translit: "vārṣṇeya", guide: "O Vārṣṇeya (descendant of Vṛṣṇi)"},
       {id: 7, role: "Result", sandhi: "जायते", translit: "jāyate", guide: "arises"},
       {id: 8, role: "Result", sandhi: "वर्ण·सङ्करः॥", translit: "varṇa·saṅkaraḥ॥", guide: "the intermixture of social orders"}

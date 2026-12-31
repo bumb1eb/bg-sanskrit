@@ -56,13 +56,13 @@ const CH1_01_10 = [
     `,
     translation: `
       Sanjaya said,<br>
-      having seen Pandava army, arrayed, Duryodhana then,<br>
+      having seen Pandava's army, arrayed, Duryodhana then,<br>
       getting closer to teacher/sir (Drona), king (he) said these words.<br>
     `,
     parts: [
       {id: 1, role: "Speaker", sandhi: "सञ्जय उवाच ।", translit: "sañjaya uvāca |", guide: "Sañjaya said"},
       {id: 2, role: "Action", sandhi: "दृष्ट्वा तु", translit: "dṛṣṭvā tu", guide: "then having seen"},
-      {id: 3, role: "Context/Setting", sandhi: "पाण्डवः अनीकम् व्यूढं", translit: "pāṇḍava anīkam vyūḍham", guide: "the arrayed army of the Pāṇḍavas"},
+      {id: 3, role: "Context/Setting", sandhi: "पाण्डवः अनीकम् व्यूढं", translit: "pāṇḍava anīkam vyūḍham", guide: "the arrayed army of the Pāṇḍava's"},
       {id: 4, role: "Person involved", sandhi: "दुर्योधनः तदा", translit: "duryodhanaḥ tadā", guide: "Duryodhana at that time"},
       {id: 5, role: "Action", sandhi: "आचार्यम् उपसङ्गम्य", translit: "ācāryam upasaṅgamya", guide: "approaching the teacher (Droṇa)"},
       {id: 6, role: "Action", sandhi: "राजा वचनम् अब्रवीत् ||", translit: "rājā vacanam abravīt ||", guide: "the king spoke these words"}
